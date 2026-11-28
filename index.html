@@ -136,32 +136,40 @@ footer{border-top:3px solid var(--ink);padding:16px 0 32px;font-size:13px;color:
 
 <script>
 /* ===== DAILY DATA: everything below this line is what changes each day ===== */
-const EDITION = { date: "Friday, November 27, 2026", updated: "Updated 4:52 a.m. PT" };
+const EDITION = { date: "Saturday, November 28, 2026", updated: "Updated 4:50 a.m. PT" };
 
 const LEAD = {
-  src: "WKYT / AP", when: "Nov 27",
-  url: "https://www.wkyt.com/2026/11/27/black-fridays-new-playbook-early-deals-essentials-carts-ai-nudging-clicks/",
-  title: "Black Friday arrives with deals spread across November and AI steering more shoppers",
-  sum: "The Associated Press reports Adobe counted $82.5 billion in U.S. online spending from Nov. 1 to Nov. 22, up 9.1%, with traffic to retail sites from AI tools more than doubling from last November. Salesforce said pre-Black Friday discounts ran 8% deeper than a year ago, while the NRF expects higher prices to account for about half of its forecast 4.1% holiday sales growth."
+  src: "WHBL / Reuters", when: "Nov 27",
+  url: "https://whbl.com/2026/11/27/us-black-friday-online-sales-to-cross-13-billion-adobe-says/",
+  title: "Adobe puts U.S. Black Friday online spending on track for more than $13 billion",
+  sum: "Reuters reports Adobe Analytics counted $9.7 billion in U.S. online spending by 6:30 p.m. ET on Black Friday, up 12.8% from a year earlier, with a final total expected between $13 billion and $13.4 billion. Adobe projects $15.1 billion for Cyber Monday, while Salesforce forecast $18.7 billion in U.S. Black Friday online sales by its own measure."
 };
 
 const ALSO = [
-  { src: "PPC Land", when: "Nov 25",
-    url: "https://ppc.land/google-preannounces-a-december-core-update-as-ai-overview-links-slide-down/",
-    title: "Google gives advance notice of a December core search update",
-    sum: "PPC Land reports it is the first core update Google has announced ahead of time, which it linked to a U.K. CMA fair-ranking requirement, though no start date was given." },
-  { src: "PPC Land", when: "Nov 26",
-    url: "https://ppc.land/cloudflare-lets-websites-switch-on-a-search-box-built-for-ai-agents/",
-    title: "Cloudflare lets sites turn on a search endpoint for AI agents",
-    sum: "PPC Land reports the beta 'Search for Agents' feature is open to all plans, including Free with limits, and that AI Search billing starts Dec. 1." }
+  { src: "TechCrunch", when: "Nov 25",
+    url: "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
+    title: "Amazon and Meta are reportedly negotiating over Muse shopping access",
+    sum: "TechCrunch, citing Fortune, reports the companies have held several rounds of talks, with search results and advertising among the open issues." },
+  { src: "PPC Land", when: "Nov 27",
+    url: "https://ppc.land/businesses-stay-liable-for-what-their-ai-agents-tell-shoppers-accc-says/",
+    title: "Australia's ACCC says businesses answer for what their AI agents tell shoppers",
+    sum: "PPC Land reports the regulator also urged consumers to set approval points before letting an AI agent spend money for them." }
 ];
 
 const SECTIONS = [
   { id: "commerce", name: "Commerce", items: [
-    { src: "Digital Commerce 360", when: "Nov 25",
-      url: "https://www.digitalcommerce360.com/2026/11/25/adobe-online-holiday-spending-data/",
-      title: "Adobe expects $12.9 billion in U.S. online sales on Black Friday",
-      sum: "Digital Commerce 360 reports Adobe also projects $47.5 billion across the five days through Cyber Monday and says AI-referred retail visits are up 127% this season." },
+    { src: "Retail TouchPoints", when: "Nov 27",
+      url: "https://www.retailtouchpoints.com/news/for-small-business-saturday-2026-holiday-shoppers-plan-to-spend-where-the-value-is-clear/622228/",
+      title: "About half of Americans plan to shop Small Business Saturday, AT&T survey finds",
+      sum: "Retail TouchPoints reports AT&T Business found 52% plan to take part, with 24% intending to shop small online." },
+    { src: "Forbes", when: "Nov 27",
+      url: "https://www.forbes.com/sites/pamdanziger/2026/11/27/small-business-saturday-means-big-business-for-main-street/",
+      title: "Small Business Saturday's reach is growing, but still trails Black Friday",
+      sum: "Forbes cites NRF figures showing 63 million people shopped the day last year, compared with more than 80 million on Black Friday." },
+    { src: "Digital Trends", when: "Nov 25",
+      url: "https://www.digitaltrends.com/computing/amazon-meta-muse-ai-shopping-deal/",
+      title: "Walmart opens Black Friday deals to Meta's Muse shopping agent",
+      sum: "Digital Trends reports Muse users can buy through Walmart's Agent Gateway, which Walmart says does not share broader shopping history." },
     { src: "Retail Dive", when: "Nov 25",
       url: "https://www.retaildive.com/news/shein-to-pay-100m-in-ftc-settlement-over-deceptive-practices-claims/875748/",
       title: "Shein will pay $100 million to resolve FTC deception allegations",
@@ -170,20 +178,16 @@ const SECTIONS = [
       url: "https://www.pymnts.com/commerce/ecommerce/2026/amazon-readies-2027-uk-launch-of-car-buying-platform/",
       title: "Amazon Autos heads to the U.K. in early 2027 with Hyundai",
       sum: "PYMNTS reports it is the car-buying service's first market outside the U.S." },
-    { src: "Marketing Dive", when: "Nov 25",
-      url: "https://www.retaildive.com/news/holiday-marketing-hits-inflection-point-in-2026-what-brands-need-to-know/875056/",
-      title: "Holiday shoppers who use AI are checking more sources before buying",
-      sum: "Marketing Dive cites a Gartner analyst saying AI users consult about 4.5 extra sources versus 3.2 for others, while Deloitte expects average household holiday spending of $1,654." },
-    { src: "Retail Dive", when: "Nov 24",
-      url: "https://www.retaildive.com/news/black-friday-retailers-tech-outages-ai/875541/",
-      title: "Recent tech outages put retailers on guard heading into Black Friday",
-      sum: "Retail Dive reports a Gartner analyst said most retailers freeze system changes during the holiday stretch." },
     { src: "Startup Fortune", when: "Nov 21",
       url: "https://startupfortune.com/etsy-backs-off-ai-training-on-seller-work-after-shop-owners-walk-out/",
       title: "Etsy pledges not to train AI to copy sellers' original designs",
       sum: "Startup Fortune reports revised terms are promised but the October wording is still set to take effect Dec. 16, with no opt-out announced." }
   ]},
   { id: "advertising", name: "Advertising", items: [
+    { src: "PPC Land", when: "Nov 28",
+      url: "https://ppc.land/regulators-tell-ai-shopping-agents-to-ask-first-as-new-york-bans-chatbot-toys/",
+      title: "Regulators in several countries push for human sign-off on AI agent purchases",
+      sum: "PPC Land rounds up guidance from Australia, Kenya and South Korea, plus a New York law barring AI companion toys for young children." },
     { src: "PPC Land", when: "Nov 26",
       url: "https://ppc.land/chatgpt-ads-start-counting-people-as-shein-pays-100m-and-fake-tvs-cost-135m/",
       title: "ChatGPT ad campaigns now show estimated reach and frequency",
@@ -192,10 +196,10 @@ const SECTIONS = [
       url: "https://ppc.land/webmd-ignite-runs-chatgpt-ads-for-hospitals-but-openai-decides-who-gets-in/",
       title: "WebMD Ignite starts managing ChatGPT ad campaigns for health systems",
       sum: "PPC Land reports OpenAI still controls which health advertisers are eligible, approves creative and handles delivery." },
-    { src: "PPC Land", when: "Nov 24",
-      url: "https://ppc.land/badbox-fakes-40bn-tv-ad-requests-a-day-as-black-friday-budgets-rise-up-to-30/",
-      title: "HUMAN Security details a TV-box ad fraud scheme peaking at 40 billion bid requests a day",
-      sum: "PPC Land reports HUMAN calls BADBOX 3.0 the largest publicly disclosed ad fraud operation by bid volume, arriving as buyers expect 10% to 30% higher holiday spend." },
+    { src: "PPC Land", when: "Nov 25",
+      url: "https://ppc.land/google-preannounces-a-december-core-update-as-ai-overview-links-slide-down/",
+      title: "Google gives advance notice of a December core search update",
+      sum: "PPC Land reports it is the first core update Google has announced ahead of time, which it linked to a U.K. CMA fair-ranking requirement, though no start date was given." },
     { src: "PPC Land", when: "Nov 27",
       url: "https://ppc.land/perions-420m-sale-to-affle-faces-a-shareholder-vote-on-december-31/",
       title: "Perion shareholders will vote Dec. 31 on the company's sale to Affle",
@@ -203,48 +207,44 @@ const SECTIONS = [
     { src: "PPC Land", when: "Nov 25",
       url: "https://ppc.land/new-amazon-ad-accounts-get-two-invoices-one-just-for-sponsored-ads/",
       title: "Amazon moves new ad accounts to invoice billing, with sponsored ads billed separately",
-      sum: "PPC Land reports Amazon's help page does not say whether existing accounts will change." },
-    { src: "Social Media Today", when: "Nov 23",
-      url: "https://www.socialmediatoday.com/news/pinterest-announces-partnership-with-microsoft-ads/875553/",
-      title: "Microsoft Advertising buyers gain access to Pinterest inventory",
-      sum: "Social Media Today reports placements span the home feed, search and related Pins, first in North America, Australia and New Zealand." }
+      sum: "PPC Land reports Amazon's help page does not say whether existing accounts will change." }
   ]},
   { id: "ai-funding", name: "AI & Funding", wide: true, items: [
+    { src: "Tech Funding News", when: "Nov 26",
+      url: "https://techfundingnews.com/report-elevenlabs-in-early-talks-to-raise-at-33b-valuation-as-annualised-revenue-hits-700m/",
+      title: "ElevenLabs is reportedly in early talks to raise at a $33 billion valuation",
+      sum: "Tech Funding News, citing Bloomberg, reports the voice AI company's annualized revenue is about $700 million and that a raise could begin in early 2027." },
+    { src: "AI Matter", when: "Nov 28",
+      url: "https://aimatter.in/2026/11/28/startup-embo-gets-110-million-to-make-ai-for/",
+      title: "Robot AI startup Embo raises a $110 million seed round led by Andreessen Horowitz",
+      sum: "AI Matter, citing The Decoder, reports Khosla Ventures, DST Global and Nvidia also invested in the company, which builds world models for robots." },
+    { src: "Analytics Insight", when: "Nov 27",
+      url: "https://www.analyticsinsight.net/news/weekly-startup-funding-roundup-sierra-raises-usd-175-billion-marlowe-usd-277-million",
+      title: "AI computing infrastructure firm Marlowe raises $277 million",
+      sum: "Analytics Insight reports the round values Marlowe at $1.15 billion, with Accel, Eclipse, Pitango and Bessemer among investors." },
     { src: "The Next Web", when: "Nov 27",
       url: "https://thenextweb.com/news/lute-20m-seed-robots-touch-physical-ai",
       title: "Warsaw robotics AI startup Lute raises $20 million across pre-seed and seed",
       sum: "The Next Web reports OTB Ventures and FORWARD.one co-led the seed for the company, which trains robot models on touch and was founded in January." },
-    { src: "The Next Web", when: "Nov 25",
-      url: "https://thenextweb.com/news/every-17-5m-series-a-ai-native-media",
-      title: "Every raises $17.5 million to help teams adopt AI",
-      sum: "The Next Web reports IA Ventures led the Series A at a $110 million post-money valuation." },
-    { src: "PYMNTS", when: "Nov 25",
-      url: "https://www.pymnts.com/news/artificial-intelligence/2026/startups-raise-515-million-to-build-ai-agents-their-own-internet/",
-      title: "Startups building web infrastructure for AI agents have raised $515 million this year",
-      sum: "PYMNTS counts rounds for Exa, Parallel Web Systems, Linq and Firecrawl, the largest being Exa's $250 million in May." },
-    { src: "TechCrunch", when: "Nov 24",
-      url: "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-      title: "Maple raises $5.3 million for AI apps it says cannot read user data",
-      sum: "TechCrunch reports EPIC Ventures led the seed round for the company, which runs models inside secure hardware." },
+    { src: "TechCrunch", when: "Nov 25",
+      url: "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work",
+      title: "ChatGPT's Chat and Work modes will share one usage allowance",
+      sum: "TechCrunch reports OpenAI said only a small share of the heaviest users should hit limits sooner, with shared limits rolling out more widely in December." },
     { src: "TechCrunch", when: "Nov 23",
       url: "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
       title: "Sierra raises $1.75 billion, lifting its valuation to $30 billion",
-      sum: "TechCrunch reports Greenoaks and Lightspeed co-led the customer-service AI company's Series F, doubling its valuation in about six months." },
-    { src: "TechCrunch", when: "Nov 23",
-      url: "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
-      title: "Amazon is buying Decart's AI optimization technology and hiring its team",
-      sum: "TechCrunch reports Amazon gave no price, while Bloomberg put the deal at about $7.5 billion." }
+      sum: "TechCrunch reports Greenoaks and Lightspeed co-led the customer-service AI company's Series F, doubling its valuation in about six months." }
   ]}
 ];
 
 const DATES = [
-  ["Nov 27", "Black Friday"],
   ["Nov 28", "Small Business Saturday"],
   ["Nov 30", "Cyber Monday; Amazon's 12-day Black Friday event ends"],
   ["Dec 1", "Giving Tuesday; Cloudflare begins billing for AI Search"],
   ["Dec 16", "Etsy's updated Terms of Use are due to take effect"],
   ["Dec 31", "Perion shareholder vote on the Affle acquisition"],
-  ["Jan 1", "Google Ads surcharges rise to 3% in France and Italy and fall to 2.25% in Turkey"]
+  ["Jan 1", "Google Ads surcharges rise to 3% in France and Italy and fall to 2.25% in Turkey"],
+  ["Jan 4", "Comment period closes on South Korea's proposed privacy-law amendments covering AI"]
 ];
 /* ===== END DAILY DATA ===== */
 
