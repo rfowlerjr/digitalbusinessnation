@@ -136,36 +136,40 @@ footer{border-top:3px solid var(--ink);padding:16px 0 32px;font-size:13px;color:
 
 <script>
 /* ===== DAILY DATA: everything below this line is what changes each day ===== */
-const EDITION = { date: "Sunday, November 29, 2026", updated: "Updated 4:52 a.m. PT" };
+const EDITION = { date: "Monday, November 30, 2026", updated: "Updated 4:46 a.m. PT" };
 
 const LEAD = {
-  src: "Internazionale / Reuters", when: "Nov 28",
-  url: "https://www.internazionale.it/ultime-notizie-reuters/2026/11/28/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows",
-  title: "U.S. Black Friday online spending climbs 11% to a record $13.1 billion, Adobe says",
-  sum: "Reuters reports the Adobe Analytics total topped the company's forecast of about $12.9 billion, while PassBy data showed U.S. store visits down 2.2% from a year earlier. Adobe expects $15.1 billion in online spending on Cyber Monday and about $47.5 billion across the five-day Thanksgiving stretch."
+  src: "Seeking Alpha", when: "Nov 30",
+  url: "https://seekingalpha.com/news/4677136-cyber-monday-ai-agents-to-star-on-the-years-biggest-shopping-day?feed_item_type=news",
+  title: "Adobe projects Cyber Monday will be the first $15 billion U.S. online shopping day",
+  sum: "Seeking Alpha reports Adobe forecasts $15.1 billion in U.S. online sales today, up 6.2% from a year ago, with buy now, pay later spending projected at $1.09 billion. Adobe expects traffic to retail sites referred by AI tools to rise 88% and says those visits convert 68% better than other traffic."
 };
 
 const ALSO = [
-  { src: "News4JAX / AP", when: "Nov 28",
-    url: "https://news4jax.com/business/2026/11/28/us-shoppers-spent-billions-on-black-friday-while-seeking-wide-ranging-deals",
-    title: "Salesforce tallies a record $82.7 billion in global Black Friday online sales",
-    sum: "The AP reports Salesforce counted $19.1 billion in U.S. online sales, while Mastercard SpendingPulse put total retail sales, excluding gas and autos, up 5.8%." },
-  { src: "24/7 Wall St.", when: "Nov 28",
-    url: "https://247wallst.com/investing/2026/11/28/shopify-says-ai-shopping-agents-are-selling-3-3x-more-than-last-black-friday",
-    title: "Shopify says Shop app sales via AI agents ran about 3.3 times last year's pace",
-    sum: "24/7 Wall St. reports Shopify president Harley Finkelstein gave no dollar figure for the agent channel but said about 26,000 merchants had already posted their best day of the year." }
+  { src: "ABC7 New York / AP", when: "Nov 30",
+    url: "https://abc7ny.com/story/cyber-monday-could-set-daily-online-spending-record-shoppers-try-snag-more-discounts/20102397/",
+    title: "Higher prices account for about half of expected holiday sales growth, forecasters say",
+    sum: "The AP cites the National Retail Federation and Mastercard Economics Institute, and Adobe's count of more than $7 billion spent online on Thanksgiving." },
+  { src: "Net Influencer", when: "Nov 27",
+    url: "https://www.netinfluencer.com/house-small-business-subcommittee-schedules-hearing-on-creator-economy/",
+    title: "House small-business panel will hold a Dec. 1 hearing on the creator economy",
+    sum: "Net Influencer reports the subcommittee hearing, called by Chairman Roger Williams, lists no witnesses or bills so far." }
 ];
 
 const SECTIONS = [
   { id: "commerce", name: "Commerce", items: [
+    { src: "24/7 Wall St.", when: "Nov 28",
+      url: "https://247wallst.com/investing/2026/11/28/shopify-says-ai-shopping-agents-are-selling-3-3x-more-than-last-black-friday",
+      title: "Shopify says Shop app sales via AI agents ran about 3.3 times last year's pace",
+      sum: "24/7 Wall St. reports Shopify gave no dollar figure for the agent channel but said about 26,000 merchants had posted their best day of the year." },
+    { src: "PPC Land", when: "Nov 30",
+      url: "https://ppc.land/french-senate-targets-youtube-and-ai-firms-as-poland-fines-allegro-pln-54-7m/",
+      title: "Poland fines marketplace Allegro PLN 54.7 million over an unmet tree-planting pledge",
+      sum: "PPC Land reports Poland's consumer regulator also faulted hidden conditions, while EU authorities accepted Temu's commitment to drop forced spin-the-wheel games." },
     { src: "PPC Land", when: "Nov 28",
       url: "https://ppc.land/amazon-faces-11bn-a-year-overcharge-claim-as-march-2027-trial-nears/",
       title: "FTC's antitrust case against Amazon moves toward a March 2027 trial",
       sum: "PPC Land reports the FTC alleges Amazon's seller pricing rules raise U.S. prices by more than $11 billion a year, an estimate Amazon disputes." },
-    { src: "Tubefilter", when: "Nov 23",
-      url: "https://www.tubefilter.com/2026/11/23/whatnot-and-meta-are-taking-aim-at-tiktok-shops-black-friday-crown/",
-      title: "Whatnot and Meta challenge TikTok Shop for holiday live-shopping sales",
-      sum: "Tubefilter reports Whatnot waived seller commissions on Black Friday, while TikTok says its U.S. live shopping sales more than doubled in the first half of 2026." },
     { src: "Retail Dive", when: "Nov 25",
       url: "https://www.retaildive.com/news/shein-to-pay-100m-in-ftc-settlement-over-deceptive-practices-claims/875748/",
       title: "Shein will pay $100 million to resolve FTC deception allegations",
@@ -180,14 +184,18 @@ const SECTIONS = [
       sum: "PYMNTS reports it is the car-buying service's first market outside the U.S." }
   ]},
   { id: "advertising", name: "Advertising", items: [
-    { src: "PPC Land", when: "Nov 28",
-      url: "https://ppc.land/no-name-no-ad-citizen-petition-asks-ftc-to-check-every-advertiser/",
-      title: "Citizen petition asks the FTC to require identity checks on every paid advertiser",
-      sum: "PPC Land reports the proposed rule would cover large social, video and search platforms, though the FTC had opened no comment period as of Nov. 28." },
-    { src: "PPC Land", when: "Nov 27",
-      url: "https://ppc.land/cloudflare-opens-a-search-box-for-ai-agents-as-iab-europe-maps-the-agentic-web/",
-      title: "Cloudflare launches a beta search endpoint that AI agents can query on websites",
-      sum: "PPC Land reports billing for Cloudflare's AI Search begins Dec. 1, as IAB Europe released a publisher playbook for the agentic web." },
+    { src: "PPC Land", when: "Nov 29",
+      url: "https://ppc.land/google-ads-lets-new-performance-max-campaigns-limit-display-spend-at-setup",
+      title: "New Performance Max campaigns can now cap Display spend during setup",
+      sum: "PPC Land reports channel prioritization and a promotion mode now appear in the budget step, though Google has not formally announced the change." },
+    { src: "Digiday", when: "Nov 30",
+      url: "https://digiday.com/media/a-guide-to-googles-ai-licensing-programs-for-publishers",
+      title: "Google says it has AI licensing deals with more than 3,000 content partners",
+      sum: "Digiday outlines Google's several publisher programs, noting The Information's report that AI Contribution Pilot payouts range from under $1,000 to over $1 million a year." },
+    { src: "PPC Land", when: "Nov 30",
+      url: "https://ppc.land/french-senate-targets-youtube-and-ai-firms-as-poland-fines-allegro-pln-54-7m/",
+      title: "French Senate backs a 3% levy on search, social and AI firms that use news",
+      sum: "PPC Land reports the amendment, which also needs the lower house's approval, would apply from 2027 to firms with over 25 million euros in French revenue." },
     { src: "PPC Land", when: "Nov 26",
       url: "https://ppc.land/chatgpt-ads-start-counting-people-as-shein-pays-100m-and-fake-tvs-cost-135m/",
       title: "ChatGPT ad campaigns now show estimated reach and frequency",
@@ -195,52 +203,48 @@ const SECTIONS = [
     { src: "PPC Land", when: "Nov 25",
       url: "https://ppc.land/google-preannounces-a-december-core-update-as-ai-overview-links-slide-down/",
       title: "Google gives advance notice of a December core search update",
-      sum: "PPC Land reports it is the first core update Google has announced ahead of time, which it linked to a U.K. CMA fair-ranking requirement, though no start date was given." },
+      sum: "PPC Land reports it is the first core update Google has announced ahead of time, though no start date was given." },
     { src: "PPC Land", when: "Nov 27",
-      url: "https://ppc.land/perions-420m-sale-to-affle-faces-a-shareholder-vote-on-december-31/",
-      title: "Perion shareholders will vote Dec. 31 on the company's sale to Affle",
-      sum: "PPC Land reports the all-cash deal is valued at about $420 million, or $11.70 a share, with a target close of March 1, 2027." },
-    { src: "PPC Land", when: "Nov 28",
-      url: "https://ppc.land/campaigns-bought-through-displayce-on-spains-public-screens-rise-2-2-times/",
-      title: "Programmatic out-of-home campaigns in Spain more than double on Displayce",
-      sum: "PPC Land reports the JCDecaux-controlled platform ran 356 Spanish campaigns through late October, 2.2 times the year-earlier count." }
+      url: "https://ppc.land/cloudflare-opens-a-search-box-for-ai-agents-as-iab-europe-maps-the-agentic-web/",
+      title: "Cloudflare launches a beta search endpoint that AI agents can query on websites",
+      sum: "PPC Land reports billing for Cloudflare's AI Search begins Dec. 1, as IAB Europe released a publisher playbook for the agentic web." }
   ]},
   { id: "ai-funding", name: "AI & Funding", wide: true, items: [
-    { src: "TechStartups", when: "Nov 27",
-      url: "https://techstartups.com/2026/11/27/startup-funding-news-today-november-27-2026-altair-semiconductor-zerith-vector-singularity-more/",
-      title: "Chipmaker Altair Semiconductor raises a $100 million Series A",
-      sum: "TechStartups, citing Globes, reports Maverick Silicon led the round with participation from Pitango." },
-    { src: "AI Matter", when: "Nov 28",
-      url: "https://aimatter.in/2026/11/28/startup-embo-gets-110-million-to-make-ai-for/",
-      title: "Robot AI startup Embo raises a $110 million seed round led by Andreessen Horowitz",
-      sum: "AI Matter, citing The Decoder, reports Khosla Ventures, DST Global and Nvidia also invested in the company, which builds world models for robots." },
-    { src: "Tech Funding News", when: "Nov 26",
-      url: "https://techfundingnews.com/report-elevenlabs-in-early-talks-to-raise-at-33b-valuation-as-annualised-revenue-hits-700m/",
-      title: "ElevenLabs is reportedly in early talks to raise at a $33 billion valuation",
-      sum: "Tech Funding News, citing Bloomberg, reports the voice AI company's annualized revenue is about $700 million and that a raise could begin in early 2027." },
-    { src: "PPC Land", when: "Nov 28",
-      url: "https://ppc.land/perplexity-faces-lawsuit-claiming-its-browser-tracked-users-who-opted-out/",
-      title: "Lawsuit alleges Perplexity's Comet browser kept sending browsing data after users opted out",
-      sum: "PPC Land reports the proposed class action was filed Nov. 27 in federal court in San Francisco, and Perplexity had not yet responded." },
-    { src: "Local Samosa", when: "Nov 27",
-      url: "https://www.localsamosa.com/news/startup-roundup-fourth-week-of-november-2026-12845209",
-      title: "India's AidenAI raises $32 million and Matters.AI $12 million",
-      sum: "Local Samosa reports A91 Partners led AidenAI's Series A and Tanglin Venture Partners led Matters.AI's pre-Series A." },
-    { src: "Analytics Insight", when: "Nov 27",
-      url: "https://www.analyticsinsight.net/news/weekly-startup-funding-roundup-sierra-raises-usd-175-billion-marlowe-usd-277-million",
-      title: "AI computing infrastructure firm Marlowe raises $277 million",
-      sum: "Analytics Insight reports the round values Marlowe at $1.15 billion, with Accel, Eclipse, Pitango and Bessemer among investors." }
+    { src: "AI Insider", when: "Nov 30",
+      url: "https://theaiinsider.tech/2026/11/30/the-ai-insider-funding-pulse-4/",
+      title: "Customer-service AI firm Sierra raises $1.75 billion at a $30 billion valuation",
+      sum: "AI Insider reports Greenoaks and Lightspeed led the Series F, in a week that also saw Model ML raise $250 million." },
+    { src: "BestStartup.co.uk", when: "Nov 30",
+      url: "https://beststartup.co.uk/uk-startup-funding-november-2026-monthly-roundup",
+      title: "U.K. startups raised more than $6 billion in November, led by Isomorphic Labs",
+      sum: "BestStartup reports the AI drug-discovery firm's $5 billion Series C dominated the month, followed by chipmaker Fractile's roughly $720 million round." },
+    { src: "Semafor", when: "Nov 30",
+      url: "https://www.semafor.com/article/11/30/2026/uae-fintech-ziina-raises-52-million-in-silicon-valley-vc-led-round",
+      title: "UAE payments startup Ziina raises $52 million",
+      sum: "Semafor reports Altos Ventures led the round." },
+    { src: "Inc42", when: "Nov 30",
+      url: "https://inc42.com/buzz/ripik-ai-raises-14-mn-to-bring-ai-intelligence-to-factory-floors/",
+      title: "Industrial vision AI startup Ripik.ai raises a $14 million Series B",
+      sum: "Inc42 reports Gaja Capital led the round, with existing backers Accel and Force Ventures joining." },
+    { src: "TechCrunch", when: "Nov 29",
+      url: "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      title: "Indian vibe-coding startup Rocket.new plans to shut down Dec. 31",
+      sum: "TechCrunch reports the company, a rival to Lovable and Replit, is winding down at year-end." },
+    { src: "The Information", when: "Nov 28",
+      url: "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps",
+      title: "Google to route AI agents' Workspace access through MCP servers from February",
+      sum: "The Information reports the change, which would replace REST API access for agents in Gmail and other apps, has drawn developer pushback." }
   ]}
 ];
 
 const DATES = [
-  ["Nov 30", "Cyber Monday; Amazon's 12-day Black Friday event ends"],
-  ["Dec 1", "Giving Tuesday; Cloudflare begins billing for AI Search"],
+  ["Nov 30", "Cyber Monday; Amazon's Cyber Monday event ends at 11:59 p.m. PT"],
+  ["Dec 1", "Giving Tuesday; House hearing on small businesses in the creator economy; Cloudflare begins billing for AI Search"],
+  ["Dec 9", "French Senate budget vote, including proposed YouTube and news-levy changes"],
   ["Dec 16", "Etsy's updated Terms of Use are due to take effect"],
   ["Dec 23", "Reply briefs due on summary judgment in FTC v. Amazon"],
   ["Dec 31", "Perion shareholder vote on the Affle acquisition"],
-  ["Jan 1", "New York's RAISE Act takes effect; Google Ads surcharges change in France, Italy and Turkey"],
-  ["Jan 4", "Comment period closes on South Korea's proposed privacy-law amendments covering AI"]
+  ["Jan 1", "New York's RAISE Act takes effect; Google Ads surcharges change in France, Italy and Turkey"]
 ];
 /* ===== END DAILY DATA ===== */
 
