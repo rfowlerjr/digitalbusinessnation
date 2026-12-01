@@ -136,28 +136,36 @@ footer{border-top:3px solid var(--ink);padding:16px 0 32px;font-size:13px;color:
 
 <script>
 /* ===== DAILY DATA: everything below this line is what changes each day ===== */
-const EDITION = { date: "Monday, November 30, 2026", updated: "Updated 4:46 a.m. PT" };
+const EDITION = { date: "Tuesday, December 1, 2026", updated: "Updated 4:50 a.m. PT" };
 
 const LEAD = {
-  src: "Seeking Alpha", when: "Nov 30",
-  url: "https://seekingalpha.com/news/4677136-cyber-monday-ai-agents-to-star-on-the-years-biggest-shopping-day?feed_item_type=news",
-  title: "Adobe projects Cyber Monday will be the first $15 billion U.S. online shopping day",
-  sum: "Seeking Alpha reports Adobe forecasts $15.1 billion in U.S. online sales today, up 6.2% from a year ago, with buy now, pay later spending projected at $1.09 billion. Adobe expects traffic to retail sites referred by AI tools to rise 88% and says those visits convert 68% better than other traffic."
+  src: "WHEC / AP", when: "Nov 30",
+  url: "https://www.whec.com/ap-top-news/cyber-monday-on-track-to-set-online-spending-record-as-shoppers-try-to-snag-more-discounts/",
+  title: "Cyber Monday heads for a record as Adobe tallies $8.7 billion by late afternoon",
+  sum: "The AP reports Adobe counted $8.7 billion in U.S. online spending by 5 p.m. ET, up 8.7%, and expects a record $15.2 billion to $15.6 billion for the full day. Adobe also lifted its Cyber Week forecast to $48.2 billion to $48.6 billion, while Salesforce said online prices were flat to slightly lower."
 };
 
 const ALSO = [
-  { src: "ABC7 New York / AP", when: "Nov 30",
-    url: "https://abc7ny.com/story/cyber-monday-could-set-daily-online-spending-record-shoppers-try-snag-more-discounts/20102397/",
-    title: "Higher prices account for about half of expected holiday sales growth, forecasters say",
-    sum: "The AP cites the National Retail Federation and Mastercard Economics Institute, and Adobe's count of more than $7 billion spent online on Thanksgiving." },
-  { src: "Net Influencer", when: "Nov 27",
-    url: "https://www.netinfluencer.com/house-small-business-subcommittee-schedules-hearing-on-creator-economy/",
-    title: "House small-business panel will hold a Dec. 1 hearing on the creator economy",
-    sum: "Net Influencer reports the subcommittee hearing, called by Chairman Roger Williams, lists no witnesses or bills so far." }
+  { src: "The Motley Fool", when: "Nov 30",
+    url: "https://fool.com/investing/2026/11/30/why-shopify-stock-is-down-today",
+    title: "Shopify merchants post a record $7.6 billion Black Friday, but shares slip",
+    sum: "The Motley Fool reports the 21% gain, announced by CEO Tobi Lütke, trailed last year's growth rate, and a Deutsche Bank analyst said it was a smaller share of expected Q4 volume." },
+  { src: "PYMNTS", when: "Nov 30",
+    url: "https://pymnts.com/news/artificial-intelligence/2026/amazon-debuts-enhanced-version-quick-workplace-software",
+    title: "Amazon adds AI-built documents, spreadsheets and slides to its Quick workplace suite",
+    sum: "PYMNTS reports Quick Docs, Quick Sheets and Quick Slides put AWS in more direct competition with Microsoft and Google office software." }
 ];
 
 const SECTIONS = [
   { id: "commerce", name: "Commerce", items: [
+    { src: "Inc.", when: "Nov 30",
+      url: "https://inc.com/brian-contreras/cyber-monday-spending-15-billion-record-holiday-shopping-retailers/91443757",
+      title: "Adobe says AI agents drove 163% more shopping activity on Thanksgiving than a year ago",
+      sum: "Inc. reports Adobe also counted $13.1 billion in U.S. online Black Friday sales, up 11.1%." },
+    { src: "Juniper Research / GlobeNewswire", when: "Dec 1",
+      url: "https://www.globenewswire.com/news-release/2026/12/01/3412582/0/en/ecommerce-transaction-volume-to-grow-59-to-581-billion-by-2031-globally-outpacing-value-growth-as-micro-purchases-rise.html",
+      title: "Juniper Research forecasts 581 billion global e-commerce transactions a year by 2031",
+      sum: "The firm projects a 59% rise in volume from 2026, faster than the 54% growth it expects in value, led by Latin America and the Indian subcontinent." },
     { src: "24/7 Wall St.", when: "Nov 28",
       url: "https://247wallst.com/investing/2026/11/28/shopify-says-ai-shopping-agents-are-selling-3-3x-more-than-last-black-friday",
       title: "Shopify says Shop app sales via AI agents ran about 3.3 times last year's pace",
@@ -173,17 +181,21 @@ const SECTIONS = [
     { src: "Retail Dive", when: "Nov 25",
       url: "https://www.retaildive.com/news/shein-to-pay-100m-in-ftc-settlement-over-deceptive-practices-claims/875748/",
       title: "Shein will pay $100 million to resolve FTC deception allegations",
-      sum: "Retail Dive reports the FTC cited missed fast-shipping promises and hidden negative reviews, and Shein said the settlement admits no liability." },
-    { src: "Digital Trends", when: "Nov 25",
-      url: "https://www.digitaltrends.com/computing/amazon-meta-muse-ai-shopping-deal/",
-      title: "Walmart opens Black Friday deals to Meta's Muse shopping agent",
-      sum: "Digital Trends reports Muse users can buy through Walmart's Agent Gateway, which Walmart says does not share broader shopping history." },
-    { src: "PYMNTS", when: "Nov 25",
-      url: "https://www.pymnts.com/commerce/ecommerce/2026/amazon-readies-2027-uk-launch-of-car-buying-platform/",
-      title: "Amazon Autos heads to the U.K. in early 2027 with Hyundai",
-      sum: "PYMNTS reports it is the car-buying service's first market outside the U.S." }
+      sum: "Retail Dive reports the FTC cited missed fast-shipping promises and hidden negative reviews, and Shein said the settlement admits no liability." }
   ]},
   { id: "advertising", name: "Advertising", items: [
+    { src: "Digiday", when: "Dec 1",
+      url: "https://digiday.com/media-buying/ad-tech-briefing-ctv-ad-costs-rose-nearly-20-in-q3-after-adjusting-for-quality",
+      title: "Quality-adjusted CTV ad costs rose about 20% in the third quarter, ANA data shows",
+      sum: "Digiday reports raw CTV CPMs rose only about 2%, while the share of unmeasurable CTV spend climbed to 24%." },
+    { src: "Search Engine Roundtable", when: "Nov 29",
+      url: "https://www.seroundtable.com/google-search-console-to-add-click-data-for-generative-al-features-report-42639.html",
+      title: "Google is said to be adding click data to Search Console's AI features report",
+      sum: "Search Engine Roundtable cites an anonymous source saying the change is weeks away; the report currently shows impressions but no clicks." },
+    { src: "Search Engine Roundtable", when: "Nov 30",
+      url: "https://www.seroundtable.com/google-ads-refreshes-performance-max-asset-group-42632.html",
+      title: "Google Ads redesigns the Performance Max asset group screen",
+      sum: "Search Engine Roundtable reports the new layout, with per-type asset counts and channel previews, is rolling out gradually." },
     { src: "PPC Land", when: "Nov 29",
       url: "https://ppc.land/google-ads-lets-new-performance-max-campaigns-limit-display-spend-at-setup",
       title: "New Performance Max campaigns can now cap Display spend during setup",
@@ -195,41 +207,29 @@ const SECTIONS = [
     { src: "PPC Land", when: "Nov 30",
       url: "https://ppc.land/french-senate-targets-youtube-and-ai-firms-as-poland-fines-allegro-pln-54-7m/",
       title: "French Senate backs a 3% levy on search, social and AI firms that use news",
-      sum: "PPC Land reports the amendment, which also needs the lower house's approval, would apply from 2027 to firms with over 25 million euros in French revenue." },
-    { src: "PPC Land", when: "Nov 26",
-      url: "https://ppc.land/chatgpt-ads-start-counting-people-as-shein-pays-100m-and-fake-tvs-cost-135m/",
-      title: "ChatGPT ad campaigns now show estimated reach and frequency",
-      sum: "PPC Land reports OpenAI told advertisers by email on Nov. 25 that campaigns now estimate unique people reached and how often they saw an ad." },
-    { src: "PPC Land", when: "Nov 25",
-      url: "https://ppc.land/google-preannounces-a-december-core-update-as-ai-overview-links-slide-down/",
-      title: "Google gives advance notice of a December core search update",
-      sum: "PPC Land reports it is the first core update Google has announced ahead of time, though no start date was given." },
-    { src: "PPC Land", when: "Nov 27",
-      url: "https://ppc.land/cloudflare-opens-a-search-box-for-ai-agents-as-iab-europe-maps-the-agentic-web/",
-      title: "Cloudflare launches a beta search endpoint that AI agents can query on websites",
-      sum: "PPC Land reports billing for Cloudflare's AI Search begins Dec. 1, as IAB Europe released a publisher playbook for the agentic web." }
+      sum: "PPC Land reports the amendment, which also needs the lower house's approval, would apply from 2027 to firms with over 25 million euros in French revenue." }
   ]},
   { id: "ai-funding", name: "AI & Funding", wide: true, items: [
+    { src: "Tech.eu", when: "Dec 1",
+      url: "https://tech.eu/2026/12/01/aries-global-secures-500m-to-accelerate-ai-transformation-across-b2b-technology-businesses/",
+      title: "London's Aries Global lines up $500 million to buy and AI-upgrade B2B software firms",
+      sum: "Tech.eu reports General Catalyst's Customer Value Fund led the financing." },
+    { src: "Tech.eu", when: "Dec 1",
+      url: "https://tech.eu/2026/12/01/sunrise-robotics-raises-40m/",
+      title: "Slovenian robotics startup Sunrise Robotics raises a $40 million Series A",
+      sum: "Tech.eu reports Atomico led the equity-and-debt round for the maker of AI-driven factory work cells." },
+    { src: "TechCrunch", when: "Dec 1",
+      url: "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions",
+      title: "India's government anchors a $27 million round for AI model builder Soket",
+      sum: "TechCrunch reports about $21 million comes as IndiaAI Mission support, mostly compute, and the CEO says a raise of over $200 million is in talks." },
     { src: "AI Insider", when: "Nov 30",
       url: "https://theaiinsider.tech/2026/11/30/the-ai-insider-funding-pulse-4/",
       title: "Customer-service AI firm Sierra raises $1.75 billion at a $30 billion valuation",
       sum: "AI Insider reports Greenoaks and Lightspeed led the Series F, in a week that also saw Model ML raise $250 million." },
-    { src: "BestStartup.co.uk", when: "Nov 30",
-      url: "https://beststartup.co.uk/uk-startup-funding-november-2026-monthly-roundup",
-      title: "U.K. startups raised more than $6 billion in November, led by Isomorphic Labs",
-      sum: "BestStartup reports the AI drug-discovery firm's $5 billion Series C dominated the month, followed by chipmaker Fractile's roughly $720 million round." },
     { src: "Semafor", when: "Nov 30",
       url: "https://www.semafor.com/article/11/30/2026/uae-fintech-ziina-raises-52-million-in-silicon-valley-vc-led-round",
       title: "UAE payments startup Ziina raises $52 million",
       sum: "Semafor reports Altos Ventures led the round." },
-    { src: "Inc42", when: "Nov 30",
-      url: "https://inc42.com/buzz/ripik-ai-raises-14-mn-to-bring-ai-intelligence-to-factory-floors/",
-      title: "Industrial vision AI startup Ripik.ai raises a $14 million Series B",
-      sum: "Inc42 reports Gaja Capital led the round, with existing backers Accel and Force Ventures joining." },
-    { src: "TechCrunch", when: "Nov 29",
-      url: "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      title: "Indian vibe-coding startup Rocket.new plans to shut down Dec. 31",
-      sum: "TechCrunch reports the company, a rival to Lovable and Replit, is winding down at year-end." },
     { src: "The Information", when: "Nov 28",
       url: "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps",
       title: "Google to route AI agents' Workspace access through MCP servers from February",
@@ -238,8 +238,8 @@ const SECTIONS = [
 ];
 
 const DATES = [
-  ["Nov 30", "Cyber Monday; Amazon's Cyber Monday event ends at 11:59 p.m. PT"],
   ["Dec 1", "Giving Tuesday; House hearing on small businesses in the creator economy; Cloudflare begins billing for AI Search"],
+  ["Dec 3", "Reported U.K. CMA deadline for Google to share click data for AI Overviews and AI Mode"],
   ["Dec 9", "French Senate budget vote, including proposed YouTube and news-levy changes"],
   ["Dec 16", "Etsy's updated Terms of Use are due to take effect"],
   ["Dec 23", "Reply briefs due on summary judgment in FTC v. Amazon"],
