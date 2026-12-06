@@ -136,110 +136,110 @@ footer{border-top:3px solid var(--ink);padding:16px 0 32px;font-size:13px;color:
 
 <script>
 /* ===== DAILY DATA: everything below this line is what changes each day ===== */
-const EDITION = { date: "Saturday, December 5, 2026", updated: "Updated 4:50 a.m. PT" };
+const EDITION = { date: "Sunday, December 6, 2026", updated: "Updated 4:51 a.m. PT" };
 
 const LEAD = {
-  src: "PPC Land", when: "Dec 1",
-  url: "https://ppc.land/shopify-merchants-sell-18-1bn-over-black-friday-weekend-up-24/",
-  title: "Shopify merchants rang up $18.1 billion from Black Friday through Cyber Monday, up 24%",
-  sum: "PPC Land, citing Shopify's release, reports more than 94 million shoppers and a peak of $6.8 million in sales per minute at midday ET on Black Friday. Shopify also says orders from AI channels rose 6.6 times from 2025, but gives no base figure, so the size of that gain is unclear."
+  src: "Ecommerce News Europe", when: "Dec 3",
+  url: "https://ecommercenews.eu/amazon-announces-new-seller-fees-in-europe",
+  title: "Amazon reworks its European seller fees, mostly on the fulfilment side",
+  sum: "Ecommerce News Europe reports that from mid-January more categories qualify for reduced FBA rates on items up to €20 or £20, while low-price FBA fees rise about 10 euro cents per unit in most of continental Europe. The referral fee on lower-priced home linen and rugs drops from 15% to 8% on January 15, and storage fees are simplified from April 1."
 };
 
 const ALSO = [
+  { src: "Adobe", when: "Dec 1",
+    url: "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+    title: "Adobe tallies a record $15.6 billion in U.S. online spending on Cyber Monday",
+    sum: "Adobe Analytics puts Cyber Week at $48.6 billion, up 9.9%, and says traffic from AI services to retail sites rose 91% year over year on Cyber Monday." },
   { src: "PPC Land", when: "Dec 4",
-    url: "https://ppc.land/flipkart-names-phonepe-chair-rohit-bhagat-ceo-from-late-february-2027/",
-    title: "Flipkart picks PhonePe chair Rohit Bhagat as its next chief executive",
-    sum: "PPC Land reports Bhagat starts in late February 2027, with Balaji Thiagarajan leading in the interim after Kalyan Krishnamurthy's departure." },
-  { src: "LAist", when: "Dec 4",
-    url: "https://laist.com/brief/news/education/early-childhood-education-pre-k/amazon-unlists-most-ai-chatbot-toys-over-child-safety-concerns",
-    title: "Amazon begins pulling AI chatbot toys and will not sell them in California once a ban starts",
-    sum: "LAist, via KQED, reports California's moratorium on companion chatbot toys for children under 16 begins Jan. 1, while advocates say some such toys remain listed online." }
+    url: "https://ppc.land/brussels-says-meta-failed-on-scam-ads-as-google-pulls-shopping-ads-from-italy/",
+    title: "EU regulators preliminarily find Meta in breach of the Digital Services Act over scam ads",
+    sum: "PPC Land reports the European Commission's Dec. 3 finding carries a possible penalty of up to 6% of global turnover, though no fine has been imposed." }
 ];
 
 const SECTIONS = [
   { id: "commerce", name: "Commerce", items: [
+    { src: "Retail Dive", when: "Dec 4",
+      url: "https://www.retaildive.com/news/amazon-hundreds-job-cuts-retail-hr/876352/",
+      title: "Amazon cuts about 300 roles across its stores and HR organizations",
+      sum: "Retail Dive reports an Amazon spokesperson called it a relatively small number of roles, following earlier stores-team cuts in October." },
+    { src: "Retail Dive", when: "Dec 3",
+      url: "https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/",
+      title: "Destination XL connects its catalog to Meta's Muse shopping assistant",
+      sum: "Retail Dive reports the U.S.-only integration runs through Commercetools and shows DXL's own pricing and stock to shoppers inside Muse." },
+    { src: "Net Influencer", when: "Dec 4",
+      url: "https://www.netinfluencer.com/whatnot-offered-sellers-zero-commission-creator-giveaways-over-black-friday-weekend/",
+      title: "Whatnot waived or halved seller commissions over Black Friday weekend",
+      sum: "Net Influencer, citing Whatnot, reports the live-shopping app also pledged up to $1 million in gift cards to about 10,000 small sellers in the U.S. and Canada." },
     { src: "ChannelX", when: "Dec 4",
       url: "https://channelx.world/2026/12/tiktok-shop-australia-to-launch-h1-2027",
       title: "TikTok Shop is expected to open in Australia in the first half of 2027",
       sum: "ChannelX reports the timing without naming a primary source and says eBay Live is currently the largest live-shopping player there." },
-    { src: "Scommerce", when: "Dec 4",
-      url: "https://www.scommerce.com/tiktok-shop-black-friday-3/",
-      title: "TikTok says U.K. Shop sales doubled over Black Friday season as U.S. live sales jumped",
-      sum: "Scommerce relays TikTok's unverified figures of 106% U.K. growth for November 13–30 and more than $1 billion in U.S. creator-driven sales, with no total sales values disclosed." },
-    { src: "Scommerce", when: "Dec 4",
-      url: "https://www.scommerce.com/ulta-beauty-tiktok-shop/",
-      title: "Ulta Beauty adds 16 brands to its TikTok Shop and launches a ChatGPT shopping experience",
-      sum: "Scommerce reports Ulta's third-quarter net sales rose 7.8% to about $3.08 billion, though it did not break out TikTok Shop sales." },
-    { src: "Insurify", when: "Dec 3",
-      url: "https://www.prnewswire.com/news-releases/insurify-launches-small-business-insurance-marketplace-to-serve-the-entrepreneurs-who-help-power-the-nations-economy-302957099.html",
-      title: "Insurify opens an online marketplace for comparing small-business insurance quotes",
-      sum: "The company says the service covers 48 states and Washington, D.C., with Texas and Montana pending, ahead of January 1 policy renewals." },
     { src: "Shopifreaks", when: "Dec 3",
       url: "https://www.shopifreaks.com/secret-sales-group-acquires-german-streetwear-retailer-defshop-to-turn-it-into-a-marketplace-as-it-eyes-more-european-deals/",
       title: "Secret Sales Group buys Berlin streetwear seller DefShop to convert it into a marketplace",
       sum: "Shopifreaks reports the U.K. off-price group will stop DefShop holding its own stock, a model it says lifted like-for-like sales about 60% at an earlier German acquisition." }
   ]},
   { id: "advertising", name: "Advertising", items: [
+    { src: "PPC Land", when: "Dec 6",
+      url: "https://ppc.land/authenticlick-co-founders-firm-sues-meta-over-5-click-fraud-patents/",
+      title: "Patent holder tied to an Authenticlick co-founder sues Meta over click-fraud filtering",
+      sum: "PPC Land reports the Dec. 4 complaint alleges Meta's invalid-click systems infringe five patents and names no damages figure; Meta had not yet responded." },
+    { src: "PPC Land", when: "Dec 5",
+      url: "https://ppc.land/salesforce-slides-11-as-reddit-drops-its-appeal-and-philadelphia-its-ad-tax/",
+      title: "Philadelphia withdraws a bill that would have taxed digital and broadcast advertising",
+      sum: "PPC Land reports the proposal would have extended the city's 7% outdoor ad tax to online, TV, radio and print ads." },
     { src: "PPC Land", when: "Dec 5",
       url: "https://ppc.land/googles-off-switch-for-website-images-no-longer-covers-new-pmax-campaigns/",
       title: "New Performance Max campaigns now pull images from advertisers' sites by default",
       sum: "PPC Land reports that from Dec. 4 the account-level dynamic images setting no longer applies to new campaigns, while existing campaigns keep their settings." },
     { src: "PPC Land", when: "Dec 4",
-      url: "https://ppc.land/googles-european-carousel-for-weather-and-sports-sites-reaches-ai-mode/",
-      title: "Google's European carousel for weather, sports and finance sites can now appear in AI Mode",
-      sum: "PPC Land reports, citing Google's documentation, that sites opted out of Search generative AI features are not eligible for that placement." },
-    { src: "Digiday", when: "Dec 4",
-      url: "https://digiday.com/marketing/future-of-marketing-briefing-brands-are-using-christmas-to-pilot-microdramas/",
-      title: "Brands including Crocs and Anthropologie are testing short serialized microdramas for the holidays",
-      sum: "Digiday counts 13 brands using the format this season and cites one producer pricing a five-to-seven-episode pilot at $12,000 to $15,000." },
-    { src: "Digiday", when: "Dec 4",
-      url: "https://digiday.com/media/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/",
-      title: "Holiday creator campaigns started earlier this year, according to research cited by Digiday",
-      sum: "Digiday cites Fohr research that 70% of surveyed creators heard from brands in September, and Traackr data showing Black Friday creator posts down 18%." },
-    { src: "Marketing Dive", when: "Dec 4",
-      url: "https://marketingdive.com/news/influencers-are-changing-holiday-marketing-what-advertisers-need-to-know/876409",
-      title: "Unilever says it now works with 500,000 creators as paid influencer spend grows",
-      sum: "Marketing Dive also cites Madison and Wall's estimate that the creator economy will reach $116 billion this year." },
-    { src: "Salesforce", when: "Dec 2",
-      url: "https://salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement",
-      title: "Salesforce expands its ChatGPT integration and adds tools for OpenAI's ad platform",
-      sum: "Salesforce says Marketing Cloud and Data 360 advertiser features for OpenAI ads are available now, with audience building from customer data coming next." }
+      url: "https://ppc.land/krogers-ad-revenue-grows-27-while-like-for-like-sales-rise-0-1/",
+      title: "Kroger's retail media revenue grew 27% in its third quarter",
+      sum: "PPC Land reports Kroger gave no dollar figure, while like-for-like sales excluding fuel rose 0.1%." },
+    { src: "PPC Land", when: "Dec 4",
+      url: "https://ppc.land/amazons-audio-ads-can-run-on-spotify-siriusxm-iheart-and-dax/",
+      title: "Amazon's updated help pages list Spotify, SiriusXM, iHeart and DAX as audio ad partners",
+      sum: "PPC Land reports guaranteed audio campaigns need at least $1,000 per ad group and podcast ads are U.S.-only." },
+    { src: "Net Influencer", when: "Dec 4",
+      url: "https://www.netinfluencer.com/comscore-pegs-creator-media-value-gap-with-linear-tv-at-50b-usd/",
+      title: "Comscore estimates creator content delivered $50 billion more value than advertisers paid",
+      sum: "Net Influencer reports Comscore put 2026 creator ad spend at about $11.6 billion against $61.6 billion for equivalent linear TV exposure." }
   ]},
   { id: "ai-funding", name: "AI & Funding", wide: true, items: [
+    { src: "TechCrunch", when: "Dec 5",
+      url: "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      title: "YouTube will stop paying subscription revenue on fully AI-generated music",
+      sum: "TechCrunch reports the tracks stay on the platform and the change does not cover ad revenue, while artists get a tool to flag AI copies of their voices." },
     { src: "Reuters via KFGO", when: "Dec 3",
       url: "https://kfgo.com/2026/12/03/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round/",
       title: "AI coding company Cognition raises more than $3 billion at a $78 billion valuation",
       sum: "Reuters reports Founders Fund, General Catalyst, Lightspeed, Khosla and Avenir led the round, and Cognition says its revenue run-rate topped $1.4 billion." },
-    { src: "TechStartups", when: "Dec 4",
-      url: "https://techstartups.com/2026/12/04/startup-funding-news-today-december-4-2026-cognition-baseten-gestala-pangram-panthalassa-more",
-      title: "AI inference provider Baseten closes a $3 billion Series G in two tranches",
-      sum: "TechStartups reports the tranches valued the company at $26 billion and $30 billion, with Sands Capital and Altimeter leading." },
+    { src: "TechCrunch", when: "Dec 3",
+      url: "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      title: "AI inference provider Baseten raises $3 billion at a $30 billion valuation",
+      sum: "TechCrunch reports the round values the company that runs AI models for other businesses at $30 billion." },
+    { src: "AI Funding Tracker", when: "Dec 5",
+      url: "https://aifundingtracker.com/ai-funding-news-december-3-4-2026/",
+      title: "AI-content detection startup Pangram raises a $50 million Series A",
+      sum: "AI Funding Tracker reports Andreessen Horowitz led the round for the company, which flags AI-generated text, images and video." },
     { src: "FinTech Global", when: "Dec 4",
       url: "https://fintech.global/2026/12/04/up-to-650m-raised-across-15-deals-this-week/",
       title: "UAE payments app Ziina raises a $52 million Series B aimed at small-business finance",
       sum: "FinTech Global reports Altos Ventures and Spice Expeditions co-led the round and that 290,000 of Ziina's users are business owners." },
-    { src: "FinTech Global", when: "Dec 4",
-      url: "https://fintech.global/2026/12/04/up-to-650m-raised-across-15-deals-this-week/",
-      title: "Audit automation startup Petual raises a $25 million Series A led by ICONIQ",
-      sum: "FinTech Global reports the AI company, which automates internal audit and SOX control testing, has now raised $45 million in total." },
     { src: "TechStartups", when: "Dec 3",
       url: "https://techstartups.com/2026/12/03/startup-funding-news-today-december-3-2026-bostongene-discovery-loop-catalym-outset-rangeview-more/",
       title: "AI customer-research platform Outset raises an $80 million Series C",
-      sum: "TechStartups reports Scale Venture Partners led the round, with Dropbox, Figma and HubSpot's venture arms joining." },
-    { src: "Hatz AI", when: "Dec 3",
-      url: "https://prnewswire.com/news-releases/new-report-reveals-about-half-of-small-business-ai-tasks-are-now-autonomous-highlighting-both-opportunity-and-risks-for-managed-service-providers-302956239.html",
-      title: "Vendor report says small businesses hand about half their AI tasks to autonomous agents",
-      sum: "Hatz AI says the share rose from 24% in January to about 48% in October across its 18,000 active users, though its survey methods are not fully described." }
+      sum: "TechStartups reports Scale Venture Partners led the round, with Dropbox, Figma and HubSpot's venture arms joining." }
   ]}
 ];
 
 const DATES = [
-  ["Dec 7", "Reported rollout of Google's shared Shopping carousel in the EEA, not yet confirmed by Google"],
   ["Dec 14", "Green Monday, one of the year's last big online shopping days"],
   ["Dec 16", "Google pauses Shopping ads in Italy; Etsy's updated Terms of Use are due to take effect"],
+  ["Dec 17", "Deadline for Google to meet the U.K. CMA's fair-ranking requirement in search"],
   ["Dec 23", "Reply briefs due on summary judgment in FTC v. Amazon"],
-  ["Dec 31", "Perion shareholder vote on the Affle acquisition"],
   ["Jan 1", "California's ban on companion chatbot toys for children takes effect; New York's RAISE Act takes effect; Google Ads surcharges change in France, Italy and Turkey"],
+  ["Jan 15", "Amazon's lower European referral fee for budget home linen and rugs takes effect, alongside reduced FBA rates in more categories"],
   ["Feb 1", "Google Analytics begins sharing EEA, U.K. and Swiss visitor IPs with linked Google Ads accounts"]
 ];
 /* ===== END DAILY DATA ===== */
