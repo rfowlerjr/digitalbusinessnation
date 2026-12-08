@@ -136,80 +136,84 @@ footer{border-top:3px solid var(--ink);padding:16px 0 32px;font-size:13px;color:
 
 <script>
 /* ===== DAILY DATA: everything below this line is what changes each day ===== */
-const EDITION = { date: "Monday, December 7, 2026", updated: "Updated 4:47 a.m. PT" };
+const EDITION = { date: "Tuesday, December 8, 2026", updated: "Updated 4:52 a.m. PT" };
 
 const LEAD = {
-  src: "Shopify (SEC filing)", when: "Dec 1",
-  url: "https://www.sec.gov/Archives/edgar/data/0001594805/000159480526000075/a2026bfcmpressrelease.htm",
-  title: "Shopify merchants sold $18.1 billion over Black Friday–Cyber Monday, up 24% from last year",
-  sum: "In a release filed with the SEC, Shopify says its preliminary, unaudited figures show sales peaking at $6.8 million per minute shortly after noon Eastern on Black Friday. The company also reports Shop Pay sales up 44% and orders arriving through AI channels up 6.6 times year over year."
+  src: "TechCrunch", when: "Dec 7",
+  url: "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+  title: "Have I Been Pwned says DoorDash’s November breach exposed data on more than 273 million customers",
+  sum: "TechCrunch reports the leaked records include names, emails, phone numbers and delivery addresses, and DoorDash says the attackers used AI tools to get in before it closed the access. The company has not said how many users it notified or whether it disputes the 273 million figure."
 };
 
 const ALSO = [
-  { src: "Salesforce", when: "Dec 3",
-    url: "https://www.salesforce.com/news/?p=97369",
-    title: "Salesforce puts global Cyber Week online sales at $352.4 billion, up 4.7%",
-    sum: "Salesforce attributes $77.5 billion of that to AI and agents and says brands running their own AI shopping agents grew sales 69% faster than those without." },
-  { src: "Digiday", when: "Dec 7",
-    url: "https://digiday.com/media/tiktoks-impressions-and-creator-led-sales-tell-different-stories",
-    title: "TikTok reach is shrinking for many creators even as its shop posts record holiday sales",
-    sum: "Digiday cites Metricool data showing TikTok impressions fell 48% in 2026, while TikTok says creators drove $1 billion in sales over Black Friday and Cyber Monday." }
+  { src: "Shopifreaks", when: "Dec 8",
+    url: "https://www.shopifreaks.com/nvidia-microsoft-openai-and-notion-form-a-working-group-to-build-standards-that-let-users-move-their-context-between-ai-agents/",
+    title: "Nvidia, Microsoft, OpenAI and Notion team up on standards for carrying user context between AI agents",
+    sum: "Shopifreaks reports the Interoperable Context group plans to build on MCP and Agent Skills, which Anthropic created, though Anthropic is not a member." },
+  { src: "PPC Land", when: "Dec 8",
+    url: "https://ppc.land/nielsen-splits-in-four-as-google-hires-to-bring-ads-into-the-gemini-app/",
+    title: "Nielsen divides into four companies as a Google DeepMind job post seeks to bring ads to Gemini",
+    sum: "PPC Land reports Nielsen’s advertiser tools move to DV after its roughly $2.15 billion DoubleVerify purchase, while Google says it is not rushing ads into the app." }
 ];
 
 const SECTIONS = [
   { id: "commerce", name: "Commerce", items: [
-    { src: "ChannelX", when: "Dec 7",
-      url: "https://channelx.world/2026/12/black-friday-records-broken-but-did-everyone-win",
-      title: "U.K. Cyber Weekend online spending hit a record, but not every retailer shared in it",
-      sum: "ChannelX cites Adobe's £4.12 billion total, up 8.6%, alongside IMRG data showing a 6.4% drop in Black Friday online revenue across its tracked retailers." },
-    { src: "PPC Land", when: "Dec 6",
-      url: "https://ppc.land/tiktok-shop-says-us-black-friday-sales-rose-84-but-gives-no-total",
-      title: "TikTok Shop reports 84% U.S. holiday sales growth without giving a dollar total",
-      sum: "PPC Land notes TikTok says more than 2.5 million creators drove over $1 billion in sales during its Nov. 11–30 campaign." },
-    { src: "Practical Ecommerce", when: "Dec 1",
-      url: "https://www.practicalecommerce.com/new-ecommerce-tools-december-1-2026",
-      title: "Shopify adds automatic chargeback evidence for orders placed by AI agents",
-      sum: "Practical Ecommerce reports the tool attaches the buyer's spending limit and approval record to disputes, while AWS added agent payment tools linking to Stripe, PayPal and Amazon Pay." },
-    { src: "Retail Dive", when: "Dec 4",
-      url: "https://www.retaildive.com/news/amazon-hundreds-job-cuts-retail-hr/876352/",
-      title: "Amazon cuts about 300 roles across its stores and HR organizations",
-      sum: "Retail Dive reports an Amazon spokesperson called it a relatively small number of roles, following earlier stores-team cuts in October." },
-    { src: "Shopifreaks", when: "Dec 3",
-      url: "https://www.shopifreaks.com/secret-sales-group-acquires-german-streetwear-retailer-defshop-to-turn-it-into-a-marketplace-as-it-eyes-more-european-deals/",
-      title: "Secret Sales Group buys Berlin streetwear seller DefShop to convert it into a marketplace",
-      sum: "Shopifreaks reports the U.K. off-price group will stop DefShop holding its own stock, a model it says lifted like-for-like sales about 60% at an earlier German acquisition." }
+    { src: "Shopifreaks", when: "Dec 8",
+      url: "https://shopifreaks.com/amazon-loses-its-court-challenge-to-the-cpsc-order-that-makes-it-responsible-for-recalling-400000-hazardous-fba-products",
+      title: "Court upholds CPSC order holding Amazon responsible for recalling 400,000 hazardous FBA items",
+      sum: "Shopifreaks reports the Nov. 24 Maryland ruling means Amazon, unless it wins an appeal, must notify buyers directly, offer full refunds and report to the CPSC for five years." },
+    { src: "Shopifreaks", when: "Dec 7",
+      url: "https://www.shopifreaks.com/amazon-and-ebay-pull-most-ai-chatbot-toys-from-their-digital-shelves/",
+      title: "Amazon restricts and eBay bans AI chatbot toys for children after an advocacy campaign",
+      sum: "Shopifreaks reports Amazon now allows only pre-approved brands meeting extra safety and privacy rules, while eBay’s ban applies worldwide." },
+    { src: "Shopifreaks", when: "Dec 7",
+      url: "https://www.shopifreaks.com/amazon-drafts-an-nyc-exit-plan-and-makes-sure-everyone-sees-it/",
+      title: "Amazon prepares contingency plans in case New York City passes a delivery worker bill",
+      sum: "Citing Business Insider, Shopifreaks reports Amazon says the bill would add about $5 per order, while a spokesperson called the scenarios preliminary." },
+    { src: "TechCrunch", when: "Dec 7",
+      url: "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      title: "Instinct’s AI agent can now place DoorDash orders by text message",
+      sum: "TechCrunch notes Uber’s CFO said only 500 customers had ordered through an agent out of 320 million Uber trips and orders." },
+    { src: "TechCrunch", when: "Dec 7",
+      url: "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
+      title: "Wing and DoorDash plan drone delivery in 50 communities across 10 U.S. metros in 2027",
+      sum: "TechCrunch reports seven of the metros are new, including Houston, Detroit, Phoenix and Philadelphia." },
+    { src: "Shopifreaks", when: "Dec 7",
+      url: "https://www.shopifreaks.com/black-friday-cyber-monday-2026-final-results/",
+      title: "Final Black Friday–Cyber Monday tallies show record U.S. online spending",
+      sum: "Shopifreaks rounds up Adobe’s $15.6 billion Cyber Monday figure, up 9.5%, alongside Shopify, Salesforce and NRF results." }
   ]},
   { id: "advertising", name: "Advertising", items: [
+    { src: "Digiday", when: "Dec 4",
+      url: "https://digiday.com/media/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/",
+      title: "Brands started holiday creator campaigns earlier this year, and Black Friday posts fell",
+      sum: "Digiday cites Traackr data showing Black Friday creator posts down 18% year over year after a 62% jump in October." },
     { src: "PPC Land", when: "Dec 6",
       url: "https://ppc.land/google-lets-exact-and-phrase-match-ads-into-its-ai-answers/",
       title: "Google now lets exact and phrase match keywords trigger ads in AI Overviews and AI Mode",
       sum: "PPC Land reports Google confirmed the change Dec. 4, limiting it to queries that show direct commercial intent in 12 English-language markets." },
-    { src: "PPC Land", when: "Dec 6",
-      url: "https://ppc.land/google-tests-product-descriptions-on-shopping-ads-at-the-bottom-of-ai-mode",
-      title: "Some Shopping ads in Google's AI Mode are showing a product description line",
-      sum: "PPC Land reports Google has not commented on the test or said whether the text comes from merchant feeds or is AI-written." },
-    { src: "PPC Land", when: "Dec 5",
-      url: "https://ppc.land/adcp-3-3-lets-ai-agents-buy-tv-spots-and-print-alongside-programmatic/",
-      title: "Ad Context Protocol 3.3 extends AI-agent buying to TV spots and print",
-      sum: "PPC Land reports AgenticAdvertising.org released the update Dec. 3, raising the number of tools agents can call from 78 to 83." },
     { src: "PPC Land", when: "Dec 5",
       url: "https://ppc.land/googles-off-switch-for-website-images-no-longer-covers-new-pmax-campaigns/",
       title: "New Performance Max campaigns now pull images from advertisers' sites by default",
       sum: "PPC Land reports that from Dec. 4 the account-level dynamic images setting no longer applies to new campaigns, while existing campaigns keep their settings." },
-    { src: "PPC Land", when: "Dec 3",
-      url: "https://ppc.land/meta-lets-android-app-ads-chase-four-weeks-of-in-app-spending-not-one/",
-      title: "Meta lets Android app advertisers optimize for 28 days of in-app spending",
-      sum: "PPC Land reports Meta's own test found return on ad spend over 4.7% higher than with seven-day optimization; iOS support is still in testing." },
     { src: "Net Influencer", when: "Dec 4",
       url: "https://www.netinfluencer.com/comscore-pegs-creator-media-value-gap-with-linear-tv-at-50b-usd/",
       title: "Comscore estimates creator content delivered $50 billion more value than advertisers paid",
-      sum: "Net Influencer reports Comscore put 2026 creator ad spend at about $11.6 billion against $61.6 billion for equivalent linear TV exposure." }
+      sum: "Net Influencer reports Comscore put 2026 creator ad spend at about $11.6 billion against $61.6 billion for equivalent linear TV exposure." },
+    { src: "PPC Land", when: "Dec 3",
+      url: "https://ppc.land/meta-lets-android-app-ads-chase-four-weeks-of-in-app-spending-not-one/",
+      title: "Meta lets Android app advertisers optimize for 28 days of in-app spending",
+      sum: "PPC Land reports Meta's own test found return on ad spend over 4.7% higher than with seven-day optimization; iOS support is still in testing." }
   ]},
   { id: "ai-funding", name: "AI & Funding", wide: true, items: [
-    { src: "Fortune", when: "Dec 5",
-      url: "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research",
-      title: "Anthropic and OpenAI move up their switch to quantum-resistant encryption to early 2027",
-      sum: "Fortune reports the joint statement followed an NSA call for an immediate transition, which Amazon, Apple, Google, Microsoft and others also backed." },
+    { src: "TechCrunch", when: "Dec 7",
+      url: "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
+      title: "The New York Times agrees to buy film-logging community Letterboxd for $330 million in cash",
+      sum: "TechCrunch reports the Times says the service has over 35 million members and the deal should close in the first quarter of 2027." },
+    { src: "TechCrunch", when: "Dec 7",
+      url: "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+      title: "Encryption-readiness startup QIZ Security raises a $19 million Series A led by Team8",
+      sum: "TechCrunch ties the round to last week’s NSA alert urging companies to adopt post-quantum cryptography now." },
     { src: "TechCrunch", when: "Dec 5",
       url: "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
       title: "YouTube will stop paying subscription revenue on fully AI-generated music",
@@ -221,15 +225,7 @@ const SECTIONS = [
     { src: "TechCrunch", when: "Dec 3",
       url: "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
       title: "AI inference provider Baseten raises $3 billion at a $30 billion valuation",
-      sum: "TechCrunch reports the round values the company that runs AI models for other businesses at $30 billion." },
-    { src: "Net Influencer", when: "Dec 2",
-      url: "https://www.netinfluencer.com/creator-economy-funding-2026-3-1-billion-80-rounds/",
-      title: "Creator economy startups raised $3.3 billion this year, mostly in four deals",
-      sum: "Net Influencer's count of 82 rounds through November finds Duetti, Whatnot, OnlyFans and Whop took 72% of the money." },
-    { src: "TechStartups", when: "Dec 3",
-      url: "https://techstartups.com/2026/12/03/startup-funding-news-today-december-3-2026-bostongene-discovery-loop-catalym-outset-rangeview-more/",
-      title: "AI customer-research platform Outset raises an $80 million Series C",
-      sum: "TechStartups reports Scale Venture Partners led the round, with Dropbox, Figma and HubSpot's venture arms joining." }
+      sum: "TechCrunch reports the round values the company that runs AI models for other businesses at $30 billion." }
   ]}
 ];
 
