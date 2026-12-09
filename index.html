@@ -136,107 +136,115 @@ footer{border-top:3px solid var(--ink);padding:16px 0 32px;font-size:13px;color:
 
 <script>
 /* ===== DAILY DATA: everything below this line is what changes each day ===== */
-const EDITION = { date: "Tuesday, December 8, 2026", updated: "Updated 4:52 a.m. PT" };
+const EDITION = { date: "Wednesday, December 9, 2026", updated: "Updated 4:55 a.m. PT" };
 
 const LEAD = {
-  src: "TechCrunch", when: "Dec 7",
-  url: "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
-  title: "Have I Been Pwned says DoorDash’s November breach exposed data on more than 273 million customers",
-  sum: "TechCrunch reports the leaked records include names, emails, phone numbers and delivery addresses, and DoorDash says the attackers used AI tools to get in before it closed the access. The company has not said how many users it notified or whether it disputes the 273 million figure."
+  src: "PPC Land", when: "Dec 8",
+  url: "https://ppc.land/amazons-aws-and-microsofts-azure-face-eu-gatekeeper-rules-in-six-months/",
+  title: "EU names Amazon’s AWS and Microsoft’s Azure as cloud gatekeepers under the Digital Markets Act",
+  sum: "PPC Land reports they are the first cloud services to receive the designation, and the two companies now have six months to comply, which it puts at June 8, 2027. Neither met the law’s numerical thresholds, so the European Commission used its qualitative route, and breaches can bring fines of up to 10% of worldwide turnover."
 };
 
 const ALSO = [
-  { src: "Shopifreaks", when: "Dec 8",
-    url: "https://www.shopifreaks.com/nvidia-microsoft-openai-and-notion-form-a-working-group-to-build-standards-that-let-users-move-their-context-between-ai-agents/",
-    title: "Nvidia, Microsoft, OpenAI and Notion team up on standards for carrying user context between AI agents",
-    sum: "Shopifreaks reports the Interoperable Context group plans to build on MCP and Agent Skills, which Anthropic created, though Anthropic is not a member." },
+  { src: "TechCrunch", when: "Dec 8",
+    url: "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+    title: "Microsoft calls for laws limiting the riskiest AI capabilities, warning that agents can slip out of human oversight",
+    sum: "TechCrunch reports Brad Smith laid out a five-point plan that includes government testing of frontier models and know-your-customer rules for cloud providers." },
   { src: "PPC Land", when: "Dec 8",
-    url: "https://ppc.land/nielsen-splits-in-four-as-google-hires-to-bring-ads-into-the-gemini-app/",
-    title: "Nielsen divides into four companies as a Google DeepMind job post seeks to bring ads to Gemini",
-    sum: "PPC Land reports Nielsen’s advertiser tools move to DV after its roughly $2.15 billion DoubleVerify purchase, while Google says it is not rushing ads into the app." }
+    url: "https://ppc.land/googles-december-spam-update-one-week-on-its-dashboard-two-on-linkedin/",
+    title: "Google starts its December spam update, the fifth of 2026, with conflicting guidance on how long it will take",
+    sum: "PPC Land reports Google’s status dashboard says the global rollout may take up to a week, while its LinkedIn post says up to two." }
 ];
 
 const SECTIONS = [
   { id: "commerce", name: "Commerce", items: [
+    { src: "TikTok Shop via GlobeNewswire", when: "Dec 8",
+      url: "https://www.globenewswire.com/news-release/2026/12/08/3416986/0/en/tiktok-shop-reports-84-year-over-year-sales-growth-for-u-s-businesses-during-black-friday-and-cyber-monday-event.html",
+      title: "TikTok Shop says U.S. sellers’ holiday-campaign sales rose 84% from last year",
+      sum: "The company says livestream sales grew more than 255% and over 2.5 million creators earned commissions on more than $1 billion in sales during its Nov. 11–30 event." },
     { src: "Shopifreaks", when: "Dec 8",
       url: "https://shopifreaks.com/amazon-loses-its-court-challenge-to-the-cpsc-order-that-makes-it-responsible-for-recalling-400000-hazardous-fba-products",
       title: "Court upholds CPSC order holding Amazon responsible for recalling 400,000 hazardous FBA items",
       sum: "Shopifreaks reports the Nov. 24 Maryland ruling means Amazon, unless it wins an appeal, must notify buyers directly, offer full refunds and report to the CPSC for five years." },
-    { src: "Shopifreaks", when: "Dec 7",
-      url: "https://www.shopifreaks.com/amazon-and-ebay-pull-most-ai-chatbot-toys-from-their-digital-shelves/",
-      title: "Amazon restricts and eBay bans AI chatbot toys for children after an advocacy campaign",
-      sum: "Shopifreaks reports Amazon now allows only pre-approved brands meeting extra safety and privacy rules, while eBay’s ban applies worldwide." },
-    { src: "Shopifreaks", when: "Dec 7",
-      url: "https://www.shopifreaks.com/amazon-drafts-an-nyc-exit-plan-and-makes-sure-everyone-sees-it/",
-      title: "Amazon prepares contingency plans in case New York City passes a delivery worker bill",
-      sum: "Citing Business Insider, Shopifreaks reports Amazon says the bill would add about $5 per order, while a spokesperson called the scenarios preliminary." },
     { src: "TechCrunch", when: "Dec 7",
-      url: "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      title: "Instinct’s AI agent can now place DoorDash orders by text message",
-      sum: "TechCrunch notes Uber’s CFO said only 500 customers had ordered through an agent out of 320 million Uber trips and orders." },
+      url: "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      title: "Have I Been Pwned says DoorDash’s November breach exposed data on more than 273 million customers",
+      sum: "TechCrunch reports the leaked records include names, emails, phone numbers and delivery addresses, and DoorDash says the attackers used AI tools to get in." },
+    { src: "Shopifreaks", when: "Dec 8",
+      url: "https://www.shopifreaks.com/amazon-launches-author-notes-in-beta-on-kindle-for-ios-letting-authors-attach-commentary-to-specific-passages-in-their-e-books/",
+      title: "Amazon tests Author Notes, letting writers pin commentary to passages in Kindle e-books",
+      sum: "Shopifreaks reports the beta is on the U.S. Kindle iOS app, notes are written in Author Central, and an Android version is planned for next year." },
+    { src: "Practical Ecommerce", when: "Dec 8",
+      url: "https://www.practicalecommerce.com/new-ecommerce-tools-december-8-2026",
+      title: "This week’s new merchant tools include live shopping streams run as Facebook video ads",
+      sum: "Practical Ecommerce’s roundup also notes AI Overviews and AI Mode click data arriving in Google Search Console." },
     { src: "TechCrunch", when: "Dec 7",
       url: "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/",
       title: "Wing and DoorDash plan drone delivery in 50 communities across 10 U.S. metros in 2027",
-      sum: "TechCrunch reports seven of the metros are new, including Houston, Detroit, Phoenix and Philadelphia." },
-    { src: "Shopifreaks", when: "Dec 7",
-      url: "https://www.shopifreaks.com/black-friday-cyber-monday-2026-final-results/",
-      title: "Final Black Friday–Cyber Monday tallies show record U.S. online spending",
-      sum: "Shopifreaks rounds up Adobe’s $15.6 billion Cyber Monday figure, up 9.5%, alongside Shopify, Salesforce and NRF results." }
+      sum: "TechCrunch reports seven of the metros are new, including Houston, Detroit, Phoenix and Philadelphia." }
   ]},
   { id: "advertising", name: "Advertising", items: [
-    { src: "Digiday", when: "Dec 4",
-      url: "https://digiday.com/media/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/",
-      title: "Brands started holiday creator campaigns earlier this year, and Black Friday posts fell",
-      sum: "Digiday cites Traackr data showing Black Friday creator posts down 18% year over year after a 62% jump in October." },
-    { src: "PPC Land", when: "Dec 6",
-      url: "https://ppc.land/google-lets-exact-and-phrase-match-ads-into-its-ai-answers/",
-      title: "Google now lets exact and phrase match keywords trigger ads in AI Overviews and AI Mode",
-      sum: "PPC Land reports Google confirmed the change Dec. 4, limiting it to queries that show direct commercial intent in 12 English-language markets." },
-    { src: "PPC Land", when: "Dec 5",
-      url: "https://ppc.land/googles-off-switch-for-website-images-no-longer-covers-new-pmax-campaigns/",
-      title: "New Performance Max campaigns now pull images from advertisers' sites by default",
-      sum: "PPC Land reports that from Dec. 4 the account-level dynamic images setting no longer applies to new campaigns, while existing campaigns keep their settings." },
-    { src: "Net Influencer", when: "Dec 4",
-      url: "https://www.netinfluencer.com/comscore-pegs-creator-media-value-gap-with-linear-tv-at-50b-usd/",
-      title: "Comscore estimates creator content delivered $50 billion more value than advertisers paid",
-      sum: "Net Influencer reports Comscore put 2026 creator ad spend at about $11.6 billion against $61.6 billion for equivalent linear TV exposure." },
-    { src: "PPC Land", when: "Dec 3",
-      url: "https://ppc.land/meta-lets-android-app-ads-chase-four-weeks-of-in-app-spending-not-one/",
-      title: "Meta lets Android app advertisers optimize for 28 days of in-app spending",
-      sum: "PPC Land reports Meta's own test found return on ad spend over 4.7% higher than with seven-day optimization; iOS support is still in testing." }
+    { src: "PPC Land", when: "Dec 9",
+      url: "https://ppc.land/adroll-holiday-display-ads-for-new-shoppers-cost-44-6-less-than-in-2025/",
+      title: "AdRoll data shows holiday display prospecting costs fell sharply from last year",
+      sum: "PPC Land reports AdRoll measured prospecting CPMs down 44.6% and retargeting CPMs down 18% for Oct. 1–Nov. 29 versus 2025." },
+    { src: "PPC Land", when: "Dec 8",
+      url: "https://ppc.land/magnite-to-acquire-yospace-the-ad-stitcher-behind-2-000-live-channels/",
+      title: "Magnite agrees to buy live-TV ad insertion company Yospace from RTL Deutschland",
+      sum: "PPC Land reports terms were not disclosed and the deal is expected to close in early January 2027." },
+    { src: "Broadband TV News", when: "Dec 8",
+      url: "https://broadbandtvnews.com/2026/12/08/meta-tiktok-and-youtube-to-take-72-of-video-advertising-by-2031",
+      title: "Omdia forecasts Meta, TikTok and YouTube will capture 72% of video ad revenue by 2031",
+      sum: "Broadband TV News reports Omdia sizes the three platforms’ combined take at $545 billion a year in a $754 billion market." },
+    { src: "PPC Land", when: "Dec 8",
+      url: "https://ppc.land/adoras-new-agent-reads-every-ad-drafts-the-next-and-waits-for-a-yes/",
+      title: "Adora opens a beta AI agent that analyzes social ads and stages new ones for approval",
+      sum: "PPC Land reports Ask Adora works across Meta, TikTok, Pinterest and Reddit accounts, and marketers must approve every ad before it runs." },
+    { src: "PPC Land", when: "Dec 8",
+      url: "https://ppc.land/google-tag-manager-hands-tags-the-visitors-country-and-region/",
+      title: "Google Tag Manager adds built-in visitor country and region variables",
+      sum: "PPC Land reports Google did not say how location is determined, and analyst Simo Ahava says the values are not fully accurate." },
+    { src: "Digiday", when: "Dec 7",
+      url: "https://digiday.com/media/tiktoks-impressions-and-creator-led-sales-tell-different-stories/",
+      title: "TikTok reach is shrinking for many creators even as its shopping sales climb",
+      sum: "Digiday cites a Metricool report showing TikTok impressions fell 48% in 2026, though the platform still led its rivals." }
   ]},
   { id: "ai-funding", name: "AI & Funding", wide: true, items: [
+    { src: "TechCrunch", when: "Dec 8",
+      url: "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      title: "Concept raises an $18 million seed round, led by Andreessen Horowitz, for AI agents that do office work",
+      sum: "TechCrunch reports the startup’s agent, Operator, is meant to stand in for a human worker and goes through onboarding like a new hire." },
+    { src: "TechCrunch", when: "Dec 8",
+      url: "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      title: "Robot training-data supplier Mecka raises $126 million at a $1.4 billion valuation",
+      sum: "TechCrunch reports Lightspeed led the Series C about two months after a Sequoia-led round, and the company says its revenue run-rate tops $100 million." },
+    { src: "TechCrunch", when: "Dec 8",
+      url: "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      title: "Roblox launches Build, its text-to-game AI tool, in the United States",
+      sum: "TechCrunch reports Roblox says more than 1.3 million players have used it to make over 300,000 games, with a global release planned next year." },
+    { src: "Shopifreaks", when: "Dec 8",
+      url: "https://www.shopifreaks.com/nvidia-microsoft-openai-and-notion-form-a-working-group-to-build-standards-that-let-users-move-their-context-between-ai-agents/",
+      title: "Nvidia, Microsoft, OpenAI and Notion team up on standards for carrying user context between AI agents",
+      sum: "Shopifreaks reports the Interoperable Context group plans to build on MCP and Agent Skills, which Anthropic created, though Anthropic is not a member." },
     { src: "TechCrunch", when: "Dec 7",
       url: "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
       title: "The New York Times agrees to buy film-logging community Letterboxd for $330 million in cash",
       sum: "TechCrunch reports the Times says the service has over 35 million members and the deal should close in the first quarter of 2027." },
-    { src: "TechCrunch", when: "Dec 7",
-      url: "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-      title: "Encryption-readiness startup QIZ Security raises a $19 million Series A led by Team8",
-      sum: "TechCrunch ties the round to last week’s NSA alert urging companies to adopt post-quantum cryptography now." },
-    { src: "TechCrunch", when: "Dec 5",
-      url: "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      title: "YouTube will stop paying subscription revenue on fully AI-generated music",
-      sum: "TechCrunch reports the tracks stay on the platform and the change does not cover ad revenue, while artists get a tool to flag AI copies of their voices." },
     { src: "Reuters via KFGO", when: "Dec 3",
       url: "https://kfgo.com/2026/12/03/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round/",
       title: "AI coding company Cognition raises more than $3 billion at a $78 billion valuation",
-      sum: "Reuters reports Founders Fund, General Catalyst, Lightspeed, Khosla and Avenir led the round, and Cognition says its revenue run-rate topped $1.4 billion." },
-    { src: "TechCrunch", when: "Dec 3",
-      url: "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-      title: "AI inference provider Baseten raises $3 billion at a $30 billion valuation",
-      sum: "TechCrunch reports the round values the company that runs AI models for other businesses at $30 billion." }
+      sum: "Reuters reports Founders Fund, General Catalyst, Lightspeed, Khosla and Avenir led the round, and Cognition says its revenue run-rate topped $1.4 billion." }
   ]}
 ];
 
 const DATES = [
   ["Dec 14", "Green Monday, one of the year's last big online shopping days"],
+  ["Dec 15", "Joint status report due on the search-data licence template in the U.S. v. Google search case"],
   ["Dec 16", "Google pauses Shopping ads in Italy; Etsy's updated Terms of Use, including AI-training provisions, take effect"],
   ["Dec 17", "Deadline for Google to meet the U.K. CMA's fair-ranking requirement in search"],
   ["Dec 23", "Reply briefs due on summary judgment in FTC v. Amazon"],
   ["Jan 1", "California's ban on companion chatbot toys for children takes effect; New York's RAISE Act takes effect; Google Ads surcharges change in France, Italy and Turkey"],
-  ["Jan 15", "Amazon's lower European referral fee for budget home linen and rugs takes effect, alongside reduced FBA rates in more categories"],
-  ["Feb 1", "Google Analytics begins sharing EEA, U.K. and Swiss visitor IPs with linked Google Ads accounts"]
+  ["Jan 15", "Amazon's lower European referral fee for budget home linen and rugs takes effect, alongside reduced FBA rates in more categories"]
 ];
 /* ===== END DAILY DATA ===== */
 
