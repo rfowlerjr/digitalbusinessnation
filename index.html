@@ -136,28 +136,40 @@ footer{border-top:3px solid var(--ink);padding:16px 0 32px;font-size:13px;color:
 
 <script>
 /* ===== DAILY DATA: everything below this line is what changes each day ===== */
-const EDITION = { date: "Thursday, December 10, 2026", updated: "Updated 4:50 a.m. PT" };
+const EDITION = { date: "Friday, December 11, 2026", updated: "Updated 4:50 a.m. PT" };
 
 const LEAD = {
-  src: "PPC Land", when: "Dec 9",
-  url: "https://ppc.land/meta-loses-eu-court-fight-over-2023-ban-on-behavioural-advertising-data/",
-  title: "EU General Court rejects Meta’s challenge to the 2023 order limiting its use of Facebook and Instagram data for behavioural ads",
-  sum: "PPC Land reports the court dismissed Meta’s case against the European Data Protection Board’s urgent binding decision of October 2023, finding that personalised ads are at most an ancillary part of Meta’s services. With neither contract nor legitimate interest available as a legal basis, user consent is the remaining route, PPC Land says."
+  src: "TechCrunch", when: "Dec 10",
+  url: "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
+  title: "Google brings checkout inside YouTube ads with an update to its Universal Commerce Protocol",
+  sum: "TechCrunch reports Google says UCP-enabled checkout through Google Pay for YouTube ads on mobile and TV becomes generally available in the U.S. this week; the open standard was co-developed with Shopify, Amazon, Salesforce, Square and Microsoft. TechCrunch also cites Adyen’s figure that AI agents handled less than 0.5% of online retail transactions over Black Friday and Cyber Monday."
 };
 
 const ALSO = [
-  { src: "TechCrunch", when: "Dec 9",
-    url: "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-    title: "AI search engine for developers Exa raises $500 million at a $7 billion valuation",
-    sum: "TechCrunch reports Menlo Ventures led the Series D seven months after a round at $2.2 billion, and Menlo puts Exa’s annual recurring revenue above $100 million." },
-  { src: "PPC Land", when: "Dec 9",
-    url: "https://ppc.land/meta-faces-uk-probe-over-blocking-rival-ai-agents-on-whatsapp/",
-    title: "U.K. competition regulator investigates whether Meta is shutting rival AI agents out of WhatsApp",
-    sum: "PPC Land reports the CMA says it is minded to order interim measures restoring rivals’ previous access while it examines how Meta promotes its own agent, Muse." }
+  { src: "TechCrunch", when: "Dec 10",
+    url: "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+    title: "AI finance platform Rogo raises $400 million at a $3.75 billion valuation",
+    sum: "TechCrunch reports Bessemer and General Catalyst co-led the Series E, and Rogo says its annual recurring revenue has passed $100 million." },
+  { src: "TechCrunch", when: "Dec 10",
+    url: "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+    title: "Meta connects its Muse AI agent to HubSpot, Xero, Zendesk and other business tools",
+    sum: "TechCrunch reports Meta will test Muse in eligible Meta One professional plans, which start at $14.99 a month, at no extra cost to existing subscribers." }
 ];
 
 const SECTIONS = [
   { id: "commerce", name: "Commerce", items: [
+    { src: "Commerce via GlobeNewswire", when: "Dec 10",
+      url: "https://globenewswire.com/news-release/2026/12/10/3419623/0/en/commerce-enables-bigcommerce-merchants-to-integrate-ucp-across-google-search-including-ai-mode-and-the-gemini-app.html",
+      title: "BigCommerce merchants can start selling directly in Google Search, AI Mode and Gemini",
+      sum: "The company says the Universal Commerce Protocol setup is rolling out to eligible merchants through Channel Manager or Feedonomics, with orders flowing back into BigCommerce." },
+    { src: "TechCrunch", when: "Dec 10",
+      url: "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+      title: "Rocket Money agrees to pay $27.5 million to settle FTC and state claims over savings promises and cancellation",
+      sum: "TechCrunch reports the proposed settlement needs court approval and the FTC alleged cancelling Premium took up to 15 screens." },
+    { src: "PPC Land", when: "Dec 7",
+      url: "https://ppc.land/from-2027-a-clean-walmart-account-wont-cover-for-a-problem-product/",
+      title: "Walmart Marketplace will police return rates item by item starting in January",
+      sum: "PPC Land reports products with high seller-accountable returns may be warned or unpublished even when the seller’s overall rate meets the standard." },
     { src: "Modern Retail", when: "Dec 10",
       url: "https://www.modernretail.co/marketing/poshmark-thredup-fashionphile-promotions-holiday-shoppers-resale/",
       title: "Resale sites Poshmark, ThredUp and Fashionphile lean on holiday promotions to court gift shoppers",
@@ -166,20 +178,24 @@ const SECTIONS = [
       url: "https://www.modernretail.co/technology/the-rise-of-ai-scam-marketing/",
       title: "Visa says it blocked far more payment scams this Black Friday as AI widens the attack surface",
       sum: "Modern Retail reports Visa put the dollar value of blocked scams up 75% from last year, with the number of blocked scams up 15%." },
-    { src: "Shopifreaks", when: "Dec 9",
-      url: "https://www.shopifreaks.com/amazon-tests-stair-climbing-delivery-robots-in-austin-nearly-four-years-after-shutting-down-its-scout-sidewalk-robot-program/",
-      title: "Amazon trials step-climbing delivery robots with customers in Austin",
-      sum: "Shopifreaks reports the robots use technology from Rivr, which Amazon bought in March, and Amazon says it is not rushing to expand the tests." },
-    { src: "TechCrunch", when: "Dec 8",
-      url: "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million",
-      title: "Bites, an AI food-ordering app co-founded by Grubhub’s Matt Maloney, raises a $6 million seed round",
-      sum: "TechCrunch reports Google Ventures led the round and the app charges diners and restaurants $1 each per order, aiming to undercut delivery apps’ menu prices." },
     { src: "TikTok Shop via GlobeNewswire", when: "Dec 8",
       url: "https://www.globenewswire.com/news-release/2026/12/08/3416986/0/en/tiktok-shop-reports-84-year-over-year-sales-growth-for-u-s-businesses-during-black-friday-and-cyber-monday-event.html",
       title: "TikTok Shop says U.S. sellers’ holiday-campaign sales rose 84% from last year",
       sum: "The company says livestream sales grew more than 255% and over 2.5 million creators earned commissions on more than $1 billion in sales during its Nov. 11–30 event." }
   ]},
   { id: "advertising", name: "Advertising", items: [
+    { src: "Digiday", when: "Dec 9",
+      url: "https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers/",
+      title: "OpenAI offers ad credits to advertisers who raise ChatGPT spending through year-end",
+      sum: "Digiday reports existing advertisers can earn credits worth 20% of spend above their baseline, capped at $300,000, through Dec. 31." },
+    { src: "PPC Land", when: "Dec 10",
+      url: "https://ppc.land/google-bans-prediction-market-ads-in-utah-the-sixth-us-state-shut-out/",
+      title: "Google stops prediction-market ads in Utah, the sixth U.S. state excluded",
+      sum: "PPC Land reports the policy change took effect Dec. 9 with no transition period and Google gave no reason." },
+    { src: "PPC Land", when: "Dec 11",
+      url: "https://ppc.land/spotify-cuts-400-jobs-as-youtube-lets-viewers-buy-straight-from-its-ads/",
+      title: "Spotify cuts about 400 jobs and puts its advertising business under one leader",
+      sum: "PPC Land reports the cuts equal about 5% of staff, with advertising merged under Heidi Andersen." },
     { src: "Digiday", when: "Dec 8",
       url: "https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/",
       title: "Amazon and Google will both count display impressions more strictly next year",
@@ -191,41 +207,33 @@ const SECTIONS = [
     { src: "Shopifreaks", when: "Dec 9",
       url: "https://www.shopifreaks.com/metas-ad-models-now-search-much-older-user-activity-which-meta-says-raised-facebook-feed-and-reels-conversion-rates-1-2/",
       title: "Meta details an ad-ranking system that draws on much older user activity",
-      sum: "Shopifreaks reports Meta says the approach lifted conversion rates 1.2% for Facebook Feed and Reels ads but does not say how far back the history reaches." },
-    { src: "PPC Land", when: "Dec 8",
-      url: "https://ppc.land/nielsen-splits-in-four-as-google-hires-to-bring-ads-into-the-gemini-app/",
-      title: "Google DeepMind posts a job to bring advertising to the Gemini app as Nielsen splits into four units",
-      sum: "PPC Land reports the listing was spotted by Search Engine Roundtable, while Google’s Philipp Schindler has said the company is not rushing ads into Gemini." },
-    { src: "PPC Land", when: "Dec 9",
-      url: "https://ppc.land/up-to-a-week-up-to-two-googles-december-spam-update-took-28-hours/",
-      title: "Google’s December spam update finished in about 28 hours",
-      sum: "PPC Land reports the rollout ended Dec. 9 despite guidance of up to one or two weeks, and the pre-announced December core update had not yet begun." },
-    { src: "PPC Land", when: "Dec 8",
-      url: "https://ppc.land/google-ads-lets-advertisers-snooze-recommendations-until-a-date-they-pick/",
-      title: "Google Ads appears to let advertisers dismiss recommendations until a date they choose",
-      sum: "PPC Land reports the option was spotted in screenshots and Google has not announced it." }
+      sum: "Shopifreaks reports Meta says the approach lifted conversion rates 1.2% for Facebook Feed and Reels ads but does not say how far back the history reaches." }
   ]},
   { id: "ai-funding", name: "AI & Funding", wide: true, items: [
+    { src: "TechCrunch", when: "Dec 10",
+      url: "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      title: "Conduct, founded by Palantir alumni, raises $100 million at a $1.35 billion valuation",
+      sum: "TechCrunch reports Iconiq led the round for the startup, which targets the planning work that happens before software gets coded." },
+    { src: "TechCrunch", when: "Dec 10",
+      url: "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      title: "Gemini in Chrome can now run saved AI skills automatically when they fit the page",
+      sum: "TechCrunch reports users can switch automatic use on or off for each skill, and the update is rolling out to desktop users wherever Gemini in Chrome is offered." },
+    { src: "TechCrunch", when: "Dec 10",
+      url: "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+      title: "Meta adds a $4.99-a-month paid tier to its Edits video app for creators",
+      sum: "TechCrunch reports the plan includes 200GB of storage and higher AI usage limits, alongside a new free 10GB tier." },
+    { src: "TechCrunch", when: "Dec 9",
+      url: "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      title: "AI search engine for developers Exa raises $500 million at a $7 billion valuation",
+      sum: "TechCrunch reports Menlo Ventures led the Series D seven months after a round at $2.2 billion." },
     { src: "TechCrunch", when: "Dec 9",
       url: "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
       title: "Hercules raises $41 million to let companies build their own CRM and ERP software with AI",
       sum: "TechCrunch reports General Catalyst led the Series A for the startup from Brendan Falk, who sold Fig to Amazon Web Services in 2023." },
     { src: "TechCrunch", when: "Dec 9",
-      url: "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/?v=2",
-      title: "AgentPhone raises $4.5 million to give AI agents phone numbers for calls and messaging",
-      sum: "TechCrunch reports the startup counts 7,500 customers, about a quarter of them paying." },
-    { src: "Shopifreaks", when: "Dec 9",
-      url: "https://www.shopifreaks.com/googles-gemini-4-neon-wins-over-replit-and-rippling-as-businesses-warm-to-its-new-models-while-claude-still-dominates-coding/",
-      title: "Replit and Rippling adopt Google’s Gemini 4 Neon as business interest in Google’s models grows",
-      sum: "Shopifreaks, citing The Information, reports Replit made Neon its default for finance, marketing and sales work." },
-    { src: "TechCrunch", when: "Dec 8",
-      url: "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-      title: "Concept raises an $18 million seed round, led by Andreessen Horowitz, for AI agents that do office work",
-      sum: "TechCrunch reports the startup’s agent, Operator, is meant to stand in for a human worker and goes through onboarding like a new hire." },
-    { src: "TechCrunch", when: "Dec 8",
-      url: "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
-      title: "Robot training-data supplier Mecka raises $126 million at a $1.4 billion valuation",
-      sum: "TechCrunch reports Lightspeed led the Series C about two months after a Sequoia-led round, and the company says its revenue run-rate tops $100 million." }
+      url: "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+      title: "Karta raises a $50 million Series B for U.S. credit cards aimed at wealthy foreign nationals",
+      sum: "TechCrunch reports Norwest led the round and Karta’s cards cost $300 a year with limits up to $200,000." }
   ]}
 ];
 
@@ -233,9 +241,9 @@ const DATES = [
   ["Dec 14", "Green Monday, one of the year's last big online shopping days"],
   ["Dec 16", "Google pauses Shopping ads in Italy; Etsy's updated Terms of Use, including AI-training provisions, take effect"],
   ["Dec 17", "Deadline for Google to meet the U.K. CMA's fair-ranking requirement in search"],
-  ["Dec 23", "Reply briefs due on summary judgment in FTC v. Amazon"],
+  ["Dec 18", "Amazon requires prepaid return labels on U.S. seller-fulfilled orders"],
+  ["Dec 31", "OpenAI's holiday ad-credit program for ChatGPT advertisers ends"],
   ["Jan 1", "Amazon starts counting retail display impressions only when ads reach the screen; California's companion chatbot toy ban and New York's RAISE Act take effect; Google Ads surcharges change in France, Italy and Turkey"],
-  ["Jan 15", "Amazon's lower European referral fee for budget home linen and rugs takes effect, alongside reduced FBA rates in more categories"],
   ["Feb 17", "Google Ad Manager and AdSense move display impression counting to begin-to-render after this date"]
 ];
 /* ===== END DAILY DATA ===== */
