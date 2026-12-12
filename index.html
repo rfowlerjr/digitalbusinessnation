@@ -136,28 +136,36 @@ footer{border-top:3px solid var(--ink);padding:16px 0 32px;font-size:13px;color:
 
 <script>
 /* ===== DAILY DATA: everything below this line is what changes each day ===== */
-const EDITION = { date: "Friday, December 11, 2026", updated: "Updated 4:50 a.m. PT" };
+const EDITION = { date: "Saturday, December 12, 2026", updated: "Updated 4:50 a.m. PT" };
 
 const LEAD = {
-  src: "TechCrunch", when: "Dec 10",
-  url: "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
-  title: "Google brings checkout inside YouTube ads with an update to its Universal Commerce Protocol",
-  sum: "TechCrunch reports Google says UCP-enabled checkout through Google Pay for YouTube ads on mobile and TV becomes generally available in the U.S. this week; the open standard was co-developed with Shopify, Amazon, Salesforce, Square and Microsoft. TechCrunch also cites Adyen’s figure that AI agents handled less than 0.5% of online retail transactions over Black Friday and Cyber Monday."
+  src: "Search Engine Land", when: "Dec 11",
+  url: "https://searchengineland.com/chatgpt-ads-expands-business-agents-and-simplifies-product-feed-management-504215",
+  title: "OpenAI widens ChatGPT Ads with shareable Business Agents and in-chat product feed management",
+  sum: "Search Engine Land reports advertisers can now share Business Agent links, add an “Ask [brand] a question” button to Business Agent ads, and manage product feeds through the Ads Manager plugin via CSV, hosted URL or SFTP. OpenAI also says Max Bid and Max CPC bidding will be retired the week of Jan. 4, advising a move to Target CPA and Target CPC."
 };
 
 const ALSO = [
-  { src: "TechCrunch", when: "Dec 10",
-    url: "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
-    title: "AI finance platform Rogo raises $400 million at a $3.75 billion valuation",
-    sum: "TechCrunch reports Bessemer and General Catalyst co-led the Series E, and Rogo says its annual recurring revenue has passed $100 million." },
-  { src: "TechCrunch", when: "Dec 10",
-    url: "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-    title: "Meta connects its Muse AI agent to HubSpot, Xero, Zendesk and other business tools",
-    sum: "TechCrunch reports Meta will test Muse in eligible Meta One professional plans, which start at $14.99 a month, at no extra cost to existing subscribers." }
+  { src: "The Motley Fool", when: "Dec 11",
+    url: "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-shopify-jumps-on-strong-holiday-sales-momentum-and-broadening-growth/",
+    title: "Shopify shares climb about 10% on holiday sales momentum",
+    sum: "The Motley Fool reports the stock closed at $161.28 on Dec. 11 and notes merchants sold $18.1 billion over Black Friday weekend, up 24%." },
+  { src: "Shopifreaks", when: "Dec 11",
+    url: "https://shopifreaks.com/affirm-wins-fdic-approval-for-affirm-bank-a-nevada-industrial-loan-company-that-will-let-it-take-deposits-and-make-its-own-loans",
+    title: "Affirm gets FDIC approval for its own bank, letting it take deposits and make loans directly",
+    sum: "Shopifreaks reports the Nevada industrial loan company is expected to open in Affirm’s fiscal 2028, which begins July 1, 2027." }
 ];
 
 const SECTIONS = [
   { id: "commerce", name: "Commerce", items: [
+    { src: "Retail Dive", when: "Dec 11",
+      url: "https://retaildive.com/news/beauty-apparel-set-to-win-with-last-minute-holiday-shoppers/876897",
+      title: "Beauty and apparel stand to gain most from last-minute holiday buying",
+      sum: "Retail Dive cites Deluxe data showing small and midsize merchants in those categories saw transactions rise about 18% to 20% in the week before Christmas versus Thanksgiving week in 2025." },
+    { src: "Shopifreaks", when: "Dec 11",
+      url: "https://shopifreaks.com/saas-group-buys-shopify-plus-address-validation-app-address-validator-from-clearer-io-its-second-address-checking-app-of-2026",
+      title: "saas.group acquires the Address Validator app for Shopify Plus and BigCommerce stores",
+      sum: "Shopifreaks reports seller clearer.io is refocusing on REVIEWS.io and Boost, and terms were not disclosed." },
     { src: "Commerce via GlobeNewswire", when: "Dec 10",
       url: "https://globenewswire.com/news-release/2026/12/10/3419623/0/en/commerce-enables-bigcommerce-merchants-to-integrate-ucp-across-google-search-including-ai-mode-and-the-gemini-app.html",
       title: "BigCommerce merchants can start selling directly in Google Search, AI Mode and Gemini",
@@ -166,74 +174,66 @@ const SECTIONS = [
       url: "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
       title: "Rocket Money agrees to pay $27.5 million to settle FTC and state claims over savings promises and cancellation",
       sum: "TechCrunch reports the proposed settlement needs court approval and the FTC alleged cancelling Premium took up to 15 screens." },
-    { src: "PPC Land", when: "Dec 7",
-      url: "https://ppc.land/from-2027-a-clean-walmart-account-wont-cover-for-a-problem-product/",
-      title: "Walmart Marketplace will police return rates item by item starting in January",
-      sum: "PPC Land reports products with high seller-accountable returns may be warned or unpublished even when the seller’s overall rate meets the standard." },
-    { src: "Modern Retail", when: "Dec 10",
-      url: "https://www.modernretail.co/marketing/poshmark-thredup-fashionphile-promotions-holiday-shoppers-resale/",
-      title: "Resale sites Poshmark, ThredUp and Fashionphile lean on holiday promotions to court gift shoppers",
-      sum: "Modern Retail reports Poshmark says gift-related searches are up more than 30% from last holiday season." },
-    { src: "Modern Retail", when: "Dec 10",
-      url: "https://www.modernretail.co/technology/the-rise-of-ai-scam-marketing/",
-      title: "Visa says it blocked far more payment scams this Black Friday as AI widens the attack surface",
-      sum: "Modern Retail reports Visa put the dollar value of blocked scams up 75% from last year, with the number of blocked scams up 15%." },
     { src: "TikTok Shop via GlobeNewswire", when: "Dec 8",
       url: "https://www.globenewswire.com/news-release/2026/12/08/3416986/0/en/tiktok-shop-reports-84-year-over-year-sales-growth-for-u-s-businesses-during-black-friday-and-cyber-monday-event.html",
       title: "TikTok Shop says U.S. sellers’ holiday-campaign sales rose 84% from last year",
-      sum: "The company says livestream sales grew more than 255% and over 2.5 million creators earned commissions on more than $1 billion in sales during its Nov. 11–30 event." }
+      sum: "The company says livestream sales grew more than 255% and over 2.5 million creators earned commissions on more than $1 billion in sales during its Nov. 11–30 event." },
+    { src: "PPC Land", when: "Dec 7",
+      url: "https://ppc.land/from-2027-a-clean-walmart-account-wont-cover-for-a-problem-product/",
+      title: "Walmart Marketplace will police return rates item by item starting in January",
+      sum: "PPC Land reports products with high seller-accountable returns may be warned or unpublished even when the seller’s overall rate meets the standard." }
   ]},
   { id: "advertising", name: "Advertising", items: [
+    { src: "PPC Land", when: "Dec 12",
+      url: "https://ppc.land/amazons-fee-report-guides-now-spell-out-ads-agent-and-audience-fees",
+      title: "Amazon quietly updates ad help pages to itemize Ads Agent and audience fees",
+      sum: "PPC Land reports 21 Ads Support Center pages were revised without announcement, including a Streaming TV transparency report that now lists those fees." },
+    { src: "Digiday", when: "Dec 11",
+      url: "https://digiday.com/media-buying/the-stuff-works-wpps-cto-says-agentic-buying-is-now-a-commercial-problem-not-a-tech-one",
+      title: "WPP’s technology chief says AI-agent media buying now hinges on business terms, not technology",
+      sum: "Digiday reports Stephan Pretorius expects a significant number of publishers to use WPP’s agent by mid-2027." },
+    { src: "9to5Google", when: "Dec 10",
+      url: "https://9to5google.com/2026/12/10/youtube-dynamic-thumbnails-rolling-out/",
+      title: "YouTube rolls out Dynamic Thumbnails that pick which of three covers each viewer sees",
+      sum: "9to5Google reports the feature is desktop-only and limited to long-form videos, with YouTube choosing the image it expects to maximize watch time." },
+    { src: "PPC Land", when: "Dec 9",
+      url: "https://ppc.land/adroll-holiday-display-ads-for-new-shoppers-cost-44-6-less-than-in-2025/",
+      title: "AdRoll data shows holiday prospecting display ads cost far less than a year earlier",
+      sum: "PPC Land reports AdRoll measured prospecting CPMs down 44.6% and retargeting CPMs down 18% for Oct. 1 to Nov. 29." },
     { src: "Digiday", when: "Dec 9",
       url: "https://digiday.com/media-buying/openai-is-paying-advertisers-to-help-chatgpt-ads-hit-its-first-year-numbers/",
       title: "OpenAI offers ad credits to advertisers who raise ChatGPT spending through year-end",
       sum: "Digiday reports existing advertisers can earn credits worth 20% of spend above their baseline, capped at $300,000, through Dec. 31." },
-    { src: "PPC Land", when: "Dec 10",
-      url: "https://ppc.land/google-bans-prediction-market-ads-in-utah-the-sixth-us-state-shut-out/",
-      title: "Google stops prediction-market ads in Utah, the sixth U.S. state excluded",
-      sum: "PPC Land reports the policy change took effect Dec. 9 with no transition period and Google gave no reason." },
-    { src: "PPC Land", when: "Dec 11",
-      url: "https://ppc.land/spotify-cuts-400-jobs-as-youtube-lets-viewers-buy-straight-from-its-ads/",
-      title: "Spotify cuts about 400 jobs and puts its advertising business under one leader",
-      sum: "PPC Land reports the cuts equal about 5% of staff, with advertising merged under Heidi Andersen." },
     { src: "Digiday", when: "Dec 8",
       url: "https://digiday.com/media-buying/ad-tech-briefing-how-amazon-and-google-will-rewrite-the-rules-of-ad-impression-counting-in-2027/",
       title: "Amazon and Google will both count display impressions more strictly next year",
-      sum: "Digiday reports Amazon expects reported impressions on affected inventory to drop an average of 63% when its change takes effect Jan. 1." },
-    { src: "Digiday", when: "Dec 10",
-      url: "https://digiday.com/media/media-briefing-publishers-made-more-affiliate-revenue-from-less-black-friday-traffic/",
-      title: "Publishers earned more from Black Friday affiliate links despite less traffic",
-      sum: "Digiday reports Forbes Vetted’s net commissions rose 108% even as its page views fell 17%." },
-    { src: "Shopifreaks", when: "Dec 9",
-      url: "https://www.shopifreaks.com/metas-ad-models-now-search-much-older-user-activity-which-meta-says-raised-facebook-feed-and-reels-conversion-rates-1-2/",
-      title: "Meta details an ad-ranking system that draws on much older user activity",
-      sum: "Shopifreaks reports Meta says the approach lifted conversion rates 1.2% for Facebook Feed and Reels ads but does not say how far back the history reaches." }
+      sum: "Digiday reports Amazon expects reported impressions on affected inventory to drop an average of 63% when its change takes effect Jan. 1." }
   ]},
   { id: "ai-funding", name: "AI & Funding", wide: true, items: [
+    { src: "Shopifreaks", when: "Dec 11",
+      url: "https://shopifreaks.com/openai-tests-chatgpt-dots-that-make-phone-calls-for-users-and-announce-theyre-ai-a-feature-metas-muse-already-offers",
+      title: "OpenAI tests ChatGPT dots that place phone calls and identify themselves as AI",
+      sum: "Shopifreaks reports the test covers a small group of users and OpenAI has not given pricing or a wider release date." },
+    { src: "TechCrunch", when: "Dec 11",
+      url: "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      title: "Karman Industries raises $320 million to build data-center cooling units",
+      sum: "TechCrunch reports the Series B values the company at $1.6 billion, with Google, Microsoft and Jane Street participating." },
     { src: "TechCrunch", when: "Dec 10",
-      url: "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      title: "Conduct, founded by Palantir alumni, raises $100 million at a $1.35 billion valuation",
-      sum: "TechCrunch reports Iconiq led the round for the startup, which targets the planning work that happens before software gets coded." },
+      url: "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+      title: "AI finance platform Rogo raises $400 million at a $3.75 billion valuation",
+      sum: "TechCrunch reports Bessemer and General Catalyst co-led the Series E, and Rogo says its annual recurring revenue has passed $100 million." },
     { src: "TechCrunch", when: "Dec 10",
-      url: "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      title: "Gemini in Chrome can now run saved AI skills automatically when they fit the page",
-      sum: "TechCrunch reports users can switch automatic use on or off for each skill, and the update is rolling out to desktop users wherever Gemini in Chrome is offered." },
-    { src: "TechCrunch", when: "Dec 10",
-      url: "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
-      title: "Meta adds a $4.99-a-month paid tier to its Edits video app for creators",
-      sum: "TechCrunch reports the plan includes 200GB of storage and higher AI usage limits, alongside a new free 10GB tier." },
+      url: "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place",
+      title: "Sunflower opens its AI email app for Gmail to the public after a $4.2 million seed round",
+      sum: "TechCrunch reports the app drafts replies after asking multiple-choice questions and plans Apple and Microsoft email support later." },
+    { src: "Axios", when: "Dec 9",
+      url: "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
+      title: "Google’s Gemini business agent goes global and can route work to OpenAI and Anthropic models",
+      sum: "Axios reports the agent picks a model per task, with OpenAI models entering preview the following week." },
     { src: "TechCrunch", when: "Dec 9",
       url: "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
       title: "AI search engine for developers Exa raises $500 million at a $7 billion valuation",
-      sum: "TechCrunch reports Menlo Ventures led the Series D seven months after a round at $2.2 billion." },
-    { src: "TechCrunch", when: "Dec 9",
-      url: "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-      title: "Hercules raises $41 million to let companies build their own CRM and ERP software with AI",
-      sum: "TechCrunch reports General Catalyst led the Series A for the startup from Brendan Falk, who sold Fig to Amazon Web Services in 2023." },
-    { src: "TechCrunch", when: "Dec 9",
-      url: "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
-      title: "Karta raises a $50 million Series B for U.S. credit cards aimed at wealthy foreign nationals",
-      sum: "TechCrunch reports Norwest led the round and Karta’s cards cost $300 a year with limits up to $200,000." }
+      sum: "TechCrunch reports Menlo Ventures led the Series D seven months after a round at $2.2 billion." }
   ]}
 ];
 
@@ -244,7 +244,7 @@ const DATES = [
   ["Dec 18", "Amazon requires prepaid return labels on U.S. seller-fulfilled orders"],
   ["Dec 31", "OpenAI's holiday ad-credit program for ChatGPT advertisers ends"],
   ["Jan 1", "Amazon starts counting retail display impressions only when ads reach the screen; California's companion chatbot toy ban and New York's RAISE Act take effect; Google Ads surcharges change in France, Italy and Turkey"],
-  ["Feb 17", "Google Ad Manager and AdSense move display impression counting to begin-to-render after this date"]
+  ["Jan 4", "Week ChatGPT Ads retires Max Bid and Max CPC bidding in favor of Target CPA and Target CPC"]
 ];
 /* ===== END DAILY DATA ===== */
 
