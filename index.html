@@ -136,54 +136,66 @@ footer{border-top:3px solid var(--ink);padding:16px 0 32px;font-size:13px;color:
 
 <script>
 /* ===== DAILY DATA: everything below this line is what changes each day ===== */
-const EDITION = { date: "Sunday, December 13, 2026", updated: "Updated 4:55 a.m. PT" };
+const EDITION = { date: "Monday, December 14, 2026", updated: "Updated 4:51 a.m. PT" };
 
 const LEAD = {
-  src: "PPC Land", when: "Dec 12",
-  url: "https://ppc.land/brands-cut-amazon-ad-spend-21-over-black-friday-weekend-commerceiq-finds/",
-  title: "Brands spent 21% less on Amazon ads over Black Friday weekend yet sold more, CommerceIQ data shows",
-  sum: "PPC Land reports CommerceIQ found ordered revenue rose 7% from Thanksgiving through Cyber Monday as cost per click fell 25% and return on ad spend climbed to about 7.0x from 5.5x. The same report says revenue lost to out-of-stock products rose 39% and Sponsored Display spending fell 70%."
+  src: "PPC Land", when: "Dec 14",
+  url: "https://ppc.land/brazil-passes-5-levy-on-big-tech-ads-as-woolworths-hack-halts-retail-media/",
+  title: "Brazil’s Congress approves a 5% levy on large tech platforms’ local ad and data revenue",
+  sum: "PPC Land reports bill PL 6.155/2026 targets groups with at least €750 million in global revenue and R$100 million in Brazilian digital revenue, covering paid advertising, digital intermediation and sales of user data. The Chamber passed it 361-122 on Dec. 9 and the Senate 47-25 a day later, and PPC Land says the charge would start in April 2027 if published this month."
 };
 
 const ALSO = [
-  { src: "TechCrunch", when: "Dec 12",
-    url: "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-    title: "OpenAI reportedly missed most of its November revenue targets as growth cooled",
-    sum: "TechCrunch, citing The Wall Street Journal, says enterprise sales fell 42% short of target while corporate revenue grew about 1% month over month." },
-  { src: "Retail Dive", when: "Dec 10",
-    url: "https://www.retaildive.com/news/lowes-walmart-marketplace-appliances-strategy/876972/",
-    title: "Lowe’s will list its appliances on Walmart’s online marketplace next year",
-    sum: "Retail Dive reports the move, announced at Lowe’s investor day, starts in the first quarter of 2027, and appliances are its largest category at 15% of revenue." }
+  { src: "ABC News", when: "Dec 14",
+    url: "https://abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624",
+    title: "Woolworths shares slide as its cyber incident keeps online shopping offline",
+    sum: "ABC News reports the Australian grocer says the incident has cost it about A$180 million in sales so far, and its shares closed down 4.72%." },
+  { src: "PPC Land", when: "Dec 13",
+    url: "https://ppc.land/amazon-argues-1-2-million-advertisers-fall-outside-the-ftcs-protection/",
+    title: "Amazon asks a court to dismiss the FTC’s ad-pricing case, arguing advertisers aren’t consumers",
+    sum: "PPC Land reports Amazon’s Dec. 7 motion says the FTC Act doesn’t cover its Sponsored Ads customers, and the plaintiffs’ response is due Jan. 27." }
 ];
 
 const SECTIONS = [
   { id: "commerce", name: "Commerce", items: [
+    { src: "The Motley Fool", when: "Dec 11",
+      url: "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-shopify-jumps-on-strong-holiday-sales-momentum-and-broadening-growth/",
+      title: "Shopify stock rises about 10% in one session on holiday-season optimism",
+      sum: "The Motley Fool notes there was no company news that day and cites $18.1 billion in merchant sales over Black Friday weekend, up 24% from a year earlier." },
     { src: "Tubefilter", when: "Dec 11",
       url: "https://tubefilter.com/2026/12/11/tiktok-shop-black-friday-cyber-monday-sales-2026",
       title: "TikTok Shop’s record holiday stretch still left some sellers with little or no profit",
       sum: "Tubefilter quotes agency co-founder Tom Stanley saying fees, creator commissions, fulfillment, ads and discounts can erase margins despite TikTok’s reported 84% sales growth." },
-    { src: "Shopifreaks", when: "Dec 11",
-      url: "https://shopifreaks.com/hubspot-ceo-brian-halligan-says-customers-hate-its-pricing-as-the-company-tests-a-cheaper-seats-plus-credits-model-in-europe",
-      title: "HubSpot’s CEO concedes customers dislike its pricing as it trials seats plus usage credits in Europe",
-      sum: "Shopifreaks reports Brian Halligan estimated new EMEA customers on the test spend roughly 20% less at the start." },
-    { src: "Shopifreaks", when: "Dec 11",
-      url: "https://shopifreaks.com/pennsylvania-prosecutors-charge-5-over-a-ring-that-used-hacked-amazon-accounts-to-buy-nearly-1m-in-goods-to-resell-in-china",
-      title: "Five charged in Pennsylvania over hijacked Amazon accounts used to buy goods shipped to China",
-      sum: "Shopifreaks, citing 6abc, reports investigators have recovered more than $975,000 and the district attorney expects losses to reach millions." },
     { src: "Retail Dive", when: "Dec 11",
       url: "https://retaildive.com/news/beauty-apparel-set-to-win-with-last-minute-holiday-shoppers/876897",
       title: "Beauty and apparel stand to gain most from last-minute holiday buying",
       sum: "Retail Dive cites Deluxe data showing small and midsize merchants in those categories saw transactions rise about 18% to 20% in the week before Christmas versus Thanksgiving week in 2025." },
+    { src: "Shopifreaks", when: "Dec 11",
+      url: "https://shopifreaks.com/pennsylvania-prosecutors-charge-5-over-a-ring-that-used-hacked-amazon-accounts-to-buy-nearly-1m-in-goods-to-resell-in-china",
+      title: "Five charged in Pennsylvania over hijacked Amazon accounts used to buy goods shipped to China",
+      sum: "Shopifreaks, citing 6abc, reports investigators have recovered more than $975,000 and the district attorney expects losses to reach millions." },
+    { src: "Retail Dive", when: "Dec 10",
+      url: "https://www.retaildive.com/news/lowes-walmart-marketplace-appliances-strategy/876972/",
+      title: "Lowe’s will list its appliances on Walmart’s online marketplace next year",
+      sum: "Retail Dive reports the move, announced at Lowe’s investor day, starts in the first quarter of 2027, and appliances are its largest category at 15% of revenue." },
     { src: "Commerce via GlobeNewswire", when: "Dec 10",
       url: "https://globenewswire.com/news-release/2026/12/10/3419623/0/en/commerce-enables-bigcommerce-merchants-to-integrate-ucp-across-google-search-including-ai-mode-and-the-gemini-app.html",
       title: "BigCommerce merchants can start selling directly in Google Search, AI Mode and Gemini",
-      sum: "The company says the Universal Commerce Protocol setup is rolling out to eligible merchants through Channel Manager or Feedonomics, with orders flowing back into BigCommerce." },
-    { src: "PPC Land", when: "Dec 7",
-      url: "https://ppc.land/from-2027-a-clean-walmart-account-wont-cover-for-a-problem-product/",
-      title: "Walmart Marketplace will police return rates item by item starting in January",
-      sum: "PPC Land reports products with high seller-accountable returns may be warned or unpublished even when the seller’s overall rate meets the standard." }
+      sum: "The company says the Universal Commerce Protocol setup is rolling out to eligible merchants through Channel Manager or Feedonomics, with orders flowing back into BigCommerce." }
   ]},
   { id: "advertising", name: "Advertising", items: [
+    { src: "PPC Land", when: "Dec 13",
+      url: "https://ppc.land/january-2027-the-month-amazons-ad-numbers-will-stop-matching-2026/",
+      title: "Amazon ad metrics will shift in January as impressions and fees are counted differently",
+      sum: "PPC Land reports Amazon expects store display impression counts to fall about 63% on average when on-screen counting starts Jan. 1." },
+    { src: "PPC Land", when: "Dec 13",
+      url: "https://ppc.land/amazon-lets-ai-agents-create-and-delete-advertising-audiences",
+      title: "Amazon’s Ads API now lets AI agents create, edit and delete audiences",
+      sum: "PPC Land reports a Dec. 10 release note opened six audience operations to all API developers and added three matching MCP tools." },
+    { src: "PPC Land", when: "Dec 13",
+      url: "https://ppc.land/same-ad-different-postcode-amazon-brings-local-prime-video-ads-to-3-markets/",
+      title: "Amazon brings location-tailored Prime Video ads to Australia, Japan and India",
+      sum: "PPC Land reports advertisers can vary store details, promotions and links by region, with seven of 16 Prime Video ad markets now covered." },
     { src: "PPC Land", when: "Dec 12",
       url: "https://ppc.land/amazons-fee-report-guides-now-spell-out-ads-agent-and-audience-fees",
       title: "Amazon quietly updates ad help pages to itemize Ads Agent and audience fees",
@@ -195,21 +207,17 @@ const SECTIONS = [
     { src: "PPC Land", when: "Dec 10",
       url: "https://ppc.land/meta-loses-eu-court-fight-on-ad-data-as-claude-climbs-googles-2026-lists/",
       title: "EU court rejects Meta’s challenge to the ban on using user data for ads without consent",
-      sum: "PPC Land reports the General Court dismissed Meta’s case against the EDPB’s 2023 urgent binding decision on Dec. 9." },
-    { src: "PPC Land", when: "Dec 10",
-      url: "https://ppc.land/amazons-sponsored-ads-translation-adds-belgium-and-four-other-markets",
-      title: "Amazon expands automatic translation of sponsored ads to Belgium and four other markets",
-      sum: "PPC Land reports a support page now lists Belgium, Egypt, Spain, the Netherlands and Sweden, with Dutch added as a language." },
-    { src: "Search Engine Land", when: "Dec 9",
-      url: "https://searchengineland.com/google-begins-testing-discovery-ads-as-ai-reshapes-search-504052",
-      title: "Google is piloting ads aimed at people who are still exploring rather than ready to buy",
-      sum: "Search Engine Land reports Google executive Nick Fox disclosed the test in a Fortune interview without confirming its exact format." },
-    { src: "PPC Land", when: "Dec 7",
-      url: "https://ppc.land/ad-market-beats-forecasts-again-as-wpp-media-lifts-2026-growth-to-11/",
-      title: "WPP Media now expects global ad revenue to grow 11% this year",
-      sum: "PPC Land reports the agency projects ads inside AI answers will rise from $9.8 billion in 2026 to $22.9 billion in 2027." }
+      sum: "PPC Land reports the General Court dismissed Meta’s case against the EDPB’s 2023 urgent binding decision on Dec. 9." }
   ]},
   { id: "ai-funding", name: "AI & Funding", wide: true, items: [
+    { src: "TechCrunch", when: "Dec 13",
+      url: "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      title: "Anthropic survey of about 490,000 Claude users finds safer development is the top request",
+      sum: "TechCrunch reports 32% asked Anthropic to develop AI more safely and 27% wanted wider access, though Anthropic says the opt-in sample isn’t representative." },
+    { src: "TechCrunch", when: "Dec 12",
+      url: "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      title: "OpenAI reportedly missed most of its November revenue targets as growth cooled",
+      sum: "TechCrunch, citing The Wall Street Journal, says enterprise sales fell 42% short of target while corporate revenue grew about 1% month over month." },
     { src: "TechCrunch", when: "Dec 12",
       url: "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       title: "Google has reportedly paused work with AI data-labeling startup Mercor",
@@ -225,15 +233,7 @@ const SECTIONS = [
     { src: "TechCrunch", when: "Dec 10",
       url: "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
       title: "AI finance platform Rogo raises $400 million at a $3.75 billion valuation",
-      sum: "TechCrunch reports Bessemer and General Catalyst co-led the Series E, and Rogo says its annual recurring revenue has passed $100 million." },
-    { src: "Axios", when: "Dec 9",
-      url: "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
-      title: "Google’s Gemini business agent goes global and can route work to OpenAI and Anthropic models",
-      sum: "Axios reports the agent picks a model per task, with OpenAI models entering preview the following week." },
-    { src: "TechCrunch", when: "Dec 8",
-      url: "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-      title: "Food-ordering startup Bites, backed by Grubhub’s co-founder, raises a $6 million seed round",
-      sum: "TechCrunch reports GV led the round and Bites charges diners and restaurants $1 each per order." }
+      sum: "TechCrunch reports Bessemer and General Catalyst co-led the Series E, and Rogo says its annual recurring revenue has passed $100 million." }
   ]}
 ];
 
@@ -242,8 +242,8 @@ const DATES = [
   ["Dec 16", "Google pauses Shopping ads in Italy; Etsy's updated Terms of Use, including AI-training provisions, take effect"],
   ["Dec 17", "Deadline for Google to meet the U.K. CMA's fair-ranking requirement in search"],
   ["Dec 18", "Amazon requires prepaid return labels on U.S. seller-fulfilled orders"],
-  ["Dec 31", "OpenAI's holiday ad-credit program for ChatGPT advertisers ends"],
-  ["Jan 1", "Amazon starts counting retail display impressions only when ads reach the screen; California's companion chatbot toy ban and New York's RAISE Act take effect; Google Ads surcharges change in France, Italy and Turkey"],
+  ["Dec 31", "OpenAI's holiday ad-credit program for ChatGPT advertisers ends; free first-party signal queries in Amazon Marketing Cloud end"],
+  ["Jan 1", "Amazon starts counting retail display impressions only when ads reach the screen and moves regulatory ad fees inside DVA budgets; California's companion chatbot toy ban and New York's RAISE Act take effect"],
   ["Jan 4", "Week ChatGPT Ads retires Max Bid and Max CPC bidding in favor of Target CPA and Target CPC"]
 ];
 /* ===== END DAILY DATA ===== */
