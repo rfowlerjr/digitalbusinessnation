@@ -136,44 +136,44 @@ footer{border-top:3px solid var(--ink);padding:16px 0 32px;font-size:13px;color:
 
 <script>
 /* ===== DAILY DATA: everything below this line is what changes each day ===== */
-const EDITION = { date: "Tuesday, December 15, 2026", updated: "Updated 4:47 a.m. PT" };
+const EDITION = { date: "Wednesday, December 16, 2026", updated: "Updated 4:52 a.m. PT" };
 
 const LEAD = {
-  src: "TechCrunch", when: "Dec 14",
-  url: "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-  title: "Google’s new consumer Gemini agent can research products and place orders for shoppers",
-  sum: "TechCrunch reports the agent sits in a new Agent tab, connects to Gmail, Calendar and Drive, and can check out through the Universal Commerce Protocol. It is rolling out to all users in the U.S., Canada, Australia and South Korea, with more countries planned next year."
+  src: "PPC Land", when: "Dec 15",
+  url: "https://ppc.land/no-passport-no-listing-brussels-proposes-new-duties-for-marketplaces/",
+  title: "EU proposal would make marketplaces confirm a product passport before a listing goes live",
+  sum: "PPC Land reports the European Commission’s proposed European Product Act would require marketplaces to check for a digital product passport or responsibility record before publishing an offer, and to remove offers once a registry flags the passport as invalid. Goods bought online from outside the EU would also carry a per-item market surveillance fee, though the amount and start date are not yet set and Parliament and Council still have to agree."
 };
 
 const ALSO = [
-  { src: "TechCrunch", when: "Dec 14",
-    url: "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-    title: "Perplexity closes a new round at a $35 billion valuation with Nvidia’s backing",
-    sum: "TechCrunch reports the round size wasn’t disclosed, and CEO Aravind Srinivas says enterprise customers now make up 48% of revenue." },
-  { src: "PPC Land", when: "Dec 15",
-    url: "https://ppc.land/meta-opts-to-pay-australias-news-levy-as-half-of-chatgpts-advertisers-leave/",
-    title: "Meta will pay Australia’s news levy rather than sign deals with publishers",
-    sum: "PPC Land reports the levy is 2.75% of relevant ad revenue for platforms above A$250 million and estimates Meta’s bill at roughly A$48 million a year." }
+  { src: "Retail Dive", when: "Dec 15",
+    url: "https://www.retaildive.com/news/amazon-expands-rapid-thirty-minute-delivery-hundreds-markets/877359/",
+    title: "Amazon widens its 30-minute delivery service to more than 300 U.S. cities and towns",
+    sum: "Retail Dive reports the expansion of Amazon’s fastest delivery tier, announced in the company’s newsroom, lands ahead of the final holiday shipping stretch." },
+  { src: "Retail Dive", when: "Dec 15",
+    url: "https://www.retaildive.com/news/new-york-city-retail-surveillance-pricing-ban-takes-effect/877372/",
+    title: "New York City’s ban on personalized “surveillance pricing” is now in effect",
+    sum: "Retail Dive reports the law bars using personal data to set an individual’s price, carries penalties of up to $1,000 per violation and exempts genuine discounts, coupons and loyalty programs." }
 ];
 
 const SECTIONS = [
   { id: "commerce", name: "Commerce", items: [
+    { src: "Search Engine Land", when: "Dec 15",
+      url: "https://searchengineland.com/google-merchant-center-to-automatically-enhance-low-resolution-product-images-504390",
+      title: "Google Merchant Center will start auto-enhancing low-resolution product images in January",
+      sum: "Search Engine Land reports enhancement turns on for notified accounts Jan. 14, and a 500-by-500-pixel minimum image size will be enforced from Jan. 31." },
     { src: "Retail Dive", when: "Dec 14",
-      url: "https://retaildive.com/news/depop-ceo-peter-semple-out-ebay/877205",
-      title: "Depop’s CEO departs months after eBay bought the resale app, and won’t be replaced",
-      sum: "Retail Dive reports eBay executives Eve Williams and Jordan Sweetnam will take over oversight of Depop, which eBay acquired from Etsy for $1.4 billion." },
-    { src: "Retail Dive", when: "Dec 14",
-      url: "https://retaildive.com/news/holiday-retail-spending-grows-lower-income-shoppers/877219",
-      title: "Lower-income households led November card-spending growth, Bank of America data shows",
-      sum: "Retail Dive reports spending per household excluding gas rose 4.7% year over year, with lower-income households up 5.9% and average transaction size down about 1%." },
+      url: "https://retaildive.com/news/nrf-increases-focus-agentic-commerce-public-policy/877218",
+      title: "NRF and PwC launch an initiative to shape policy on AI shopping agents",
+      sum: "Retail Dive reports the group will develop regulatory recommendations covering cybersecurity, liability, fraud prevention, customer experience and payments." },
     { src: "Shopifreaks", when: "Dec 14",
       url: "https://www.shopifreaks.com/crm-bullies-agentic-middlemen-nyc-caves-to-amazon/",
       title: "New York City’s revised delivery-licensing bill gives Amazon more ways to staff routes",
       sum: "Shopifreaks reports the final Delivery Protection Act would require a $390 license for operators with 3,000 or more monthly stops, with a City Council vote set for Dec. 17." },
-    { src: "Shopifreaks", when: "Dec 11",
-      url: "https://shopifreaks.com/tiktok-shop-sellers-in-the-us-can-now-send-samples-to-regular-shoppers-not-just-creators-and-post-their-reviews-via-bazaarvoice",
-      title: "U.S. TikTok Shop sellers can now send samples to ordinary shoppers through Bazaarvoice",
-      sum: "Shopifreaks reports sellers were previously limited to sending samples to affiliate creators and can now post the resulting shopper reviews on listings." },
+    { src: "Retail Dive", when: "Dec 14",
+      url: "https://retaildive.com/news/depop-ceo-peter-semple-out-ebay/877205",
+      title: "Depop’s CEO departs months after eBay bought the resale app, and won’t be replaced",
+      sum: "Retail Dive reports eBay executives Eve Williams and Jordan Sweetnam will take over oversight of Depop, which eBay acquired from Etsy for $1.4 billion." },
     { src: "Retail Dive", when: "Dec 10",
       url: "https://www.retaildive.com/news/lowes-walmart-marketplace-appliances-strategy/876972/",
       title: "Lowe’s will list its appliances on Walmart’s online marketplace next year",
@@ -184,32 +184,44 @@ const SECTIONS = [
       sum: "The company says the Universal Commerce Protocol setup is rolling out to eligible merchants through Channel Manager or Feedonomics, with orders flowing back into BigCommerce." }
   ]},
   { id: "advertising", name: "Advertising", items: [
+    { src: "PPC Land", when: "Dec 14",
+      url: "https://ppc.land/brazil-passes-5-levy-on-big-tech-ads-as-woolworths-hack-halts-retail-media/",
+      title: "Brazil’s Congress approves a 5% levy on big tech ad, marketplace and data revenue",
+      sum: "PPC Land reports the bill, now awaiting presidential sanction, covers groups with at least €750 million in global revenue and could take effect in April 2027." },
+    { src: "PPC Land", when: "Dec 15",
+      url: "https://ppc.land/nielsen-starts-counting-how-many-people-see-ads-on-bing-msn-and-outlook/",
+      title: "Nielsen adds Microsoft Advertising campaigns to its cross-platform reach measurement",
+      sum: "PPC Land reports Nielsen ONE Ads now measures deduplicated reach and frequency for ads on Bing, MSN, Edge, Outlook and Microsoft Casual Games." },
+    { src: "Search Engine Land", when: "Dec 15",
+      url: "https://searchengineland.com/google-ads-to-update-healthcare-and-medicines-advertising-policy-in-january-2027-504395",
+      title: "Google Ads will clarify its rules for promoting over-the-counter drugs in January",
+      sum: "Search Engine Land reports the update also lets certified online pharmacies and telemedicine advertisers in Japan target prescription drug keywords." },
+    { src: "Search Engine Land", when: "Dec 15",
+      url: "https://searchengineland.com/google-rolling-out-insights-in-search-profiles-globally-504402",
+      title: "Google rolls out performance insights for creators’ Search profiles worldwide",
+      sum: "Search Engine Land reports the tool shows clicks, impressions, top posts and follower growth for profiles, which are open to people with 10,000 or more social followers." },
+    { src: "Search Engine Land", when: "Dec 14",
+      url: "https://searchengineland.com/us-searches-end-without-click-2026-report-504258",
+      title: "About 65% of U.S. searches ended without a click to a website this year, Similarweb finds",
+      sum: "Search Engine Land reports Similarweb also attributed 63.2% of AI-influenced site visits to search and 7.7% directly to AI tools." },
     { src: "Digiday", when: "Dec 15",
       url: "https://digiday.com/media/dow-jones-tests-chatgpt-ads-to-reach-new-audiences/",
       title: "Dow Jones is buying ChatGPT ads to reach new subscribers and calls the test effective",
-      sum: "Digiday reports the publisher declined to disclose spend, while INMA says most advertisers are testing ChatGPT with 1% to 5% of budgets." },
-    { src: "Search Engine Land", when: "Dec 14",
-      url: "https://searchengineland.com/google-ai-mode-now-displays-urls-on-sponsored-ads-504276",
-      title: "Sponsored ads in Google’s AI Mode are now showing visible URLs",
-      sum: "Search Engine Land reports Google hasn’t said whether the change, spotted in shared screenshots, is a test or a wider rollout." },
-    { src: "PPC Land", when: "Dec 13",
-      url: "https://ppc.land/amazons-ai-makes-more-ad-decisions-its-change-log-cant-say-who-made-them/",
-      title: "Amazon’s ad change history can’t show whether a person or its AI agent made an edit",
-      sum: "PPC Land reports the change-history API covers two ad products and 90 days, and its specification says it doesn’t identify who made a change." },
-    { src: "PPC Land", when: "Dec 13",
-      url: "https://ppc.land/january-2027-the-month-amazons-ad-numbers-will-stop-matching-2026/",
-      title: "Amazon ad metrics will shift in January as impressions and fees are counted differently",
-      sum: "PPC Land reports Amazon expects store display impression counts to fall about 63% on average when on-screen counting starts Jan. 1." },
-    { src: "PPC Land", when: "Dec 11",
-      url: "https://ppc.land/spotify-cuts-400-jobs-as-youtube-lets-viewers-buy-straight-from-its-ads/",
-      title: "YouTube adds Google Pay checkout inside U.S. ads, as Spotify cuts about 400 jobs",
-      sum: "PPC Land reports the YouTube checkout works with Demand Gen and Performance Max campaigns, while Spotify said its ad revenue grew 9% in the third quarter." },
-    { src: "Search Engine Land", when: "Dec 11",
-      url: "https://searchengineland.com/chatgpt-ads-expands-business-agents-and-simplifies-product-feed-management-504215",
-      title: "OpenAI widens ChatGPT Ads with shareable Business Agents and in-chat product feed management",
-      sum: "Search Engine Land reports Max Bid and Max CPC bidding will be retired the week of Jan. 4 in favor of Target CPA and Target CPC." }
+      sum: "Digiday reports the publisher declined to disclose spend, while INMA says most advertisers are testing ChatGPT with 1% to 5% of budgets." }
   ]},
   { id: "ai-funding", name: "AI & Funding", wide: true, items: [
+    { src: "TechCrunch", when: "Dec 15",
+      url: "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      title: "AI interpretability startup Goodfire raises $200 million",
+      sum: "TechCrunch reports NEA led the Series C, citing Semafor for a $2.1 billion valuation, and notes OpenAI hired Goodfire as a safety auditor in November." },
+    { src: "TechCrunch", when: "Dec 15",
+      url: "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
+      title: "Livestock-collar maker Halter raises $255 million at a $5.3 billion valuation",
+      sum: "TechCrunch reports Blackbird led the Series F and Halter says it has sold 2.5 million subscription collars, up from 1 million in January." },
+    { src: "TechCrunch", when: "Dec 15",
+      url: "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+      title: "Former Peak XV partners close a $335 million debut fund for Indian startups",
+      sum: "TechCrunch reports Mettle Capital plans to back about 20 companies with first checks of $5 million to $30 million, and says about 80% of its deal flow involves AI." },
     { src: "TechCrunch", when: "Dec 14",
       url: "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
       title: "Database company ClickHouse raises $500 million at a $25 billion valuation",
@@ -221,19 +233,7 @@ const SECTIONS = [
     { src: "TechCrunch", when: "Dec 14",
       url: "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
       title: "Oracle says its AI data-center buildout is fully funded through fiscal 2030",
-      sum: "TechCrunch reports quarterly revenue rose 38% to $22.1 billion, while free cash flow was negative $24.4 billion." },
-    { src: "TechCrunch", when: "Dec 14",
-      url: "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
-      title: "Microsoft 365 outage hits Teams, SharePoint and OneDrive, mostly in Europe",
-      sum: "TechCrunch reports Microsoft traced the problem to its Azure Front Door routing layer in West Europe and was rerouting traffic for partial recovery." },
-    { src: "TechCrunch", when: "Dec 12",
-      url: "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      title: "OpenAI reportedly missed most of its November revenue targets as growth cooled",
-      sum: "TechCrunch, citing The Wall Street Journal, says enterprise sales fell 42% short of target while corporate revenue grew about 1% month over month." },
-    { src: "TechCrunch", when: "Dec 9",
-      url: "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-      title: "AI search startup Exa raises $500 million at a $7 billion valuation",
-      sum: "TechCrunch reports Menlo Ventures led the Series D, about seven months after Exa was valued at $2.2 billion." }
+      sum: "TechCrunch reports quarterly revenue rose 38% to $22.1 billion, while free cash flow was negative $24.4 billion." }
   ]}
 ];
 
@@ -244,7 +244,7 @@ const DATES = [
   ["Dec 31", "OpenAI's holiday ad-credit program for ChatGPT advertisers ends; free first-party signal queries in Amazon Marketing Cloud end"],
   ["Jan 1", "Amazon starts counting retail display impressions only when ads reach the screen and moves regulatory ad fees inside DVA budgets; California's companion chatbot toy ban and New York's RAISE Act take effect"],
   ["Jan 4", "Week ChatGPT Ads retires Max Bid and Max CPC bidding in favor of Target CPA and Target CPC"],
-  ["Jan 27", "Plaintiffs' response due to Amazon's motion to dismiss the FTC's ad-pricing case"]
+  ["Jan 14", "Google Merchant Center turns on automatic enhancement of low-resolution product images for notified accounts; 500x500-pixel minimum enforced from Jan 31"]
 ];
 /* ===== END DAILY DATA ===== */
 
