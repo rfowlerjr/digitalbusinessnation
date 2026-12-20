@@ -136,96 +136,100 @@ footer{border-top:3px solid var(--ink);padding:16px 0 32px;font-size:13px;color:
 
 <script>
 /* ===== DAILY DATA: everything below this line is what changes each day ===== */
-const EDITION = { date: "Saturday, December 19, 2026", updated: "Updated 4:55 a.m. PT" };
+const EDITION = { date: "Sunday, December 20, 2026", updated: "Updated 4:55 a.m. PT" };
 
 const LEAD = {
-  src: "PPC Land", when: "Dec 17",
-  url: "https://ppc.land/applovin-bids-1-5bn-for-criteo-as-google-walls-off-search-results-past-30",
-  title: "AppLovin makes a binding $1.5 billion cash offer to buy ad-tech firm Criteo",
-  sum: "PPC Land reports the $27.50-a-share offer needs a French works council consultation and a two-thirds Criteo shareholder vote on Dec. 29, with closing expected in mid-2027. AppLovin would owe Criteo a $90 million fee if regulators block the deal."
+  src: "PPC Land", when: "Dec 19",
+  url: "https://ppc.land/openai-takes-chatgpt-into-marketing-as-anthropic-exposes-390-army-job-ads/",
+  title: "OpenAI launches ChatGPT for Marketing with links to nearly 50 tools including Shopify, HubSpot and Canva",
+  sum: "PPC Land, citing Adweek, reports the product is rolling out to paid Plus, Pro, Business, Enterprise and Edu plans but not to Free or Go users. OpenAI declined to disclose commercial terms, including any revenue sharing with partners."
 };
 
 const ALSO = [
   { src: "PPC Land", when: "Dec 19",
-    url: "https://ppc.land/walmart-turns-its-creators-into-a-paid-ad-product-starting-with-p-g/",
-    title: "Walmart Connect pilots paid campaigns built from its creators’ videos, with P&G first",
-    sum: "PPC Land reports the creator videos run as managed ads on Meta and TikTok with measurement against Walmart sales, though no price or start date was given." },
-  { src: "Crunchbase News", when: "Dec 18",
-    url: "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
-    title: "Databricks’ $4 billion raise tops a heavy week of U.S. startup funding",
-    sum: "Crunchbase News reports the round values the data and AI platform at $236 billion, ahead of Ramp’s $3 billion and Physical Intelligence’s $1.5 billion." }
+    url: "https://ppc.land/hire-the-team-license-the-tech-ftc-and-doj-want-a-merger-filing/",
+    title: "FTC and DOJ say license-and-hire “reverse acquihire” deals will generally need merger filings",
+    sum: "PPC Land reports the Dec. 17 joint statement treats deals that transfer both technology and key staff as asset acquisitions reportable under the HSR Act above the size threshold." },
+  { src: "PPC Land", when: "Dec 19",
+    url: "https://ppc.land/half-the-ad-markets-new-money-goes-to-social-media-warc-figures-show/",
+    title: "WARC expects social media to take about half of 2026’s global ad spending growth",
+    sum: "PPC Land reports WARC forecasts total ad spend up 12.5% to $1.35 trillion this year, with social media up 23.9% to $403.5 billion." }
 ];
 
 const SECTIONS = [
   { id: "commerce", name: "Commerce", items: [
-    { src: "Practical Ecommerce", when: "Dec 16",
-      url: "https://www.practicalecommerce.com/new-ecommerce-tools-december-16-2026",
-      title: "Shopify opens checkout on Google to all eligible merchants in the U.S., Canada and Australia",
-      sum: "Practical Ecommerce also reports Google added YouTube ad checkout to its Universal Commerce Protocol for U.S. viewers." },
+    { src: "PPC Land", when: "Dec 19",
+      url: "https://ppc.land/aliexpress-faces-september-2027-deadline-to-fix-what-cost-it-eur550m/",
+      title: "EU accepts AliExpress’s plan to address illegal-product risks after its €550 million fine",
+      sum: "PPC Land reports the seven measures must be in place by Sept. 4, 2027, followed by an external audit." },
+    { src: "TechCrunch", when: "Dec 19",
+      url: "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      title: "Gov. Hochul says she will veto New York’s statewide surveillance-pricing bill",
+      sum: "TechCrunch reports negotiations over narrowing the bill collapsed, leaving New York City’s own ban as the main local rule on personalized pricing." },
     { src: "Marketplace Pulse", when: "Dec 17",
       url: "https://www.marketplacepulse.com/articles/the-categories-winning-tiktok-shops-holiday-season",
       title: "Toys lead TikTok Shop’s holiday growth as overall unit sales climb 52%",
       sum: "Marketplace Pulse estimates toy units rose 123% in the four weeks to Dec. 6, while beauty and personal care drove 28% of all growth." },
-    { src: "PPC Land", when: "Dec 12",
-      url: "https://ppc.land/tiktok-shop-books-canada-for-2027-with-creators-on-commission",
-      title: "TikTok Shop plans a Canadian launch in the first half of 2027",
-      sum: "PPC Land reports TikTok’s announcement covers shoppable video, live shopping and a commission-based creator affiliate program, but gives no fees or seller rules yet." },
+    { src: "Practical Ecommerce", when: "Dec 16",
+      url: "https://www.practicalecommerce.com/new-ecommerce-tools-december-16-2026",
+      title: "Shopify opens checkout on Google to all eligible merchants in the U.S., Canada and Australia",
+      sum: "Practical Ecommerce also reports Google added YouTube ad checkout to its Universal Commerce Protocol for U.S. viewers." },
     { src: "Retail Dive", when: "Dec 15",
       url: "https://www.retaildive.com/news/amazon-expands-rapid-thirty-minute-delivery-hundreds-markets/877359/",
       title: "Amazon Now’s 30-minute delivery reaches more than 300 U.S. cities and towns",
-      sum: "Retail Dive reports Prime members get free delivery on orders over $25 through year-end, then pay $3.99 per order, with non-members paying $13.99." },
-    { src: "Retail Dive", when: "Dec 15",
-      url: "https://www.retaildive.com/news/new-york-city-retail-surveillance-pricing-ban-takes-effect/877372/",
-      title: "New York City’s ban on personalized “surveillance pricing” is now in effect",
-      sum: "Retail Dive reports the law bars using personal data to set an individual’s price, with civil penalties of up to $1,000 per violation." }
+      sum: "Retail Dive reports Prime members get free delivery on orders over $25 through year-end, then pay $3.99 per order, with non-members paying $13.99." }
   ]},
   { id: "advertising", name: "Advertising", items: [
-    { src: "Search Engine Land", when: "Dec 18",
-      url: "https://searchengineland.com/google-to-introduce-standalone-commerce-audiences-advertising-policy-504698",
-      title: "Google will split Commerce Audiences rules into a standalone ad policy on Jan. 18",
-      sum: "Search Engine Land reports Google does not expect current advertisers to change active campaigns but advises reviewing the policy before then." },
+    { src: "PPC Land", when: "Dec 17",
+      url: "https://ppc.land/applovin-bids-1-5bn-for-criteo-as-google-walls-off-search-results-past-30/",
+      title: "AppLovin makes a binding $1.5 billion cash offer for ad-tech firm Criteo",
+      sum: "PPC Land reports the $27.50-a-share offer goes to a Criteo shareholder vote on Dec. 29, with closing expected in mid-2027." },
     { src: "PPC Land", when: "Dec 19",
-      url: "https://ppc.land/amazons-ad-api-now-finds-the-products-sellers-havent-advertised-yet",
-      title: "Amazon’s Recommendations API can now flag products a seller has not yet advertised",
-      sum: "PPC Land reports the two new recommendation types return up to 300 products per request, and Amazon’s documentation does not define what makes a product “ready.”" },
+      url: "https://ppc.land/walmart-turns-its-creators-into-a-paid-ad-product-starting-with-p-g/",
+      title: "Walmart Connect pilots paid campaigns built from its creators’ videos, with P&G first",
+      sum: "PPC Land reports the creator videos run as managed ads on Meta and TikTok with measurement against Walmart sales, though no price or start date was given." },
     { src: "PPC Land", when: "Dec 19",
       url: "https://ppc.land/amazon-ads-with-ai-made-people-need-a-california-label-from-january-1/",
       title: "Amazon Ads updates its disclosure rules for AI-generated people ahead of California’s Jan. 1 law",
       sum: "PPC Land reports the upload checkbox now covers any AI-made fictitious person or voice, and cites fines of up to $2,500 per violation under California’s law." },
-    { src: "PPC Land", when: "Dec 18",
-      url: "https://ppc.land/after-four-years-of-requests-google-lets-code-set-ad-manager-price-floors/",
-      title: "Publishers can now manage Google Ad Manager price-floor rules through the API",
-      sum: "PPC Land reports the new pricing-rules endpoints in Ad Manager API v1 arrive more than four years after developers first requested them." },
+    { src: "PPC Land", when: "Dec 19",
+      url: "https://ppc.land/three-seconds-of-fame-is-over-tiktok-tells-brands-in-its-2027-forecast/",
+      title: "TikTok’s 2027 trend forecast for brands cites 54 million product purchases after watching a video",
+      sum: "PPC Land notes the forecast’s case studies report reach and views but no spend, sales or conversion figures." },
+    { src: "Search Engine Land", when: "Dec 18",
+      url: "https://searchengineland.com/google-to-introduce-standalone-commerce-audiences-advertising-policy-504698",
+      title: "Google will split Commerce Audiences rules into a standalone ad policy on Jan. 18",
+      sum: "Search Engine Land reports Google does not expect current advertisers to change active campaigns but advises reviewing the policy before then." },
     { src: "Search Engine Land", when: "Dec 17",
       url: "https://searchengineland.com/google-expands-smart-bidding-exploration-to-shopping-campaigns-504597",
       title: "Shopping campaigns in Google portfolio bid strategies will inherit Smart Bidding Exploration from Jan. 18",
-      sum: "Search Engine Land reports advertisers who want to keep Shopping out of Exploration must switch bid strategies or turn it off for the whole portfolio before that date." }
+      sum: "Search Engine Land reports advertisers who want to keep Shopping out must switch bid strategies or turn Exploration off for the whole portfolio before then." }
   ]},
   { id: "ai-funding", name: "AI & Funding", wide: true, items: [
     { src: "Crunchbase News", when: "Dec 18",
       url: "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
-      title: "ClickHouse raises $500 million and interpretability startup Goodfire raises $200 million",
-      sum: "Crunchbase News reports ClickHouse’s Series E, led by Goldman Sachs Growth Equity, values it at $25 billion, while NEA led Goodfire’s Series C." },
+      title: "Databricks’ $4 billion raise tops a heavy week of U.S. startup funding",
+      sum: "Crunchbase News reports the round values Databricks at $236 billion, ahead of Ramp’s $3 billion and ClickHouse’s $500 million Series E." },
+    { src: "TechCrunch", when: "Dec 19",
+      url: "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      title: "Anthropic says its next Opus model will block work on AI pretraining research",
+      sum: "TechCrunch reports affected users will be told and can switch to an older model, while critics including Tim Sweeney called the move anticompetitive." },
+    { src: "TechCrunch", when: "Dec 18",
+      url: "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      title: "EFF asks Google to let all users switch off AI features in Search",
+      sum: "TechCrunch reports the request follows Google’s FTC settlement offering that option to schools, and the EFF released a free extension that hides AI overviews on Google and Bing." },
+    { src: "TechCrunch", when: "Dec 18",
+      url: "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+      title: "University of California data shows Sequoia funds outperforming most venture peers",
+      sum: "TechCrunch reports the median 2019–2021 UC venture fund returned 6.3% to 9.8% a year, below an S&P 500 index fund." },
     { src: "TechCrunch", when: "Dec 17",
       url: "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
       title: "Energy-finance platform Crux raises a $100 million Series C",
       sum: "TechCrunch reports G2 Venture Partners and CalSTRS led the round, which targets financing for power projects tied to AI demand." },
-    { src: "Crunchbase News", when: "Dec 15",
-      url: "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
-      title: "Smart cattle-collar maker Halter raises $255 million at a $5.3 billion valuation",
-      sum: "Crunchbase News calls Blackbird’s Series F the year’s largest agtech deal, at about 13% of 2026 agtech venture funding." },
-    { src: "TechCrunch", when: "Dec 16",
-      url: "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      title: "Cyera, a security startup focused on AI agent safety, raises $1 billion",
-      sum: "TechCrunch reports the raise for the cybersecurity company, which focuses on keeping AI agents safe." },
     { src: "TechCrunch", when: "Dec 16",
       url: "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
       title: "Businesses now account for most of AI video maker Higgsfield’s revenue",
-      sum: "TechCrunch reports corporate customers make up about 60% of revenue and cites a Bloomberg report of a funding extension at about a $15 billion valuation." },
-    { src: "TechCrunch", when: "Dec 16",
-      url: "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      title: "Google settles FTC children’s-privacy claims over Gemini for $1 billion",
-      sum: "TechCrunch reports Google will also let schools choose a version of Search without AI Overviews, AI Mode or Lens." }
+      sum: "TechCrunch reports corporate customers make up about 60% of revenue and cites a Bloomberg report of a funding extension at about a $15 billion valuation." }
   ]}
 ];
 
