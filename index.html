@@ -136,80 +136,88 @@ footer{border-top:3px solid var(--ink);padding:16px 0 32px;font-size:13px;color:
 
 <script>
 /* ===== DAILY DATA: everything below this line is what changes each day ===== */
-const EDITION = { date: "Monday, December 21, 2026", updated: "Updated 4:47 a.m. PT" };
+const EDITION = { date: "Tuesday, December 22, 2026", updated: "Updated 4:55 a.m. PT" };
 
 const LEAD = {
-  src: "PPC Land", when: "Dec 21",
-  url: "https://ppc.land/google-pulls-cloud-post-saying-far-fewer-people-click-through-to-sources/",
-  title: "Google removes a Cloud blog post that said AI answers leave far fewer people clicking through to sources",
-  sum: "PPC Land reports the Dec. 15 post on making sites readable for AI crawlers was taken down late on Dec. 20 after Search Engine Roundtable highlighted it, and Google has not explained the removal. The line contrasts with Google executives’ earlier public statements that search clicks have held steady."
+  src: "PPC Land", when: "Dec 22",
+  url: "https://ppc.land/openai-bars-chatgpt-ads-near-debt-and-eviction-talk-congress-passes-chip-bill/",
+  title: "OpenAI’s ad rules keep ChatGPT ads out of conversations about debt, eviction and serious illness",
+  sum: "PPC Land reports the policy applies even when no one in the chat is personally affected, as Sensor Tower data shows financial services rising from 2% to 13% of U.S. ChatGPT ad spend between April and August. The same report notes CFO Sarah Friar has put ChatGPT ads at a $3 billion annualized pace, and that the House passed a chip export-controls bill 331-0, sending it to the president."
 };
 
 const ALSO = [
-  { src: "PPC Land", when: "Dec 21",
-    url: "https://ppc.land/wyden-revives-a-ban-on-targeted-ads-with-17-days-left-in-congress/",
-    title: "Sen. Wyden introduces a bill to prohibit targeted advertising as the congressional term winds down",
-    sum: "PPC Land reports S. 6041, cosponsored by Sen. Cory Booker, has no public text yet and dies if not passed before the 119th Congress ends on Jan. 3." },
-  { src: "PPC Land", when: "Dec 21",
-    url: "https://ppc.land/umg-sues-ryze-and-jovani-over-music-in-hundreds-of-brand-social-posts/",
-    title: "Universal Music sues two brands over songs used in hundreds of their social media posts",
-    sum: "PPC Land reports the suits against Ryze and Jovani, filed Dec. 17 and 18, seek statutory damages of up to $150,000 per work, and the Ryze case also targets videos made by its creators." }
+  { src: "PPC Land", when: "Dec 22",
+    url: "https://ppc.land/wise-music-sues-anthropic-and-suno-seeking-up-to-875m-for-songs/",
+    title: "Wise Music files copyright suits against Anthropic and Suno over song lyrics",
+    sum: "PPC Land reports the Dec. 18 complaints in federal court in California put statutory ceilings at about $875 million combined across more than 5,800 registered works; the allegations have not been tested in court." },
+  { src: "PYMNTS", when: "Dec 21",
+    url: "https://www.pymnts.com/news/retail/2026/amazon-targets-shopping-decisions-while-walmart-eyes-the-household-budget/",
+    title: "Amazon partners with AI assistant Instinct to let shoppers discover products over text messages",
+    sum: "PYMNTS reports discovery runs over iMessage and RCS while checkout stays on Amazon, months after Amazon blocked Meta’s shopping agent." }
 ];
 
 const SECTIONS = [
   { id: "commerce", name: "Commerce", items: [
-    { src: "PPC Land", when: "Dec 19",
-      url: "https://ppc.land/aliexpress-faces-september-2027-deadline-to-fix-what-cost-it-eur550m/",
-      title: "EU accepts AliExpress’s plan to address illegal-product risks after its €550 million fine",
-      sum: "PPC Land reports the seven measures must be in place by Sept. 4, 2027, followed by an external audit." },
-    { src: "TechCrunch", when: "Dec 19",
-      url: "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
-      title: "Gov. Hochul says she will veto New York’s statewide surveillance-pricing bill",
-      sum: "TechCrunch reports negotiations over narrowing the bill collapsed, leaving New York City’s own ban as the main local rule on personalized pricing." },
-    { src: "Tubefilter", when: "Dec 17",
-      url: "https://www.tubefilter.com/2026/12/17/sponsored-post-rates-influencer-marketing-upfluence/",
-      title: "Creators’ sponsored post rates rose at least 20% this year, with the largest accounts gaining most",
-      sum: "Tubefilter reports Upfluence data showing creators with 500,000-plus followers asked 85% more per sponsorship by the fourth quarter, versus 25% for those under 5,000." },
+    { src: "PPC Land", when: "Dec 22",
+      url: "https://ppc.land/tiktok-shops-invite-only-warehouse-perk-can-take-5-full-containers-to-join/",
+      title: "TikTok Shop sets up an invitation-only program for sellers shipping full containers into its warehouses",
+      sum: "PPC Land reports example minimums of five containers to join for standard-size goods, with benefits left unstated and revocable at any time." },
+    { src: "PYMNTS", when: "Dec 21",
+      url: "https://www.pymnts.com/news/retail/2026/amazon-sets-retail-spending-record-as-growth-loses-steam/",
+      title: "Amazon’s share of U.S. retail spending hits a record, but its gain is the smallest in years",
+      sum: "PYMNTS Intelligence puts Amazon at 9.55% of third-quarter U.S. retail spending, up 0.21 points, its smallest third-quarter gain since 2021." },
+    { src: "Retail Dive", when: "Dec 21",
+      url: "https://retaildive.com/news/walmart-last-minute-holiday-shopping-delivery-options/886436",
+      title: "Walmart promotes last-minute delivery, taking express orders until 4 p.m. on Christmas Eve",
+      sum: "Retail Dive reports express orders can arrive in as little as 30 minutes, and most holiday purchases can be returned through Jan. 31." },
+    { src: "Business Standard", when: "Dec 22",
+      url: "https://business-standard.com/industry/news/india-consumer-trends-2026-online-shopping-evs-4g-smartphones-126122200519_1.html",
+      title: "India’s online retail grew about 25% in the first half of 2026, Redseer estimates",
+      sum: "Business Standard cites Redseer putting first-half sales near $38 billion and projecting more than $90 billion for the full year." },
+    { src: "Retail Dive", when: "Dec 17",
+      url: "https://retaildive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886254",
+      title: "New York City Council passes a bill tightening rules on Amazon’s last-mile delivery model",
+      sum: "Retail Dive reports the 41-8 vote sends the bill to Mayor Zohran Mamdani, while Amazon warns it could add up to $5 per order, a claim the council disputes." },
     { src: "Marketplace Pulse", when: "Dec 17",
       url: "https://www.marketplacepulse.com/articles/the-categories-winning-tiktok-shops-holiday-season",
       title: "Toys lead TikTok Shop’s holiday growth as overall unit sales climb 52%",
-      sum: "Marketplace Pulse estimates toy units rose 123% in the four weeks to Dec. 6, while beauty and personal care drove 28% of all growth." },
-    { src: "Practical Ecommerce", when: "Dec 16",
-      url: "https://www.practicalecommerce.com/new-ecommerce-tools-december-16-2026",
-      title: "Shopify opens checkout on Google to all eligible merchants in the U.S., Canada and Australia",
-      sum: "Practical Ecommerce also reports Google added YouTube ad checkout to its Universal Commerce Protocol for U.S. viewers." },
-    { src: "Retail Dive", when: "Dec 15",
-      url: "https://www.retaildive.com/news/amazon-expands-rapid-thirty-minute-delivery-hundreds-markets/877359/",
-      title: "Amazon Now’s 30-minute delivery reaches more than 300 U.S. cities and towns",
-      sum: "Retail Dive reports Prime members get free delivery on orders over $25 through year-end, then pay $3.99 per order, with non-members paying $13.99." }
+      sum: "Marketplace Pulse estimates toy units rose 123% in the four weeks to Dec. 6, while beauty and personal care drove 28% of all growth." }
   ]},
   { id: "advertising", name: "Advertising", items: [
+    { src: "PPC Land", when: "Dec 22",
+      url: "https://ppc.land/last-call-on-fire-tv-amazon-sets-alcohol-ad-hours-in-nine-countries/",
+      title: "Amazon sets the hours alcohol ads may run on Fire TV in nine countries",
+      sum: "PPC Land reports U.S. alcohol ads are limited to 9 p.m. to 6 a.m., and Amazon also restored Australia’s section of its gambling ad policy ahead of new limits on Jan. 1." },
+    { src: "PPC Land", when: "Dec 22",
+      url: "https://ppc.land/amazon-gives-its-old-dsp-campaign-builder-until-the-end-of-march",
+      title: "Amazon DSP keeps its legacy campaign builder available until the end of March",
+      sum: "PPC Land reports the new DVA+ builder entered open beta, with its automated version U.S.-only and old report pages closing Jan. 31." },
+    { src: "Search Engine Land", when: "Dec 21",
+      url: "https://searchengineland.com/google-november-2026-core-update-impact-b2b-504702",
+      title: "Google’s November core update hit small B2B sites hardest, an analysis finds",
+      sum: "Search Engine Land reports sites under 2,000 weekly clicks saw a median 14% seasonally adjusted drop, versus 2% for sites above 10,000." },
+    { src: "Search Engine Roundtable", when: "Dec 21",
+      url: "https://www.seroundtable.com/google-age-restricted-businesses-require-storefronts-42797.html",
+      title: "Google Business Profiles for some age-restricted businesses now need a physical storefront",
+      sum: "Search Engine Roundtable reports sellers of products such as alcohol, cannabis or weapons can no longer list only as service-area businesses." },
     { src: "PPC Land", when: "Dec 21",
       url: "https://ppc.land/perions-only-rival-bidder-exits-leaving-affles-11-70-offer-alone/",
       title: "Rival bidder for Perion withdraws, leaving Affle’s $11.70-a-share deal ahead of a Dec. 31 vote",
-      sum: "PPC Land reports Perion said on Dec. 20 that the unnamed party behind a competing non-binding proposal had pulled out, and its board still backs the Affle offer." },
-    { src: "PPC Land", when: "Dec 20",
-      url: "https://ppc.land/authenticlick-co-founders-firm-sues-amazon-over-4-click-fraud-patents/",
-      title: "Firm owned by an Authenticlick co-founder sues Amazon over four click-fraud patents",
-      sum: "PPC Land reports Chandler Wilkinson filed the case in federal court in Los Angeles on Dec. 5, a day after suing Meta, and names no damages figure." },
-    { src: "PPC Land", when: "Dec 19",
-      url: "https://ppc.land/amazon-lets-advertisers-train-their-own-ai-on-its-ad-data-30-days-at-a-time",
-      title: "Amazon Marketing Cloud opens a custom-model API beta for advertisers in North America",
-      sum: "PPC Land reports models trained through the API expire after 30 days, while modeled datasets are kept for 365 days." },
-    { src: "PPC Land", when: "Dec 19",
-      url: "https://ppc.land/googles-ad-budget-model-can-now-tell-last-years-tv-from-this-years",
-      title: "Google’s open-source Meridian marketing mix model adds time-varying channel effects",
-      sum: "PPC Land reports version 2.3.0 also adds a tool for planning one budget across several models, though the two features cannot yet be used together." },
-    { src: "Search Engine Journal", when: "Dec 18",
-      url: "https://www.searchenginejournal.com/google-december-2026-core-update-complete/602140/",
-      title: "Google’s December 2026 core search update has finished rolling out",
-      sum: "Search Engine Journal reports the rollout ran 16 days from Dec. 2, and notes Google has already preannounced a January 2027 core update." },
-    { src: "Search Engine Land", when: "Dec 18",
-      url: "https://searchengineland.com/google-to-introduce-standalone-commerce-audiences-advertising-policy-504698",
-      title: "Google will split Commerce Audiences rules into a standalone ad policy on Jan. 18",
-      sum: "Search Engine Land reports Google does not expect current advertisers to change active campaigns but advises reviewing the policy before then." }
+      sum: "PPC Land reports Perion said on Dec. 20 that the unnamed party behind a competing non-binding proposal had pulled out, and its board still backs the Affle offer." }
   ]},
   { id: "ai-funding", name: "AI & Funding", wide: true, items: [
+    { src: "Seoul Economic Daily", when: "Dec 22",
+      url: "https://en.sedaily.com/economy/2026/12/22/ai-startup-dalpha-raises-47-billion-won-lifting-total-to",
+      title: "Korean enterprise AI startup Dalpha raises a 47 billion won Series A",
+      sum: "Seoul Economic Daily reports the round lifts total funding to 60.3 billion won, with Krafton and Mirae Asset among investors and more than 300 corporate clients." },
+    { src: "PPC Land", when: "Dec 22",
+      url: "https://ppc.land/brussels-wants-a-human-being-to-do-the-firing/",
+      title: "European Commission proposes requiring a human, not an algorithm, to make firing decisions",
+      sum: "PPC Land reports the proposed Quality Jobs Act would cover algorithmic management of an estimated 48 million EU workers and still needs Parliament and Council agreement." },
+    { src: "TechCrunch", when: "Dec 21",
+      url: "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      title: "Vienna’s Earendil launches an open-source platform for shared AI agents and a $25 million seed round",
+      sum: "TechCrunch reports the round was led by USV, Accel and Balderton, and the company is adding a paid infrastructure service alongside its free tools." },
     { src: "BNN Bloomberg (Reuters)", when: "Dec 21",
       url: "https://bnnbloomberg.ca/business/artificial-intelligence/2026/12/21/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences",
       title: "Microsoft’s Nadella says AI has lowered the bar for cyberattacks and calls for cheaper defenses",
@@ -218,18 +226,6 @@ const SECTIONS = [
       url: "https://technode.global/2026/12/21/singapore-smes-to-focus-on-ai-returns-data-quality-in-2027-xero",
       title: "Xero survey finds most Singapore small businesses say AI is paying off but data is a weak spot",
       sum: "TNGlobal reports 82% said AI returns met or beat expectations and 69% plan to spend more, but only 18% were very confident their systems give AI enough context." },
-    { src: "TechCrunch", when: "Dec 20",
-      url: "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      title: "Senate unanimously passes tighter export controls on advanced AI chips",
-      sum: "TechCrunch, citing CNBC, reports the bill would also require companies to track where advanced chips end up and now goes to the House." },
-    { src: "PPC Land", when: "Dec 20",
-      url: "https://ppc.land/google-faces-gemini-student-data-suit-days-after-1bn-ftc-penalty/",
-      title: "Google faces a class action over Gemini and student data after its $1 billion FTC settlement",
-      sum: "PPC Land reports the Dec. 18 suit in Washington state seeks deletion of students’ data and any models built from it; Google did not admit the FTC’s allegations." },
-    { src: "TechCrunch", when: "Dec 19",
-      url: "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      title: "Anthropic says its next Opus model will block work on AI pretraining research",
-      sum: "TechCrunch reports affected users will be told and can switch to an older model, while critics including Tim Sweeney called the move anticompetitive." },
     { src: "Crunchbase News", when: "Dec 18",
       url: "https://news.crunchbase.com/venture/biggest-funding-rounds-databricks-ramp-physical-intelligence/",
       title: "Databricks’ $4 billion raise tops a heavy week of U.S. startup funding",
@@ -238,13 +234,13 @@ const SECTIONS = [
 ];
 
 const DATES = [
+  ["Dec 24", "Walmart's last express delivery orders before Christmas, until 4 p.m. local time"],
   ["Dec 29", "Criteo shareholders vote on AppLovin's $1.5 billion offer"],
   ["Dec 31", "Perion shareholders vote on Affle's $11.70-a-share deal; OpenAI's holiday ad-credit program for ChatGPT advertisers ends; free first-party signal queries in Amazon Marketing Cloud end; Amazon Now's free delivery on Prime orders over $25 ends"],
   ["Jan 1", "California labels required for ads with AI-generated people; Australia's online wagering ad limits begin; Amazon counts retail display impressions only when ads reach the screen; New York's RAISE Act and Delaware's expanded privacy law take effect"],
-  ["Jan 14", "Google Merchant Center turns on automatic enhancement of low-resolution product images for notified accounts; 500x500-pixel minimum enforced from Jan 31"],
   ["Jan 15", "Cloudflare begins sharing site and page insights with search and AI services unless owners opt out"],
   ["Jan 18", "Google's standalone Commerce Audiences policy takes effect; Shopping campaigns in portfolio bid strategies inherit Smart Bidding Exploration"],
-  ["Feb 1", "Google limits outside AI agents calling Workspace APIs directly to Standard Tier quotas; Google Ad Manager SOAP API closes to new clients"]
+  ["Jan 31", "Google Merchant Center enforces its 500x500-pixel product image minimum; Amazon DSP's old report pages close"]
 ];
 /* ===== END DAILY DATA ===== */
 
