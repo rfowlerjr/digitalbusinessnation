@@ -136,24 +136,24 @@ footer{border-top:3px solid var(--ink);padding:16px 0 32px;font-size:13px;color:
 
 <script>
 /* ===== DAILY DATA: everything below this line is what changes each day ===== */
-const EDITION = { date: "Thursday, December 24, 2026", updated: "Updated 4:55 a.m. PT" };
+const EDITION = { date: "Friday, December 25, 2026", updated: "Updated 4:50 a.m. PT" };
 
 const LEAD = {
-  src: "Mastercard", when: "Dec 22",
-  url: "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html",
-  title: "Online sales up 13.7% as Mastercard puts U.S. holiday retail growth at 5.7%",
-  sum: "Mastercard SpendingPulse’s preliminary data for Nov. 1 through Dec. 20 shows retail sales excluding autos and gas rising 5.7% from a year earlier, with in-store sales up 2.9%. Electronics and software grew fastest at 18.4%, according to Mastercard, and the figures are not adjusted for inflation."
+  src: "PBS NewsHour / AP", when: "Dec 22",
+  url: "https://www.pbs.org/newshour/economy/holiday-spending-is-up-at-a-surprising-pace-despite-economic-pressures",
+  title: "Visa data shows holiday card spending up 5%, with online sales growing about three times as fast as stores",
+  sum: "The Associated Press reports Visa saw sales excluding autos, gas and restaurants rise 5% from Nov. 1, roughly double last year’s revised 2.5%, with e-commerce up 9.8% and in-store up 3.2%. The AP also cites Mastercard SpendingPulse putting online sales up 13.7% and Adobe putting them up 8.6%, while the NRF is holding to its 4.2% forecast."
 };
 
 const ALSO = [
-  { src: "PricingSaaS", when: "Dec 22",
-    url: "https://pricingsaas.com/news/article/shopify-cut-its-annual-grow-and-advanced-plan-prices",
-    title: "Shopify lowers annual-billing prices for its Grow and Advanced plans",
-    sum: "PricingSaaS detected Grow falling to $79 a month from $89 and Advanced to $299 from $359, reversing Dec. 10 increases, while monthly-billing prices stayed the same." },
-  { src: "BleepingComputer", when: "Dec 22",
-    url: "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-    title: "USPS confirms a contained cyber incident after an extortion group claims stolen data",
-    sum: "BleepingComputer reports the Postal Service would not say whether data was taken, and the group’s claims, including about 5,700 credentials, have not been verified." }
+  { src: "PPC Land", when: "Dec 24",
+    url: "https://ppc.land/nvidia-sells-the-chips-four-senators-worry-about-it-owning-the-shop/",
+    title: "Four Democratic senators ask the Justice Department to scrutinize Nvidia’s $12.93 billion Hugging Face deal",
+    sum: "PPC Land reports the letter from Sens. Cantwell, Warren, Schumer and Schiff raises possible self-preferencing concerns, has no legal force, and drew no comment from Nvidia or the DOJ." },
+  { src: "PPC Land", when: "Dec 24",
+    url: "https://ppc.land/judge-lets-consumer-group-sue-meta-over-its-claims-that-it-fights-scam-ads/",
+    title: "D.C. judge declines to dismiss consumer group’s suit over Meta’s scam-ad claims",
+    sum: "PPC Land reports the Dec. 21 order rejected Meta’s Section 230 defense in the Consumer Federation of America case, which remains a set of allegations under D.C. consumer protection law." }
 ];
 
 const SECTIONS = [
@@ -166,6 +166,10 @@ const SECTIONS = [
       url: "https://www.seroundtable.com/google-merchant-center-image-update-faq-42838.html",
       title: "Google explains its coming product image minimum and automatic upscaling",
       sum: "Search Engine Roundtable relays a Google post saying the 500x500-pixel minimum applies Jan. 31, and automatic upscaling turns on Jan. 14 for notified accounts that do not opt out." },
+    { src: "PricingSaaS", when: "Dec 22",
+      url: "https://pricingsaas.com/news/article/shopify-cut-its-annual-grow-and-advanced-plan-prices",
+      title: "Shopify lowers annual-billing prices for its Grow and Advanced plans",
+      sum: "PricingSaaS detected Grow falling to $79 a month from $89 and Advanced to $299 from $359, reversing Dec. 10 increases, while monthly-billing prices stayed the same." },
     { src: "PPC Land", when: "Dec 22",
       url: "https://ppc.land/when-one-youtube-creator-drives-70-of-sales-google-calls-it-a-risk/",
       title: "Google’s new Merchant Center report flags brands that lean too heavily on one YouTube creator",
@@ -180,22 +184,18 @@ const SECTIONS = [
       sum: "PYMNTS Intelligence puts Amazon at 9.55% of third-quarter U.S. retail spending, up 0.21 points, its smallest third-quarter gain since 2021." }
   ]},
   { id: "advertising", name: "Advertising", items: [
-    { src: "PPC Land", when: "Dec 23",
-      url: "https://ppc.land/googles-easiest-ad-campaign-now-comes-with-a-forwarding-address/",
-      title: "Google’s help pages now steer new Smart campaign advertisers to Performance Max",
-      sum: "PPC Land reports the pages say Smart campaigns “have been upgraded,” though Google has not said when existing ones will end and they can still be managed." },
-    { src: "PPC Land", when: "Dec 23",
-      url: "https://ppc.land/google-bars-ai-agents-from-dv360-as-it-tests-ads-inside-its-ai-answers/",
-      title: "Google will bar unauthorized AI agents from DV360 starting in January",
-      sum: "PPC Land reports a DV360 notice points agent users to Google’s API, and cites reports that Google is testing ad placements inside AI Overviews and AI Mode." },
-    { src: "PPC Land", when: "Dec 23",
-      url: "https://ppc.land/ftc-warns-four-firms-over-what-their-kids-privacy-notices-leave-out",
-      title: "FTC sends warning letters to four possibly child-directed apps and sites over privacy notices",
-      sum: "PPC Land reports the unnamed operators’ notices appear to lack data retention and persistent-identifier details, and the FTC says the letters are not findings of violation." },
-    { src: "Marketing Dive", when: "Dec 21",
-      url: "https://www.marketingdive.com/news/sams-club-rolls-out-new-ad-options-as-e-commerce-surges/886462/",
-      title: "Sam’s Club’s ad business adds in-club display formats and Facebook and Instagram retargeting",
-      sum: "Marketing Dive reports five in-club formats will see wider testing in early 2027, as Sam’s Club e-commerce sales rose 30% in the latest quarter." },
+    { src: "Search Engine Land", when: "Dec 23",
+      url: "https://searchengineland.com/google-tests-new-ai-ad-formats-as-search-advertising-faces-mounting-pressure-504955",
+      title: "Google is said to be testing new ad formats and reporting inside AI Overviews and AI Mode",
+      sum: "Search Engine Land, citing The Wall Street Journal, reports the tests include a confidential format called “Intentional Discovery” as SparkToro data show 68% of searches ending without a click." },
+    { src: "PPC Land", when: "Dec 22",
+      url: "https://ppc.land/openai-bars-chatgpt-ads-near-debt-and-eviction-talk-congress-passes-chip-bill/",
+      title: "OpenAI’s updated ad policy keeps ChatGPT ads away from debt, eviction and serious-illness conversations",
+      sum: "PPC Land reports OpenAI gave no reason for the change, as Sensor Tower data show financial services rising from 2% to 13% of U.S. ChatGPT ad spend between April and August." },
+    { src: "Marketing Dive", when: "Dec 22",
+      url: "https://www.marketingdive.com/news/how-pgs-new-brand-operating-system-scales-marketing-with-agentic-ai/877255/",
+      title: "P&G describes the agentic AI system it now uses to run brand marketing",
+      sum: "Marketing Dive reports P&G says its Brand OS draws on 10 million consumer profiles and 30,000 studies, figures that come from the company and are not independently verified." },
     { src: "PPC Land", when: "Dec 23",
       url: "https://ppc.land/amazons-january-ad-fee-change-slips-to-april-the-report-deletion-does-not/",
       title: "Amazon pushes its change to regulatory ad fees in six countries back to April 1",
@@ -203,33 +203,37 @@ const SECTIONS = [
     { src: "PPC Land", when: "Dec 23",
       url: "https://ppc.land/vermonts-data-broker-law-reaches-cookie-ids-and-ad-segments-on-january-1/",
       title: "Vermont guidance brings cookie IDs and audience segments under its data broker law from Jan. 1",
-      sum: "PPC Land reports the registration fee rises to $900 with a $20,000 bond, and the state announced $435,800 in settlements with eight unnamed brokers." }
+      sum: "PPC Land reports the registration fee rises to $900 with a $20,000 bond, and the state announced $435,800 in settlements with eight unnamed brokers." },
+    { src: "PPC Land", when: "Dec 23",
+      url: "https://ppc.land/ftc-warns-four-firms-over-what-their-kids-privacy-notices-leave-out",
+      title: "FTC sends warning letters to four possibly child-directed apps and sites over privacy notices",
+      sum: "PPC Land reports the unnamed operators’ notices appear to lack data retention and persistent-identifier details, and the FTC says the letters are not findings of violation." }
   ]},
   { id: "ai-funding", name: "AI & Funding", wide: true, items: [
     { src: "Crunchbase News", when: "Dec 23",
       url: "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
       title: "Crunchbase charts AI’s grip on 2026 venture funding",
       sum: "Crunchbase News reports AI’s monthly share of global venture dollars ranged from 56% to 92%, and OpenAI and Anthropic took $228 billion of the $325 billion raised by frontier labs through Dec. 7." },
-    { src: "PPC Land", when: "Dec 22",
-      url: "https://ppc.land/wise-music-sues-anthropic-and-suno-seeking-up-to-875m-for-songs",
-      title: "Wise Music files copyright suits against Anthropic and Suno over song lyrics",
-      sum: "PPC Land reports the complaints seek statutory damages of up to $414.6 million and $460.65 million; the claims are allegations and neither company had responded." },
-    { src: "PPC Land", when: "Dec 20",
-      url: "https://ppc.land/post-and-courier-and-48-other-publishers-sue-microsoft-and-openai/",
-      title: "Forty-nine news publishers led by the Post and Courier sue Microsoft and OpenAI",
-      sum: "PPC Land reports the Dec. 16 New York filing asks to join existing AI copyright litigation, and the defendants had not yet responded." },
+    { src: "Inc42", when: "Dec 23",
+      url: "https://inc42.com/buzz/after-record-funding-whats-next-for-indian-ai-startups-in-2027",
+      title: "India’s AI-native startups nearly tripled their funding in the first nine months of 2026",
+      sum: "Inc42’s report counts $1.68 billion across 88 deals from January to September, against $559 million in all of 2025, with Neysa, Sarvam and Emergent taking over 61% of it." },
+    { src: "DealStreetAsia", when: "Dec 24",
+      url: "https://dealstreetasia.com/stories/japan-elephantech-raises-68m-504972",
+      title: "Tokyo’s Elephantech closes an 11.1 billion yen Series F as it pivots to AI server hardware",
+      sum: "DealStreetAsia reports the roughly $68 million round was anchored by GLOBIS Capital Partners and comes as the company exits flexible circuit boards and opens a Santa Clara office." },
     { src: "TechCrunch", when: "Dec 23",
       url: "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
       title: "Outside researchers describe how much of Anthropic’s work is now directed by AI agents",
       sum: "TechCrunch reports METR found only 3% of agent instructions in late October came directly from people, and Anthropic said it learned from the reports." },
-    { src: "The AI Insider", when: "Dec 21",
-      url: "https://theaiinsider.tech/2026/12/21/the-ai-insider-funding-pulse-7/",
-      title: "Ramp, Viktor and Conduct headline a week of large AI-related rounds",
-      sum: "The AI Insider reports Ramp raised $3 billion at a $78 billion valuation led by Coatue, Warsaw’s Viktor $100 million at $2 billion, and London’s Conduct $100 million at $1.35 billion." },
-    { src: "TNGlobal", when: "Dec 21",
-      url: "https://technode.global/2026/12/21/singapore-smes-to-focus-on-ai-returns-data-quality-in-2027-xero",
-      title: "Xero survey finds most Singapore small businesses say AI is paying off but data is a weak spot",
-      sum: "TNGlobal reports 82% said AI returns met or beat expectations and 69% plan to spend more, but only 18% were very confident their systems give AI enough context." }
+    { src: "PPC Land", when: "Dec 24",
+      url: "https://ppc.land/uk-news-sites-tell-ai-bots-to-keep-out-google-gets-a-pass/",
+      title: "Most UK and U.S. news sites block AI crawlers, but few UK sites block Google’s AI training bot",
+      sum: "PPC Land reports a HasData count of robots.txt rules found 15.6% of UK sites blocking Google-Extended, against 62.2% in the U.S.; HasData sells a scraping service." },
+    { src: "PPC Land", when: "Dec 22",
+      url: "https://ppc.land/wise-music-sues-anthropic-and-suno-seeking-up-to-875m-for-songs",
+      title: "Wise Music files copyright suits against Anthropic and Suno over song lyrics",
+      sum: "PPC Land reports the complaints seek statutory damages of up to $414.6 million and $460.65 million; the claims are allegations and neither company had responded." }
   ]}
 ];
 
