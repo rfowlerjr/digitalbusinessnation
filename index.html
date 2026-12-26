@@ -136,44 +136,44 @@ footer{border-top:3px solid var(--ink);padding:16px 0 32px;font-size:13px;color:
 
 <script>
 /* ===== DAILY DATA: everything below this line is what changes each day ===== */
-const EDITION = { date: "Friday, December 25, 2026", updated: "Updated 4:50 a.m. PT" };
+const EDITION = { date: "Saturday, December 26, 2026", updated: "Updated 4:55 a.m. PT" };
 
 const LEAD = {
-  src: "PBS NewsHour / AP", when: "Dec 22",
-  url: "https://www.pbs.org/newshour/economy/holiday-spending-is-up-at-a-surprising-pace-despite-economic-pressures",
-  title: "Visa data shows holiday card spending up 5%, with online sales growing about three times as fast as stores",
-  sum: "The Associated Press reports Visa saw sales excluding autos, gas and restaurants rise 5% from Nov. 1, roughly double last year’s revised 2.5%, with e-commerce up 9.8% and in-store up 3.2%. The AP also cites Mastercard SpendingPulse putting online sales up 13.7% and Adobe putting them up 8.6%, while the NRF is holding to its 4.2% forecast."
+  src: "Retail Dive", when: "Dec 22",
+  url: "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/",
+  title: "Amazon opens its product catalog to an outside AI shopping assistant, Instinct",
+  sum: "Retail Dive reports that Amazon said Dec. 21 that U.S. users of the AI assistant Instinct can now get help with Amazon’s selection, though checkout still runs through Amazon’s own Alexa for Shopping. The arrangement stands out because Amazon cut off Meta’s Muse agent earlier this year, and financial terms were not disclosed."
 };
 
 const ALSO = [
-  { src: "PPC Land", when: "Dec 24",
-    url: "https://ppc.land/nvidia-sells-the-chips-four-senators-worry-about-it-owning-the-shop/",
-    title: "Four Democratic senators ask the Justice Department to scrutinize Nvidia’s $12.93 billion Hugging Face deal",
-    sum: "PPC Land reports the letter from Sens. Cantwell, Warren, Schumer and Schiff raises possible self-preferencing concerns, has no legal force, and drew no comment from Nvidia or the DOJ." },
-  { src: "PPC Land", when: "Dec 24",
-    url: "https://ppc.land/judge-lets-consumer-group-sue-meta-over-its-claims-that-it-fights-scam-ads/",
-    title: "D.C. judge declines to dismiss consumer group’s suit over Meta’s scam-ad claims",
-    sum: "PPC Land reports the Dec. 21 order rejected Meta’s Section 230 defense in the Consumer Federation of America case, which remains a set of allegations under D.C. consumer protection law." }
+  { src: "Chain Store Age", when: "Dec 22",
+    url: "https://chainstoreage.com/mastercard-us-holiday-spending-57-amid-strong-tech-sales-online-growth",
+    title: "Mastercard data put U.S. holiday spending up 5.7%, with online sales up 13.7%",
+    sum: "Chain Store Age reports preliminary Mastercard SpendingPulse figures for Nov. 1 to Dec. 20, not adjusted for inflation, show in-store sales up 2.9% and electronics up 18.4%." },
+  { src: "Search Engine Land", when: "Dec 23",
+    url: "https://searchengineland.com/google-ads-replaces-smart-campaigns-with-performance-max-for-new-campaigns-504952",
+    title: "Google Ads now steers new Smart campaigns to Performance Max",
+    sum: "Search Engine Land reports Google’s updated help page sends new campaigns to Performance Max while existing Smart campaigns can still be managed, with no migration deadline stated." }
 ];
 
 const SECTIONS = [
   { id: "commerce", name: "Commerce", items: [
-    { src: "Retail Dive", when: "Dec 23",
-      url: "https://www.retaildive.com/news/retail-holiday-shoppers-christmas-outsized-role-spending/886413/",
-      title: "Circana says the final week before Christmas carries unusual weight this season",
-      sum: "Retail Dive reports Circana found U.S. retail dollars up 1.7% and units down 0.8% in the four peak weeks through Nov. 28, with e-commerce at 54% of Cyber Monday-week spending." },
+    { src: "Digiday", when: "Dec 24",
+      url: "https://digiday.com/marketing/tiktok-shop-looks-back-on-2026-and-sees-creators-everywhere/",
+      title: "TikTok Shop says creators and livestreams drove its holiday season",
+      sum: "Digiday reports TikTok says more than 2.5 million creators earned commissions during its Black Friday–Cyber Monday campaign and drove over $1 billion in sales, figures from the company’s own data." },
+    { src: "PYMNTS", when: "Dec 22",
+      url: "https://www.pymnts.com/news/retail/2026/shopify-gives-merchants-ai-agents-to-build-custom-software/",
+      title: "Shopify launches Shell, an app that lets merchants use AI agents to build their own software",
+      sum: "PYMNTS reports Shell is the first release from the Shopify Labs incubator, and Shopify says it extends the platform to services, memberships, digital products and courses." },
+    { src: "PPC Land", when: "Dec 25",
+      url: "https://ppc.land/puffy-faces-2-5m-bill-over-mattress-sales-that-allegedly-never-ended/",
+      title: "Mattress seller Puffy settles a California suit over discounts that allegedly never ended",
+      sum: "PPC Land calculates about $2.46 million payable from court filings, at $110 per eligible order, with a Jan. 5 cash claim deadline; Puffy denies wrongdoing." },
     { src: "Search Engine Roundtable", when: "Dec 24",
       url: "https://www.seroundtable.com/google-merchant-center-image-update-faq-42838.html",
       title: "Google explains its coming product image minimum and automatic upscaling",
       sum: "Search Engine Roundtable relays a Google post saying the 500x500-pixel minimum applies Jan. 31, and automatic upscaling turns on Jan. 14 for notified accounts that do not opt out." },
-    { src: "PricingSaaS", when: "Dec 22",
-      url: "https://pricingsaas.com/news/article/shopify-cut-its-annual-grow-and-advanced-plan-prices",
-      title: "Shopify lowers annual-billing prices for its Grow and Advanced plans",
-      sum: "PricingSaaS detected Grow falling to $79 a month from $89 and Advanced to $299 from $359, reversing Dec. 10 increases, while monthly-billing prices stayed the same." },
-    { src: "PPC Land", when: "Dec 22",
-      url: "https://ppc.land/when-one-youtube-creator-drives-70-of-sales-google-calls-it-a-risk/",
-      title: "Google’s new Merchant Center report flags brands that lean too heavily on one YouTube creator",
-      sum: "PPC Land reports the report marks a risk when a single creator drives more than 70% of a category’s sales, and Google gives no basis for its thresholds." },
     { src: "PPC Land", when: "Dec 22",
       url: "https://ppc.land/tiktok-shops-invite-only-warehouse-perk-can-take-5-full-containers-to-join/",
       title: "TikTok Shop sets up an invitation-only program for sellers shipping full containers into its warehouses",
@@ -184,56 +184,56 @@ const SECTIONS = [
       sum: "PYMNTS Intelligence puts Amazon at 9.55% of third-quarter U.S. retail spending, up 0.21 points, its smallest third-quarter gain since 2021." }
   ]},
   { id: "advertising", name: "Advertising", items: [
-    { src: "Search Engine Land", when: "Dec 23",
-      url: "https://searchengineland.com/google-tests-new-ai-ad-formats-as-search-advertising-faces-mounting-pressure-504955",
-      title: "Google is said to be testing new ad formats and reporting inside AI Overviews and AI Mode",
-      sum: "Search Engine Land, citing The Wall Street Journal, reports the tests include a confidential format called “Intentional Discovery” as SparkToro data show 68% of searches ending without a click." },
+    { src: "Search Engine Land", when: "Dec 24",
+      url: "https://searchengineland.com/google-tests-detailed-ad-summaries-in-ai-overviews-504993",
+      title: "Google tests AI-written advertiser summaries above ads in AI Overviews",
+      sum: "Search Engine Land reports the test adds a generated headline and bullet descriptions of each advertiser, and Google has not confirmed a wider rollout or advertiser controls." },
+    { src: "PPC Land", when: "Dec 23",
+      url: "https://ppc.land/google-bars-ai-agents-from-dv360-as-it-tests-ads-inside-its-ai-answers/",
+      title: "Google will bar unauthorized AI agents from operating its DV360 interface starting in January",
+      sum: "PPC Land reports the policy notice covers agents and scripts that log in to the buying tools and points users to the API instead; Google Ads itself is not included." },
+    { src: "PPC Land", when: "Dec 24",
+      url: "https://ppc.land/judge-lets-consumer-group-sue-meta-over-its-claims-that-it-fights-scam-ads/",
+      title: "D.C. judge declines to dismiss consumer group’s suit over Meta’s scam-ad claims",
+      sum: "PPC Land reports the Dec. 21 order rejected Meta’s Section 230 defense in the Consumer Federation of America case, which remains a set of allegations under D.C. consumer protection law." },
     { src: "PPC Land", when: "Dec 22",
       url: "https://ppc.land/openai-bars-chatgpt-ads-near-debt-and-eviction-talk-congress-passes-chip-bill/",
       title: "OpenAI’s updated ad policy keeps ChatGPT ads away from debt, eviction and serious-illness conversations",
       sum: "PPC Land reports OpenAI gave no reason for the change, as Sensor Tower data show financial services rising from 2% to 13% of U.S. ChatGPT ad spend between April and August." },
-    { src: "Marketing Dive", when: "Dec 22",
-      url: "https://www.marketingdive.com/news/how-pgs-new-brand-operating-system-scales-marketing-with-agentic-ai/877255/",
-      title: "P&G describes the agentic AI system it now uses to run brand marketing",
-      sum: "Marketing Dive reports P&G says its Brand OS draws on 10 million consumer profiles and 30,000 studies, figures that come from the company and are not independently verified." },
     { src: "PPC Land", when: "Dec 23",
       url: "https://ppc.land/amazons-january-ad-fee-change-slips-to-april-the-report-deletion-does-not/",
       title: "Amazon pushes its change to regulatory ad fees in six countries back to April 1",
       sum: "PPC Land reports the fees will count inside display, video and audio budgets in six markets from April, while old report pages still go read-only Jan. 18 and are deleted Jan. 31." },
-    { src: "PPC Land", when: "Dec 23",
-      url: "https://ppc.land/vermonts-data-broker-law-reaches-cookie-ids-and-ad-segments-on-january-1/",
-      title: "Vermont guidance brings cookie IDs and audience segments under its data broker law from Jan. 1",
-      sum: "PPC Land reports the registration fee rises to $900 with a $20,000 bond, and the state announced $435,800 in settlements with eight unnamed brokers." },
-    { src: "PPC Land", when: "Dec 23",
-      url: "https://ppc.land/ftc-warns-four-firms-over-what-their-kids-privacy-notices-leave-out",
-      title: "FTC sends warning letters to four possibly child-directed apps and sites over privacy notices",
-      sum: "PPC Land reports the unnamed operators’ notices appear to lack data retention and persistent-identifier details, and the FTC says the letters are not findings of violation." }
+    { src: "PPC Land", when: "Dec 24",
+      url: "https://ppc.land/vendors-that-reuse-client-data-lose-their-cover-dutch-watchdog-says/",
+      title: "Dutch privacy regulator’s guidance says vendors that reuse client data become controllers",
+      sum: "PPC Land reports the Autoriteit Persoonsgegevens guidance treats a processor using client data for its own purposes as a controller for that use, whatever the contract says." }
   ]},
   { id: "ai-funding", name: "AI & Funding", wide: true, items: [
+    { src: "Dealroom", when: "Dec 25",
+      url: "https://dealroom.co/news/184942-japan-backs-sakana-ai-with-up-to-136m-for-physical-ai-research/",
+      title: "Japan’s trade ministry will fund Sakana AI’s physical AI research with up to ¥22 billion",
+      sum: "Dealroom reports the roughly $136 million covers fiscal 2026 to 2028 through the NEDO agency, which reviewed five applications." },
+    { src: "Dealroom", when: "Dec 24",
+      url: "https://dealroom.co/news/184848-dutch-court-bans-meta-smart-glasses-sales-threatens-10m-in-fines/",
+      title: "Amsterdam court orders Meta to stop selling its AI smart glasses in the Netherlands",
+      sum: "Dealroom reports the interim ruling cites privacy safeguards, bars training AI on Dutch residents’ recordings, and sets fines from Jan. 18 capped at €10 million; Meta said it will appeal." },
+    { src: "FinSMEs", when: "Dec 23",
+      url: "https://www.finsmes.com/2026/12/mujin-raises-168m-in-series-d-extension-and-debt.html",
+      title: "Tokyo automation company Mujin adds $168 million in equity and debt",
+      sum: "FinSMEs reports the Series D extension combines $70 million in equity led by investors including DENSO with $98 million in loans from Japanese lenders." },
+    { src: "PPC Land", when: "Dec 24",
+      url: "https://ppc.land/nvidia-sells-the-chips-four-senators-worry-about-it-owning-the-shop/",
+      title: "Four Democratic senators ask the Justice Department to scrutinize Nvidia’s $12.93 billion Hugging Face deal",
+      sum: "PPC Land reports the letter raises possible self-preferencing concerns and has no legal force, and Nvidia and the DOJ did not comment." },
+    { src: "TechCrunch", when: "Dec 21",
+      url: "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade",
+      title: "Survey finds venture deals now close faster with less diligence and smaller stakes",
+      sum: "TechCrunch reports a repeat survey of 1,234 investors by Ilya Strebulaev and co-authors found average deal time fell to 55 days from 83 and target stakes to 13% from 23%." },
     { src: "Crunchbase News", when: "Dec 23",
       url: "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
       title: "Crunchbase charts AI’s grip on 2026 venture funding",
-      sum: "Crunchbase News reports AI’s monthly share of global venture dollars ranged from 56% to 92%, and OpenAI and Anthropic took $228 billion of the $325 billion raised by frontier labs through Dec. 7." },
-    { src: "Inc42", when: "Dec 23",
-      url: "https://inc42.com/buzz/after-record-funding-whats-next-for-indian-ai-startups-in-2027",
-      title: "India’s AI-native startups nearly tripled their funding in the first nine months of 2026",
-      sum: "Inc42’s report counts $1.68 billion across 88 deals from January to September, against $559 million in all of 2025, with Neysa, Sarvam and Emergent taking over 61% of it." },
-    { src: "DealStreetAsia", when: "Dec 24",
-      url: "https://dealstreetasia.com/stories/japan-elephantech-raises-68m-504972",
-      title: "Tokyo’s Elephantech closes an 11.1 billion yen Series F as it pivots to AI server hardware",
-      sum: "DealStreetAsia reports the roughly $68 million round was anchored by GLOBIS Capital Partners and comes as the company exits flexible circuit boards and opens a Santa Clara office." },
-    { src: "TechCrunch", when: "Dec 23",
-      url: "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
-      title: "Outside researchers describe how much of Anthropic’s work is now directed by AI agents",
-      sum: "TechCrunch reports METR found only 3% of agent instructions in late October came directly from people, and Anthropic said it learned from the reports." },
-    { src: "PPC Land", when: "Dec 24",
-      url: "https://ppc.land/uk-news-sites-tell-ai-bots-to-keep-out-google-gets-a-pass/",
-      title: "Most UK and U.S. news sites block AI crawlers, but few UK sites block Google’s AI training bot",
-      sum: "PPC Land reports a HasData count of robots.txt rules found 15.6% of UK sites blocking Google-Extended, against 62.2% in the U.S.; HasData sells a scraping service." },
-    { src: "PPC Land", when: "Dec 22",
-      url: "https://ppc.land/wise-music-sues-anthropic-and-suno-seeking-up-to-875m-for-songs",
-      title: "Wise Music files copyright suits against Anthropic and Suno over song lyrics",
-      sum: "PPC Land reports the complaints seek statutory damages of up to $414.6 million and $460.65 million; the claims are allegations and neither company had responded." }
+      sum: "Crunchbase News reports AI’s monthly share of global venture dollars ranged from 56% to 92%, and OpenAI and Anthropic took $228 billion of the $325 billion raised by frontier labs through Dec. 7." }
   ]}
 ];
 
@@ -243,7 +243,7 @@ const DATES = [
   ["Jan 1", "Vermont's data broker law covers cookie IDs and ad segments; California labels required for ads with AI-generated people; Google's surcharge on ads served in Italy rises to 3%; New York's RAISE Act takes effect"],
   ["Jan 14", "Google Merchant Center turns on automatic image upscaling for notified accounts that have not opted out"],
   ["Jan 15", "Cloudflare begins sharing site insights with search and AI services unless owners opt out; Amsterdam hearing in the Criteo data case"],
-  ["Jan 18", "Google's standalone Commerce Audiences policy takes effect; Amazon Ads' old report pages turn read-only"],
+  ["Jan 18", "Google's standalone Commerce Audiences policy takes effect; Amazon Ads' old report pages turn read-only; Dutch fines on Meta smart-glasses sales can begin"],
   ["Jan 31", "Google Merchant Center enforces its 500x500-pixel product image minimum; Amazon Ads deletes its old report pages"]
 ];
 /* ===== END DAILY DATA ===== */
