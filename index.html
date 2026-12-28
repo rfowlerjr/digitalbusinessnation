@@ -136,28 +136,32 @@ footer{border-top:3px solid var(--ink);padding:16px 0 32px;font-size:13px;color:
 
 <script>
 /* ===== DAILY DATA: everything below this line is what changes each day ===== */
-const EDITION = { date: "Sunday, December 27, 2026", updated: "Updated 4:55 a.m. PT" };
+const EDITION = { date: "Monday, December 28, 2026", updated: "Updated 4:55 a.m. PT" };
 
 const LEAD = {
-  src: "PPC Land", when: "Dec 27",
-  url: "https://ppc.land/gemini-can-pause-a-google-ads-campaign-work-accounts-need-not-apply/",
-  title: "Google’s Gemini assistant can now pause campaigns and change budgets in some Google Ads accounts",
-  sum: "PPC Land reports that an undated Google Ads help page says Gemini can pause or resume campaigns and adjust daily budgets after the user confirms, but only in unspecified “eligible accounts.” The help page says the feature requires a personal Google Account, not a work or school one, and PPC Land notes that Google’s own help pages disagree on phone and language support."
+  src: "Dealroom", when: "Dec 26",
+  url: "https://dealroom.co/news/184968-amazon-weighs-opening-its-store-to-openai-and-meta-ai-agents/",
+  title: "Amazon is reportedly discussing letting OpenAI and Meta shopping agents into its store",
+  sum: "Dealroom, citing a Dec. 25 Financial Times report, says Amazon is in talks to connect its store with AI shopping agents from OpenAI and Meta, though no agreement has been confirmed. Unresolved issues include data sharing, commissions and control of search results and ads, and the talks follow Amazon’s Dec. 21 approval of the startup Instinct, which recommends products but sends checkout back to Amazon."
 };
 
 const ALSO = [
-  { src: "PPC Land", when: "Dec 27",
-    url: "https://ppc.land/what-did-the-ads-really-cost-amazons-answer-takes-about-a-month/",
-    title: "Amazon Ads opens beta data feeds for settled ad costs and audience-level results",
-    sum: "PPC Land reports Amazon’s Dec. 24 API notes say reconciled cost typically arrives about a month after the event date, and Amazon advises against using the beta in production." },
-  { src: "Tubefilter", when: "Dec 23",
-    url: "https://www.tubefilter.com/2026/12/23/public-views-inflation-youtube-marketing/",
-    title: "Brands and agencies are still adjusting to YouTube’s broader definition of a view",
-    sum: "Tubefilter cites The Outloud Group’s estimate that CPMs based on public views fell about 40% since August, while Agentio’s CEO told Digiday engaged views run about 60% below public counts." }
+  { src: "Search Engine Roundtable", when: "Dec 27",
+    url: "https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html",
+    title: "Local businesses report a wave of Google Business Profile suspensions over Christmas",
+    sum: "Search Engine Roundtable counted about 200 suspension posts in Google’s forums since around Dec. 23, and Google has not said whether a bug or an enforcement sweep is behind them." },
+  { src: "Search Engine Roundtable", when: "Dec 28",
+    url: "https://www.seroundtable.com/google-ai-overviews-and-ai-mode-autocomplete-42860.html",
+    title: "Google adds typing suggestions to the follow-up box in AI Overviews and AI Mode",
+    sum: "Search Engine Roundtable reports the autocomplete feature appeared more widely around Dec. 25 after a June test, without an official Google announcement." }
 ];
 
 const SECTIONS = [
   { id: "commerce", name: "Commerce", items: [
+    { src: "Shopifreaks", when: "Dec 27",
+      url: "https://shopifreaks.com/essilorluxottica-agrees-to-buy-new-look-vision-group-a-customer-of-its-eyewear-with-nearly-500-stores-in-canada-and-the-us",
+      title: "EssilorLuxottica agrees to acquire optical chain New Look Vision Group",
+      sum: "Shopifreaks reports the Montreal-based retailer has nearly 500 stores in Canada and the U.S., the price was not disclosed, and closing is expected in the second half of 2027." },
     { src: "PYMNTS", when: "Dec 23",
       url: "https://www.pymnts.com/news/retail/2026/mastercard-says-electronics-spending-powers-holiday-sales/",
       title: "Mastercard figures show online holiday sales growing far faster than store sales",
@@ -166,10 +170,6 @@ const SECTIONS = [
       url: "https://www.pymnts.com/news/retail/2026/ai-gets-its-first-big-holiday-test-at-the-returns-counter/",
       title: "Returns season becomes a proving ground for AI fraud checks and refund agents",
       sum: "PYMNTS describes tools from Happy Returns, FedEx and Narvar, and notes most November and December purchases can be returned through Jan. 31." },
-    { src: "Retail Dive", when: "Dec 22",
-      url: "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/",
-      title: "Amazon lets the outside AI assistant Instinct help shoppers browse its catalog",
-      sum: "Retail Dive reports checkout still runs through Amazon’s Alexa for Shopping, months after Amazon cut off Meta’s Muse agent." },
     { src: "PYMNTS", when: "Dec 22",
       url: "https://www.pymnts.com/news/retail/2026/shopify-gives-merchants-ai-agents-to-build-custom-software/",
       title: "Shopify launches Shell, an app that lets merchants use AI agents to build their own software",
@@ -184,63 +184,63 @@ const SECTIONS = [
       sum: "Tubefilter reports TikMonitor estimates the top 1% of gifters since April accounted for 92% of gift volume, from a sample limited to creators its users follow." }
   ]},
   { id: "advertising", name: "Advertising", items: [
+    { src: "PPC Land", when: "Dec 28",
+      url: "https://ppc.land/amazon-lets-software-order-ad-studies-the-measurer-may-be-amazon-itself/",
+      title: "Amazon opens a beta API that lets ad tools commission measurement studies",
+      sum: "PPC Land reports the Dec. 16 release offers 14 study types, replaces the older DSP measurement API, and allows Amazon itself to act as the study vendor." },
+    { src: "PPC Land", when: "Dec 27",
+      url: "https://ppc.land/googles-ad-translator-learns-22-new-languages-it-still-only-reads-english/",
+      title: "Google’s AI campaign translator expands to 32 target languages",
+      sum: "PPC Land reports the beta still works only on Search campaigns written in U.S. English, and translated copies are paused by default with no currency conversion of budgets." },
+    { src: "PPC Land", when: "Dec 27",
+      url: "https://ppc.land/gemini-can-pause-a-google-ads-campaign-work-accounts-need-not-apply/",
+      title: "Gemini can now pause campaigns and change budgets in some Google Ads accounts",
+      sum: "PPC Land reports a Google help page limits the feature to unspecified eligible accounts signed in with a personal, not work, Google Account." },
+    { src: "PPC Land", when: "Dec 27",
+      url: "https://ppc.land/amazons-ad-spreadsheets-can-now-pick-tv-apps-a-blank-cell-bans-them/",
+      title: "Amazon DSP bulk sheets can now target streaming TV apps, not just block them",
+      sum: "PPC Land reports Amazon’s Dec. 23 API note adds four columns, and a blank direction cell is read as an exclusion." },
     { src: "PPC Land", when: "Dec 27",
       url: "https://ppc.land/google-wants-1-000-of-ad-spend-before-a-headline-can-open-a-form/",
       title: "Google sets a spend threshold for ads whose headlines open lead forms",
       sum: "PPC Land reports a Google help page now requires more than $1,000 in account spend plus advertiser verification, while a separate Google policy page still cites $50,000." },
-    { src: "PPC Land", when: "Dec 27",
-      url: "https://ppc.land/googles-ai-ad-labels-reach-pennsylvania-and-turkiye-nobody-can-hear-them/",
-      title: "Google extends on-ad labels for AI-made ads to Pennsylvania and Türkiye",
-      sum: "PPC Land reports the list now covers eight places, and Google’s text says labels are visual only, so labeled ads may not run on audio-only devices." },
-    { src: "PPC Land", when: "Dec 27",
-      url: "https://ppc.land/google-opened-four-argentine-provinces-to-casino-ads-then-it-shut-them-all/",
-      title: "Google ends online gambling ads in Argentina after a new national ban",
-      sum: "PPC Land reports Google’s Dec. 23 notice revokes existing certifications, following a law in force since Dec. 22 that bars online gambling ads in all media." },
-    { src: "PPC Land", when: "Dec 27",
-      url: "https://ppc.land/openai-names-three-chatgpt-search-ranking-factors-authority-isnt-listed/",
-      title: "OpenAI lists relevance, recency and intent as ChatGPT search ranking factors",
-      sum: "PPC Land reports the OpenAI help article gives no weights, does not mention authority, and says memory can reshape a query before ranking." },
-    { src: "Search Engine Roundtable", when: "Dec 24",
-      url: "https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html",
-      title: "Google tests AI-written summaries above ads in AI Overviews",
-      sum: "Search Engine Roundtable reports the test adds an intro line and bullet points under the Sponsored label, which it replicated on a services query." },
     { src: "PPC Land", when: "Dec 24",
       url: "https://ppc.land/judge-lets-consumer-group-sue-meta-over-its-claims-that-it-fights-scam-ads/",
       title: "D.C. judge declines to dismiss consumer group’s suit over Meta’s scam-ad claims",
       sum: "PPC Land reports the Dec. 21 order rejected Meta’s Section 230 defense in the Consumer Federation of America case, which remains a set of allegations under D.C. consumer protection law." }
   ]},
   { id: "ai-funding", name: "AI & Funding", wide: true, items: [
+    { src: "Dealroom", when: "Dec 26",
+      url: "https://dealroom.co/news/184980-vtb-raises-4-58b-to-buy-into-wildberries-banking-arm/",
+      title: "VTB raises about $4.58 billion in a share sale tied to its Wildberries deal",
+      sum: "Dealroom reports the Russian state-controlled bank sold new shares to fund its tie-up with RWB, the combined Wildberries and Russ group, and will take 5% to 7% of WB Bank." },
+    { src: "Dealroom", when: "Dec 26",
+      url: "https://dealroom.co/news/184982-redbud-vc-lands-35m-for-pre-seed-bets-on-outsider-founders/",
+      title: "Missouri pre-seed firm Redbud VC says it has $35 million to invest",
+      sum: "Dealroom reports the firm writes $250,000 to $500,000 first checks in AI, hardware and software, and appears to be counting two funds raised this year." },
+    { src: "Dealroom", when: "Dec 26",
+      url: "https://dealroom.co/news/184971-olbrain-labs-raises-295k-pre-seed-to-build-its-enterprise-machine-brain/",
+      title: "Olbrain Labs raises about $295,000 for an enterprise AI agent platform",
+      sum: "Dealroom reports the Gurugram startup’s pre-seed round was led by Value Angels Investment Trust and Vinners, and the company says it works with more than 10 enterprises." },
     { src: "TechCrunch", when: "Dec 25",
       url: "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
       title: "Europe minted more than one new unicorn a week in 2026, TechCrunch count finds",
       sum: "TechCrunch tallies 57 new European unicorns this year, noting some are headquartered elsewhere, with Aikido Security reaching $4 billion in December." },
-    { src: "PPC Land", when: "Dec 27",
-      url: "https://ppc.land/anthropics-ai-filed-85-077-bug-reports-someone-still-has-to-fix-them/",
-      title: "Anthropic says about a quarter of its AI scanner’s 85,077 open-source bug reports have been patched",
-      sum: "PPC Land reports Anthropic’s Dec. 22 post put the patch rate at 36% for high or critical reports and estimated the scanner’s API cost at about $8.7 million." },
-    { src: "FinSMEs", when: "Dec 24",
-      url: "https://www.finsmes.com/2026/12/foundry-robotics-receives-40m-in-debt-financing-from-erebor-bank.html",
-      title: "Foundry Robotics takes on $40 million in debt from Erebor Bank",
-      sum: "FinSMEs reports the Emeryville, Calif., company plans to double headcount with 100 hires in 2027, following a $100 million Series A in October." },
     { src: "Dealroom", when: "Dec 25",
       url: "https://dealroom.co/news/184942-japan-backs-sakana-ai-with-up-to-136m-for-physical-ai-research/",
       title: "Japan’s trade ministry will fund Sakana AI’s physical AI research with up to ¥22 billion",
       sum: "Dealroom reports the roughly $136 million covers fiscal 2026 to 2028 through the NEDO agency, which reviewed five applications." },
-    { src: "PPC Land", when: "Dec 24",
-      url: "https://ppc.land/nvidia-sells-the-chips-four-senators-worry-about-it-owning-the-shop/",
-      title: "Four Democratic senators ask the Justice Department to scrutinize Nvidia’s $12.93 billion Hugging Face deal",
-      sum: "PPC Land reports the letter raises possible self-preferencing concerns and has no legal force, and Nvidia and the DOJ did not comment." },
-    { src: "Crunchbase News", when: "Dec 23",
-      url: "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
-      title: "Crunchbase charts AI’s grip on 2026 venture funding",
-      sum: "Crunchbase News reports AI’s monthly share of global venture dollars ranged from 56% to 92%, and OpenAI and Anthropic took $228 billion of the $325 billion raised by frontier labs through Dec. 7." }
+    { src: "FinSMEs", when: "Dec 24",
+      url: "https://www.finsmes.com/2026/12/foundry-robotics-receives-40m-in-debt-financing-from-erebor-bank.html",
+      title: "Foundry Robotics takes on $40 million in debt from Erebor Bank",
+      sum: "FinSMEs reports the Emeryville, Calif., company plans to double headcount with 100 hires in 2027, following a $100 million Series A in October." }
   ]}
 ];
 
 const DATES = [
   ["Dec 29", "Criteo shareholders vote on moving the company to the U.S.; AppLovin's $1.5 billion offer remains unaccepted"],
   ["Dec 31", "Perion shareholders vote on Affle's $11.70-a-share deal; OpenAI's holiday ad-credit program for ChatGPT advertisers ends; free first-party signal queries in Amazon Marketing Cloud end"],
-  ["Jan 1", "Vermont's data broker law covers cookie IDs and ad segments; California labels required for ads with AI-generated people; Google's surcharge on ads served in Italy rises to 3%; New York's RAISE Act takes effect"],
+  ["Jan 1", "India's amended e-commerce rules take effect; Vermont's data broker law covers cookie IDs and ad segments; California labels required for ads with AI-generated people; Google's surcharge on ads served in Italy rises to 3%; New York's RAISE Act takes effect"],
   ["Jan 14", "Google Merchant Center turns on automatic image upscaling for notified accounts that have not opted out"],
   ["Jan 15", "Cloudflare begins sharing site insights with search and AI services unless owners opt out; Amsterdam hearing in the Criteo data case"],
   ["Jan 18", "Google's standalone Commerce Audiences policy takes effect; Amazon Ads' old report pages turn read-only; Dutch fines on Meta smart-glasses sales can begin"],
